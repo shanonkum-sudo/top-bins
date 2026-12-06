@@ -1,0 +1,5404 @@
+[
+  {
+    "id": "var_01",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "YAWEN YORENO",
+    "hint": "Reviewing footage of a bicycle kick in the Manchester Derby...",
+    "validAnswers": [
+      {
+        "name": "WAYNE ROONEY",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "ROONEY",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_02",
+    "title": "VAR CHECK: POTENTIAL HANDBALL",
+    "scrambled": "RITHREY RHYEN",
+    "hint": "Checking a controversial assist against the Republic of Ireland...",
+    "validAnswers": [
+      {
+        "name": "THIERRY HENRY",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "HENRY",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_03",
+    "title": "VAR CHECK: OFFSIDE REVIEW",
+    "scrambled": "NOLLIE SISME",
+    "hint": "Drawing lines on an 8-time Ballon d'Or winner...",
+    "validAnswers": [
+      {
+        "name": "LIONEL MESSI",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "MESSI",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_04",
+    "title": "VAR CHECK: PITCH ENCROACHMENT",
+    "scrambled": "LOGON TAKEN",
+    "hint": "70% of the Earth is covered by water, the rest is covered by..",
+    "validAnswers": [
+      {
+        "name": "NGOLO KANTE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "KANTE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_05",
+    "title": "VAR CHECK: FOUL IN THE BUILD-UP",
+    "scrambled": "RIDDIE BOGARD",
+    "hint": " 'It's a disgrace!'...",
+    "validAnswers": [
+      {
+        "name": "DIDIER DROGBA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "DROGBA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_06",
+    "title": "VAR CHECK: PLAYER IDENTITY",
+    "scrambled": "ORLANDO",
+    "hint": "Checking the passport of 'El Fenomeno'...",
+    "validAnswers": [
+      {
+        "name": "RONALDO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "R9",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_07",
+    "title": "VAR CHECK: DANGEROUS PLAY",
+    "scrambled": "DENIZIEN ZAINED",
+    "hint": "Reviewing a potential headbutt in the 2006 World Cup Final...",
+    "validAnswers": [
+      {
+        "name": "ZINEDINE ZIDANE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "ZIDANE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_08",
+    "title": "VAR CHECK: SHOT SPEED VIOLATION",
+    "scrambled": "ROOTBER SCAROL",
+    "hint": "Measuring the impossible curve on a free kick against France in 1997...",
+    "validAnswers": [
+      {
+        "name": "ROBERTO CARLOS",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "CARLOS",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_09",
+    "title": "VAR CHECK: CELEBRATION REVIEW",
+    "scrambled": "OGIRES ROUGEA",
+    "hint": "Checking the timestamp... 93:20...",
+    "validAnswers": [
+      {
+        "name": "SERGIO AGUERO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "AGUERO",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_10",
+    "title": "VAR CHECK: MANAGER ADVICE",
+    "scrambled": "CINTVEN MYPANKO",
+    "hint": "Did he listen to the bench screaming 'Don't shoot!' against Leicester? No.",
+    "validAnswers": [
+      {
+        "name": "VINCENT KOMPANY",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "KOMPANY",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_11",
+    "title": "VAR CHECK: GOAL RECORD",
+    "scrambled": "TRISCOANI ORLANDO",
+    "hint": "G.O.A.T",
+    "validAnswers": [
+      {
+        "name": "CRISTIANO RONALDO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "RONALDO",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      },
+      {
+        "name": "CR7",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_12",
+    "title": "VAR CHECK: AUDIO DISSENT",
+    "scrambled": "NIVEK ED RUBYEN",
+    "hint": "Reviewing audio logs: 'LET ME TALK! LET ME TALK!'",
+    "validAnswers": [
+      {
+        "name": "KEVIN DE BRUYNE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "DE BRUYNE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_13",
+    "title": "VAR CHECK: PLAYER ELIGIBILITY",
+    "scrambled": "LINGER DAHLAAN",
+    "hint": "Medical check to determine if this Norwegian striker is actually a cyborg...",
+    "validAnswers": [
+      {
+        "name": "ERLING HAALAND",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "HAALAND",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_14",
+    "title": "VAR CHECK: SPEED CAMERA",
+    "scrambled": "NAKILY BAMPPE",
+    "hint": "Reviewing the top speed of this 2018 World Cup teenage sensation...",
+    "validAnswers": [
+      {
+        "name": "KYLIAN MBAPPE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "MBAPPE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_15",
+    "title": "VAR CHECK: PASS TRAJECTORY",
+    "scrambled": "KUAL CROMID",
+    "hint": "Analyzing the physics of an outside-of-the-boot pass...",
+    "validAnswers": [
+      {
+        "name": "LUKA MODRIC",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "MODRIC",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_16",
+    "title": "VAR CHECK: OFFSIDE REVIEW",
+    "scrambled": "YARRH NAKE",
+    "hint": "Checking Bayern Munich's all-time record signing for offside...",
+    "validAnswers": [
+      {
+        "name": "HARRY KANE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "KANE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_17",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "HAMMEDO HALAS",
+    "hint": "Reviewing a trademark left-footed curler from the Egyptian King...",
+    "validAnswers": [
+      {
+        "name": "MOHAMED SALAH",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "SALAH",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_18",
+    "title": "VAR CHECK: EQUIPMENT",
+    "scrambled": "RAKMI ZAMBEEN",
+    "hint": "Checking the heavily bandaged right hand of this Real Madrid legend...",
+    "validAnswers": [
+      {
+        "name": "KARIM BENZEMA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "BENZEMA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_19",
+    "title": "VAR CHECK: TIMEKEEPING",
+    "scrambled": "BRETOR SNOWWALKEDI",
+    "hint": "Wait, did he just score 5 goals in 9 minutes?",
+    "validAnswers": [
+      {
+        "name": "ROBERT LEWANDOWSKI",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "LEWANDOWSKI",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_20",
+    "title": "VAR CHECK: STATISTICAL ANOMALY",
+    "scrambled": "LIVRIG NAV JIDK",
+    "hint": "Reviewing footage to see if anyone has actually ever dribbled past him...",
+    "validAnswers": [
+      {
+        "name": "VIRGIL VAN DIJK",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "VAN DIJK",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_21",
+    "title": "VAR CHECK: SIMULATION",
+    "scrambled": "MANYER",
+    "hint": "Counting the number of times he rolled across the pitch...",
+    "validAnswers": [
+      {
+        "name": "NEYMAR",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "NEYMAR JR",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_22",
+    "title": "VAR CHECK: FOUL IN THE BUILD-UP",
+    "scrambled": "NEED ZARDAH",
+    "hint": "Reviewing a solo run that destroyed the entire Arsenal defense...",
+    "validAnswers": [
+      {
+        "name": "EDEN HAZARD",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "HAZARD",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_23",
+    "title": "VAR CHECK: FLAG REVIEW",
+    "scrambled": "THARGE LABE",
+    "hint": "Checking the banner: 'Wales. Golf. Madrid. In that order.'",
+    "validAnswers": [
+      {
+        "name": "GARETH BALE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "BALE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_24",
+    "title": "VAR CHECK: OFFSIDE REVIEW",
+    "scrambled": "DANSRE TISINAE",
+    "hint": "Drawing lines on the extra-time winner in the 2010 World Cup Final...",
+    "validAnswers": [
+      {
+        "name": "ANDRES INIESTA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "INIESTA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_25",
+    "title": "VAR CHECK: SYSTEM OVERLOAD",
+    "scrambled": "VIXA",
+    "hint": "Attempting to count the number of completed passes in midfield...",
+    "validAnswers": [
+      {
+        "name": "XAVI",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_26",
+    "title": "VAR CHECK: SLIP ON THE PITCH",
+    "scrambled": "VENTES DARRREG",
+    "hint": "'This does not slip!' Reviewing footage against Chelsea...",
+    "validAnswers": [
+      {
+        "name": "STEVEN GERRARD",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "GERRARD",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_27",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "KANFR MARPDAL",
+    "hint": "Checking the 2010 'Ghost Goal' against Germany. It was miles over the line!",
+    "validAnswers": [
+      {
+        "name": "FRANK LAMPARD",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "LAMPARD",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_28",
+    "title": "VAR CHECK: PASS TRAJECTORY",
+    "scrambled": "UPLA CHOSSEL",
+    "hint": "Did he really hit a tree from 50 yards away in training?",
+    "validAnswers": [
+      {
+        "name": "PAUL SCHOLES",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "SCHOLES",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_29",
+    "title": "VAR CHECK: DANGEROUS PLAY",
+    "scrambled": "YOR NEEKA",
+    "hint": "Reviewing a career-ending tackle in the Manchester Derby...",
+    "validAnswers": [
+      {
+        "name": "ROY KEANE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "KEANE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_30",
+    "title": "VAR CHECK: UNSPORTING BEHAVIOR",
+    "scrambled": "PRITACK RIVIAE",
+    "hint": "Reviewing footage of a tunnel bust-up at Highbury...",
+    "validAnswers": [
+      {
+        "name": "PATRICK VIEIRA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "VIEIRA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_31",
+    "title": "VAR CHECK: PITCH ENCROACHMENT",
+    "scrambled": "HONJ TRYRE",
+    "hint": "Wait, why is he lifting the Champions League trophy in a full kit? He didn't play!",
+    "validAnswers": [
+      {
+        "name": "JOHN TERRY",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "TERRY",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_32",
+    "title": "VAR CHECK: PLAYER ABSENCE",
+    "scrambled": "IRO DINFANDER",
+    "hint": "Checking the records... he missed a drug test?",
+    "validAnswers": [
+      {
+        "name": "RIO FERDINAND",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "FERDINAND",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_33",
+    "title": "VAR CHECK: DANGEROUS PLAY",
+    "scrambled": "JANNEMA DIVIC",
+    "hint": "Reviewing a defender who put his head where others wouldn't put their foot...",
+    "validAnswers": [
+      {
+        "name": "NEMANJA VIDIC",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "VIDIC",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_34",
+    "title": "VAR CHECK: OFFSIDE TRAP",
+    "scrambled": "HALSEY LOEC",
+    "hint": "Checking the positioning of England's greatest ever left-back...",
+    "validAnswers": [
+      {
+        "name": "ASHLEY COLE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "COLE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_35",
+    "title": "VAR CHECK: EQUIPMENT",
+    "scrambled": "TREP HECC",
+    "hint": "Checking the legality of his legendary protective headgear...",
+    "validAnswers": [
+      {
+        "name": "PETR CECH",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "CECH",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_36",
+    "title": "VAR CHECK: PENALTY SHOUT",
+    "scrambled": "WIDNE NAV RED RAS",
+    "hint": "Reviewing his crucial penalty save in the Moscow rain in 2008...",
+    "validAnswers": [
+      {
+        "name": "EDWIN VAN DER SAR",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "VAN DER SAR",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_37",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "LUGIGINIA NOBUFF",
+    "hint": "Checking if Zidane's header crossed the line... what a save!",
+    "validAnswers": [
+      {
+        "name": "GIANLUIGI BUFFON",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "BUFFON",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_38",
+    "title": "VAR CHECK: BALL TRAJECTORY",
+    "scrambled": "REKI SALSICLA",
+    "hint": "Reviewing an incredible toe-save against Arjen Robben in 2010...",
+    "validAnswers": [
+      {
+        "name": "IKER CASILLAS",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "CASILLAS",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_39",
+    "title": "VAR CHECK: KEEPER POSITIONING",
+    "scrambled": "LUMENA RUEEN",
+    "hint": "Checking the meaning of sweeper keeper...",
+    "validAnswers": [
+      {
+        "name": "MANUEL NEUER",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "NEUER",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_40",
+    "title": "VAR CHECK: FOUL IN THE BUILD-UP",
+    "scrambled": "SALSOIN REKCEB",
+    "hint": "Reviewing a 95th-minute header... scored by the goalkeeper?!",
+    "validAnswers": [
+      {
+        "name": "ALISSON BECKER",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "ALISSON",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_41",
+    "title": "VAR CHECK: ASSIST REVIEW",
+    "scrambled": "NORDESE",
+    "hint": "Checking if a goalkeeper just registered a 70-yard assist...",
+    "validAnswers": [
+      {
+        "name": "EDERSON",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_42",
+    "title": "VAR CHECK: OFFSIDE REVIEW",
+    "scrambled": "GOTHIA VILAS",
+    "hint": "Drawing lines for the ageless Brazilian center-back...",
+    "validAnswers": [
+      {
+        "name": "THIAGO SILVA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "SILVA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_43",
+    "title": "VAR CHECK: TIMEKEEPING",
+    "scrambled": "OGIRES SORMA",
+    "hint": "Checking the clock in Lisbon... 92:48...",
+    "validAnswers": [
+      {
+        "name": "SERGIO RAMOS",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "RAMOS",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_44",
+    "title": "VAR CHECK: TRANSFER SAGA",
+    "scrambled": "DARGER EQUIP",
+    "hint": "Reviewing a historic tweet: 'Se queda.' (He didn't stay).",
+    "validAnswers": [
+      {
+        "name": "GERARD PIQUE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "PIQUE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_45",
+    "title": "VAR CHECK: POTENTIAL HEAD INJURY",
+    "scrambled": "SCLERA YOULP",
+    "hint": "He did the Splits...",
+    "validAnswers": [
+      {
+        "name": "CARLES PUYOL",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "PUYOL",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_46",
+    "title": "VAR CHECK: OFFSIDE REVIEW",
+    "scrambled": "FAUC",
+    "hint": "Checking the most capped Brazilian player of all time...",
+    "validAnswers": [
+      {
+        "name": "CAFU",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_47",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "HONNILADOR",
+    "hint": "Did he mean to chip David Seaman from 40 yards out in 2002?",
+    "validAnswers": [
+      {
+        "name": "RONALDINHO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_48",
+    "title": "VAR CHECK: FOUL IN THE BUILD-UP",
+    "scrambled": "AKAK",
+    "hint": "Reviewing footage of him making two Man United defenders tackle each other in 2007...",
+    "validAnswers": [
+      {
+        "name": "KAKA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_49",
+    "title": "VAR CHECK: DANGEROUS PLAY",
+    "scrambled": "SILU ZURSEA",
+    "hint": "MIGHT be a vampire...",
+    "validAnswers": [
+      {
+        "name": "LUIS SUAREZ",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "SUAREZ",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_50",
+    "title": "VAR CHECK: SIMULATION",
+    "scrambled": "NALTZA MICROHIBIVA",
+    "hint": "Reviewing audio: 'Lions don't compare themselves to humans.'",
+    "validAnswers": [
+      {
+        "name": "ZLATAN IBRAHIMOVIC",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "IBRAHIMOVIC",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      },
+      {
+        "name": "ZLATAN",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_51",
+    "title": "VAR CHECK: CELEBRATION REVIEW",
+    "scrambled": "DUEJ AEHGIBNLML",
+    "hint": "Checking the arms-wide celebration after a stoppage-time El Clasico winner...",
+    "validAnswers": [
+      {
+        "name": "JUDE BELLINGHAM",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "BELLINGHAM",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_52",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "UKAYOB AAKS",
+    "hint": "Reviewing Arsenal's Starboy cutting inside onto his left foot...",
+    "validAnswers": [
+      {
+        "name": "BUKAYO SAKA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "SAKA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_53",
+    "title": "VAR CHECK: EQUIPMENT",
+    "scrambled": "NOTI ROKOS",
+    "hint": "Inspecting those iconic white Adidas boots and a 99% pass accuracy rate...",
+    "validAnswers": [
+      {
+        "name": "TONI KROOS",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "KROOS",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_54",
+    "title": "VAR CHECK: PRE-MATCH ROUTINE",
+    "scrambled": "EJAMI YDVRA",
+    "hint": "Checking if he really drank Port wine the night before a Premier League match...",
+    "validAnswers": [
+      {
+        "name": "JAMIE VARDY",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "VARDY",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_55",
+    "title": "VAR CHECK: PLAYER ABSENCE",
+    "scrambled": "EDAL RATBAAT",
+    "hint": "Reviewing footage of him leaving Craven Cottage on a bus mid-match...",
+    "validAnswers": [
+      {
+        "name": "ADEL TAARABT",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "TAARABT",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_56",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "ISUNCVII RNIJUO",
+    "hint": "Reviewing a Real Madrid winger who scored in both the 2022 and 2024 Champions League finals...",
+    "validAnswers": [
+      {
+        "name": "VINICIUS JUNIOR",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "VINICIUS JR",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "VINI JR",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      },
+      {
+        "name": "VINICIUS",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_57",
+    "title": "VAR CHECK: SOLO RUN",
+    "scrambled": "NSO NUGHE MNI",
+    "hint": "Measuring a Puskas-winning sprint from his own penalty area against Burnley...",
+    "validAnswers": [
+      {
+        "name": "SON HEUNG MIN",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "HEUNG MIN SON",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "SON",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_58",
+    "title": "VAR CHECK: CELEBRATION REVIEW",
+    "scrambled": "EALGN ID IMRAA",
+    "hint": "Checking the heart-hands celebration after scoring in the 2022 World Cup Final...",
+    "validAnswers": [
+      {
+        "name": "ANGEL DI MARIA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "DI MARIA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_59",
+    "title": "VAR CHECK: DISTANCE COVERED",
+    "scrambled": "RDTMAII BRAVEBOT",
+    "hint": "Checking the GPS tracker... he scored a hat-trick without breaking into a sprint...",
+    "validAnswers": [
+      {
+        "name": "DIMITAR BERBATOV",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "BERBATOV",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_60",
+    "title": "VAR CHECK: OFFSIDE REVIEW",
+    "scrambled": "RIKHEHN MTINAKAHYR",
+    "hint": "Drawing lines on an outrageous Boxing Day scorpion kick against Sunderland...",
+    "validAnswers": [
+      {
+        "name": "HENRIKH MKHITARYAN",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "MKHITARYAN",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_61",
+    "title": "VAR CHECK: TEMPERATURE CHECK",
+    "scrambled": "LCOE RLPMEA",
+    "hint": "Why is Chelsea's penalty specialist shivering after scoring?...",
+    "validAnswers": [
+      {
+        "name": "COLE PALMER",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "PALMER",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_62",
+    "title": "VAR CHECK: PENALTY TECHNIQUE",
+    "scrambled": "NOURB FERNASNED",
+    "hint": "Reviewing a trademark hop-skip penalty kick at Old Trafford...",
+    "validAnswers": [
+      {
+        "name": "BRUNO FERNANDES",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "FERNANDES",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_63",
+    "title": "VAR CHECK: GOAL RECORD",
+    "scrambled": "ENOTNAI NMIGANEZR",
+    "hint": "Verifying Atletico Madrid's all-time leading goalscorer...",
+    "validAnswers": [
+      {
+        "name": "ANTOINE GRIEZMANN",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "GRIEZMANN",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_64",
+    "title": "VAR CHECK: SHOT TRAJECTORY",
+    "scrambled": "IRMDIIT YEPAT",
+    "hint": "Measuring the impossible curl on a West Ham free kick...",
+    "validAnswers": [
+      {
+        "name": "DIMITRI PAYET",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "PAYET",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_65",
+    "title": "VAR CHECK: PLAYER IDENTITY",
+    "scrambled": "ARSCE LAITEPCIZAU",
+    "hint": "Chelsea fans just called him 'Dave' because they couldn't pronounce his surname...",
+    "validAnswers": [
+      {
+        "name": "CESAR AZPILICUETA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "AZPILICUETA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_66",
+    "title": "VAR CHECK: AGE VERIFICATION",
+    "scrambled": "ANMEIL LYMAA",
+    "hint": "Checking his passport... he won Euro 2024 one day after turning 17?!",
+    "validAnswers": [
+      {
+        "name": "LAMINE YAMAL",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "YAMAL",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_67",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "PHLI FEDNO",
+    "hint": "Reviewing a left-footed rocket from the 2023-24 Premier League Player of the Season...",
+    "validAnswers": [
+      {
+        "name": "PHIL FODEN",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "FODEN",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_68",
+    "title": "VAR CHECK: STAMINA CHECK",
+    "scrambled": "BEANRORD VLAIS",
+    "hint": "Measuring how many kilometers this Portuguese midfielder just pressed for Man City...",
+    "validAnswers": [
+      {
+        "name": "BERNARDO SILVA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "SILVA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_69",
+    "title": "VAR CHECK: PREDICTABLE PLAY",
+    "scrambled": "RENAJ NBBROE",
+    "hint": "Everyone knew he was cutting inside onto his left foot, and nobody stopped it...",
+    "validAnswers": [
+      {
+        "name": "ARJEN ROBBEN",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "ROBBEN",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_70",
+    "title": "VAR CHECK: BALL TRAJECTORY",
+    "scrambled": "OARCDRI QMAAURSE",
+    "hint": "Analyzing the physics of an outrageous outside-of-the-boot trivela...",
+    "validAnswers": [
+      {
+        "name": "RICARDO QUARESMA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "QUARESMA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_71",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "DRIRO",
+    "hint": "Reviewing the 2024 Ballon d'Or winner's Champions League final strike in Istanbul...",
+    "validAnswers": [
+      {
+        "name": "RODRI",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_72",
+    "title": "VAR CHECK: TIMEKEEPING",
+    "scrambled": "IADOS MEAN",
+    "hint": "Checking the stopwatch... a Premier League hat-trick in 2 minutes 56 seconds?!",
+    "validAnswers": [
+      {
+        "name": "SADIO MANE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "MANE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_73",
+    "title": "VAR CHECK: TROPHY COUNT",
+    "scrambled": "RAOEMLC",
+    "hint": "Verifying five Champions League titles from Real Madrid's attacking left-back...",
+    "validAnswers": [
+      {
+        "name": "MARCELO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_74",
+    "title": "VAR CHECK: WING PARTNERSHIP",
+    "scrambled": "RCNFAK BYRERI",
+    "hint": "Reviewing the other half of Bayern Munich's legendary 'Robbery' duo...",
+    "validAnswers": [
+      {
+        "name": "FRANCK RIBERY",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "RIBERY",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_75",
+    "title": "VAR CHECK: SOLO RUN",
+    "scrambled": "EHMTA NEB RFAA",
+    "hint": "Reviewing a solo goal from his own half for Newcastle against Bolton...",
+    "validAnswers": [
+      {
+        "name": "HATEM BEN ARFA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "BEN ARFA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_76",
+    "title": "VAR CHECK: TRANSFER FEE",
+    "scrambled": "NCLAED CIRE",
+    "hint": "Reviewing Arsenal's £105 million midfield anchor...",
+    "validAnswers": [
+      {
+        "name": "DECLAN RICE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "RICE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_77",
+    "title": "VAR CHECK: SHOT TRAJECTORY",
+    "scrambled": "VDIAD BHEAMCK",
+    "hint": "Measuring the bend on a stoppage-time free kick against Greece in 2001...",
+    "validAnswers": [
+      {
+        "name": "DAVID BECKHAM",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "BECKHAM",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_78",
+    "title": "VAR CHECK: TUNNEL INCIDENT",
+    "scrambled": "SCCE SABAGEFR",
+    "hint": "Investigating who threw a slice of pizza at Sir Alex Ferguson...",
+    "validAnswers": [
+      {
+        "name": "CESC FABREGAS",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "FABREGAS",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_79",
+    "title": "VAR CHECK: GOAL RECORD",
+    "scrambled": "AEDAMLR ALCOAF",
+    "hint": "Checking the roar of 'El Tigre' after a 2012 UEFA Super Cup hat-trick...",
+    "validAnswers": [
+      {
+        "name": "RADAMEL FALCAO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "FALCAO",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_80",
+    "title": "VAR CHECK: PHYSICS VIOLATION",
+    "scrambled": "PSIAPS SCSIE",
+    "hint": "Reviewing an impossible outside-of-the-boot volley past Petr Cech at Stamford Bridge...",
+    "validAnswers": [
+      {
+        "name": "PAPISS CISSE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "CISSE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_81",
+    "title": "VAR CHECK: FATIGUE MONITOR",
+    "scrambled": "RDEPI",
+    "hint": "Checking if Barcelona's Spanish midfield prodigy has had any rest since 2021...",
+    "validAnswers": [
+      {
+        "name": "PEDRI",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_82",
+    "title": "VAR CHECK: SHOT TECHNIQUE",
+    "scrambled": "MUTES OILZ",
+    "hint": "Reviewing a trademark 'bounce shot' from the Assist King...",
+    "validAnswers": [
+      {
+        "name": "MESUT OZIL",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "OZIL",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_83",
+    "title": "VAR CHECK: HEART RATE",
+    "scrambled": "EAARDN IORLP",
+    "hint": "Checking his pulse during that ice-cold Panenka against England at Euro 2012...",
+    "validAnswers": [
+      {
+        "name": "ANDREA PIRLO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "PIRLO",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_84",
+    "title": "VAR CHECK: TACTICAL FOUL",
+    "scrambled": "RIOOIGG CLLNIIIEH",
+    "hint": "Reviewing a cynical shirt pull on Bukayo Saka in the Euro 2020 Final...",
+    "validAnswers": [
+      {
+        "name": "GIORGIO CHIELLINI",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "CHIELLINI",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_85",
+    "title": "VAR CHECK: SKILL MOVE",
+    "scrambled": "AJY AJY AHCOOK",
+    "hint": "So good they named him twice—reviewing a rainbow flick at Bolton...",
+    "validAnswers": [
+      {
+        "name": "JAY JAY OKOCHA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "OKOCHA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_86",
+    "title": "VAR CHECK: DEBUT REVIEW",
+    "scrambled": "MCUASR FRADSROH",
+    "hint": "Reviewing a teenage debut brace against Midtjylland and Arsenal...",
+    "validAnswers": [
+      {
+        "name": "MARCUS RASHFORD",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "RASHFORD",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_87",
+    "title": "VAR CHECK: FIRST TOUCH",
+    "scrambled": "YDIAR ZREAHM",
+    "hint": "Checking if the ball actually had glue on it during that first touch...",
+    "validAnswers": [
+      {
+        "name": "RIYAD MAHREZ",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "MAHREZ",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_88",
+    "title": "VAR CHECK: SIMULATION",
+    "scrambled": "OSRIGE SQUTSEBU",
+    "hint": "Reviewing footage of him peeking through his fingers against Inter in 2010...",
+    "validAnswers": [
+      {
+        "name": "SERGIO BUSQUETS",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "BUSQUETS",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_89",
+    "title": "VAR CHECK: HAIRCUT CHECK",
+    "scrambled": "OTRARU IALDV",
+    "hint": "Checking the mohawk of 'El Rey' after winning titles in Italy, Germany, and Spain...",
+    "validAnswers": [
+      {
+        "name": "ARTURO VIDAL",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "VIDAL",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_90",
+    "title": "VAR CHECK: TWO-FOOTEDNESS",
+    "scrambled": "IATNS OZCAALR",
+    "hint": "Wait, is he taking this Arsenal corner kick with his left foot or his right foot?...",
+    "validAnswers": [
+      {
+        "name": "SANTI CAZORLA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "CAZORLA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_91",
+    "title": "VAR CHECK: POTENTIAL HANDBALL",
+    "scrambled": "EIODG DAMRAOAN",
+    "hint": "Checking a 1986 World Cup goal against England... Hand of God?!",
+    "validAnswers": [
+      {
+        "name": "DIEGO MARADONA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "MARADONA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_92",
+    "title": "VAR CHECK: TACKLE REVIEW",
+    "scrambled": "OOAPL INMILDA",
+    "hint": "If he had to make a tackle, he had already made a mistake...",
+    "validAnswers": [
+      {
+        "name": "PAOLO MALDINI",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "MALDINI",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_93",
+    "title": "VAR CHECK: BIRTHDAY INCIDENT",
+    "scrambled": "AAYY ETOUR",
+    "hint": "Investigating his agent's complaint that Man City forgot his birthday cake...",
+    "validAnswers": [
+      {
+        "name": "YAYA TOURE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "TOURE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_94",
+    "title": "VAR CHECK: CELEBRATION REVIEW",
+    "scrambled": "EDSNOIN AANVIC",
+    "hint": "Checking the bow-and-arrow celebration of 'El Matador'...",
+    "validAnswers": [
+      {
+        "name": "EDINSON CAVANI",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "CAVANI",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_95",
+    "title": "VAR CHECK: SET PIECE REVIEW",
+    "scrambled": "OETIGHNL ISABEN",
+    "hint": "Reviewing two direct free kicks in the same game for Everton against West Ham...",
+    "validAnswers": [
+      {
+        "name": "LEIGHTON BAINES",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "BAINES",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_96",
+    "title": "VAR CHECK: TROPHY COUNT",
+    "scrambled": "EEPL",
+    "hint": "Counting three FIFA World Cup winners' medals...",
+    "validAnswers": [
+      {
+        "name": "PELE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_97",
+    "title": "VAR CHECK: ASSIST REVIEW",
+    "scrambled": "DVIAD AIVLS",
+    "hint": "Reviewing a decade of magic from 'El Mago' at Manchester City...",
+    "validAnswers": [
+      {
+        "name": "DAVID SILVA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "SILVA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_98",
+    "title": "VAR CHECK: ANNOUNCEMENT VIDEO",
+    "scrambled": "ILXEAS SAHZNCE",
+    "hint": "Checking the piano skills of Chile's all-time leading goalscorer...",
+    "validAnswers": [
+      {
+        "name": "ALEXIS SANCHEZ",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "SANCHEZ",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_99",
+    "title": "VAR CHECK: PUSKAS REVIEW",
+    "scrambled": "MEJAS ORGREZIDU",
+    "hint": "Measuring the chest-and-volley strike against Uruguay at the 2014 World Cup...",
+    "validAnswers": [
+      {
+        "name": "JAMES RODRIGUEZ",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "RODRIGUEZ",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_100",
+    "title": "VAR CHECK: CELEBRATION REVIEW",
+    "scrambled": "HIMUC",
+    "hint": "Checking why Erling Haaland's childhood idol is doing the hand-to-ear celebration...",
+    "validAnswers": [
+      {
+        "name": "MICHU",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  }, 
+  {
+    "id": "var_101",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "BORIN NAV ESPIRE",
+    "hint": "Reviewing a looping diving header against Spain at the 2014 World Cup...",
+    "validAnswers": [
+      {
+        "name": "ROBIN VAN PERSIE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "VAN PERSIE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_102",
+    "title": "VAR CHECK: PHYSICS VIOLATION",
+    "scrambled": "SINNED KAMPBERG",
+    "hint": "Checking if that spin-and-flick turn against Newcastle broke the laws of physics...",
+    "validAnswers": [
+      {
+        "name": "DENNIS BERGKAMP",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "BERGKAMP",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_103",
+    "title": "VAR CHECK: AUDIO LOGS",
+    "scrambled": "NORDFANE RESORT",
+    "hint": "Confirming Gary Neville's reaction when he rounded Victor Valdes at Camp Nou in 2012...",
+    "validAnswers": [
+      {
+        "name": "FERNANDO TORRES",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "TORRES",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_104",
+    "title": "VAR CHECK: PENALTY TECHNIQUE",
+    "scrambled": "LUPA BOGAP",
+    "hint": "Timing his 26-step penalty run-up at Old Trafford...",
+    "validAnswers": [
+      {
+        "name": "PAUL POGBA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "POGBA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_105",
+    "title": "VAR CHECK: GESTURE REVIEW",
+    "scrambled": "MOURLE KULUKA",
+    "hint": "Checking if Belgium's all-time top scorer is giving another thumbs-up...",
+    "validAnswers": [
+      {
+        "name": "ROMELU LUKAKU",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "LUKAKU",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_106",
+    "title": "VAR CHECK: SET PIECE REVIEW",
+    "scrambled": "RENTT RELAXANDE ROLAND",
+    "hint": "Reviewing a quick corner kick taken while Barcelona's defense was asleep...",
+    "validAnswers": [
+      {
+        "name": "TRENT ALEXANDER ARNOLD",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "ALEXANDER ARNOLD",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      },
+      {
+        "name": "TRENT",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_107",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "TAROULA ZINRAMET",
+    "hint": "Checking the horns of Inter Milan's Argentine captain 'El Toro'...",
+    "validAnswers": [
+      {
+        "name": "LAUTARO MARTINEZ",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "MARTINEZ",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_108",
+    "title": "VAR CHECK: TWO-FOOTEDNESS",
+    "scrambled": "MANOUSE BLEMEDE",
+    "hint": "Trying to figure out whether this French winger is actually left-footed or right-footed...",
+    "validAnswers": [
+      {
+        "name": "OUSMANE DEMBELE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "DEMBELE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_109",
+    "title": "VAR CHECK: PLAYER IDENTITY",
+    "scrambled": "VICHKHA KAVARELIKASTH",
+    "hint": "Comparing footage of Naples' 'Kvaradona' with Diego Maradona...",
+    "validAnswers": [
+      {
+        "name": "KHVICHA KVARATSKHELIA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "KVARATSKHELIA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_110",
+    "title": "VAR CHECK: CELEBRATION REVIEW",
+    "scrambled": "FARCHA MIKAHI",
+    "hint": "Reviewing a Panenka penalty against Spain and a penguin celebration at the 2022 World Cup...",
+    "validAnswers": [
+      {
+        "name": "ACHRAF HAKIMI",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "HAKIMI",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_111",
+    "title": "VAR CHECK: EQUIPMENT",
+    "scrambled": "CORTIV SHOMINE",
+    "hint": "Inspecting the protective face mask of Napoli's 2023 Scudetto hero...",
+    "validAnswers": [
+      {
+        "name": "VICTOR OSIMHEN",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "OSIMHEN",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_112",
+    "title": "VAR CHECK: PITCH INVASION",
+    "scrambled": "NORFAIL TRIZW",
+    "hint": "Reviewing the hat-trick that clinched Bayer Leverkusen's unbeaten Bundesliga title...",
+    "validAnswers": [
+      {
+        "name": "FLORIAN WIRTZ",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "WIRTZ",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_113",
+    "title": "VAR CHECK: DRIBBLE TRACKER",
+    "scrambled": "MALJA SAMULIA",
+    "hint": "Checking how Bayern Munich's 'Bambi' glided past four defenders in a phone booth...",
+    "validAnswers": [
+      {
+        "name": "JAMAL MUSIALA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "MUSIALA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_114",
+    "title": "VAR CHECK: TACKLE REVIEW",
+    "scrambled": "MILLWIA BASILA",
+    "hint": "Reviewing a last-ditch recovery tackle from Arsenal's Rolls-Royce center-back...",
+    "validAnswers": [
+      {
+        "name": "WILLIAM SALIBA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "SALIBA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_115",
+    "title": "VAR CHECK: POSITION VIOLATION",
+    "scrambled": "VIOLIER ROUGID",
+    "hint": "Wait, why is France's all-time top scorer wearing goalkeeper gloves for AC Milan in stoppage time?...",
+    "validAnswers": [
+      {
+        "name": "OLIVIER GIROUD",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "GIROUD",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_116",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "MAILONIE ZAMERTIN",
+    "hint": "Reviewing a 123rd-minute outstretched leg save in the 2022 World Cup Final...",
+    "validAnswers": [
+      {
+        "name": "EMILIANO MARTINEZ",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "MARTINEZ",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      },
+      {
+        "name": "DIBU",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_117",
+    "title": "VAR CHECK: SHOT SPEED VIOLATION",
+    "scrambled": "COREDIFE VERDALVE",
+    "hint": "Checking the radar gun on a 110 km/h thunderbolt from Real Madrid's number 8...",
+    "validAnswers": [
+      {
+        "name": "FEDERICO VALVERDE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "VALVERDE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_118",
+    "title": "VAR CHECK: ASSIST REVIEW",
+    "scrambled": "DROJI BALA",
+    "hint": "Tracing another telepathic cut-back pass straight onto Lionel Messi's left foot...",
+    "validAnswers": [
+      {
+        "name": "JORDI ALBA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "ALBA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_119",
+    "title": "VAR CHECK: TROPHY COUNT",
+    "scrambled": "AMULES TOOE",
+    "hint": "Verifying back-to-back continental trebles with Barcelona and Inter Milan...",
+    "validAnswers": [
+      {
+        "name": "SAMUEL ETOO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "ETOO",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_120",
+    "title": "VAR CHECK: BALLON D'OR AUDIT",
+    "scrambled": "SEWLEY JENDRIES",
+    "hint": "Still checking how he didn't win the 2010 Ballon d'Or after a treble and World Cup final...",
+    "validAnswers": [
+      {
+        "name": "WESLEY SNEIJDER",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "SNEIJDER",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_121",
+    "title": "VAR CHECK: TRANSFER BILLBOARD",
+    "scrambled": "SCOLAR ZEVET",
+    "hint": "Checking the 'Welcome to Manchester' billboard after he crossed the city divide...",
+    "validAnswers": [
+      {
+        "name": "CARLOS TEVEZ",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "TEVEZ",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_122",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "YARDIN HOCKSHEVEN",
+    "hint": "Reviewing Jerzy Dudek's double save against AC Milan's 2004 Ballon d'Or winner...",
+    "validAnswers": [
+      {
+        "name": "ANDRIY SHEVCHENKO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "SHEVCHENKO",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_123",
+    "title": "VAR CHECK: CELEBRATION REVIEW",
+    "scrambled": "CORNFACES TITOT",
+    "hint": "Checking his phone after he celebrated a Rome Derby goal by taking a Curva Sud selfie...",
+    "validAnswers": [
+      {
+        "name": "FRANCESCO TOTTI",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "TOTTI",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_124",
+    "title": "VAR CHECK: SHOT TRAJECTORY",
+    "scrambled": "SANDROLEAS LED OPIRE",
+    "hint": "A trademark curler into the top corner of the goal from the left side",
+    "validAnswers": [
+      {
+        "name": "ALESSANDRO DEL PIERO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "DEL PIERO",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_125",
+    "title": "VAR CHECK: SKILL MOVE",
+    "scrambled": "JONAH FRUFCY",
+    "hint": "Replaying a 1974 World Cup turn that left a Swedish defender spinning in circles...",
+    "validAnswers": [
+      {
+        "name": "JOHAN CRUYFF",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "CRUYFF",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_126",
+    "title": "VAR CHECK: SHOT DISTANCE",
+    "scrambled": "DURU NAV STORYOLINE",
+    "hint": "Checking if any of his 150 Manchester United goals were scored from outside the penalty box...",
+    "validAnswers": [
+      {
+        "name": "RUUD VAN NISTELROOY",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "VAN NISTELROOY",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_127",
+    "title": "VAR CHECK: UNDERSHIRT MESSAGE",
+    "scrambled": "MAORI TALLBOILE",
+    "hint": "Inspecting the undershirt message at Old Trafford: 'Why Always Me?'...",
+    "validAnswers": [
+      {
+        "name": "MARIO BALOTELLI",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "BALOTELLI",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_128",
+    "title": "VAR CHECK: TROPHY COUNT",
+    "scrambled": "ADIN SALVE",
+    "hint": "Counting over 40 senior trophies won by Barcelona's attacking Brazilian right-back...",
+    "validAnswers": [
+      {
+        "name": "DANI ALVES",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "ALVES",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_129",
+    "title": "VAR CHECK: EYE-TRACKING",
+    "scrambled": "BOOTERR MINIFOR",
+    "hint": "Eye-tracking check... he didn't even look at the goal when he tapped that in!...",
+    "validAnswers": [
+      {
+        "name": "ROBERTO FIRMINO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "FIRMINO",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      },
+      {
+        "name": "BOBBY FIRMINO",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_130",
+    "title": "VAR CHECK: TACTICAL ROLE",
+    "scrambled": "DUCALE LEEKMEAL",
+    "hint": "Reviewing a defensive midfield role so iconic they named the position after him...",
+    "validAnswers": [
+      {
+        "name": "CLAUDE MAKELELE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "MAKELELE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_131",
+    "title": "VAR CHECK: EQUIPMENT",
+    "scrambled": "GRADE DIVSAD",
+    "hint": "Inspecting the orange protective goggles of 'The Pitbull'...",
+    "validAnswers": [
+      {
+        "name": "EDGAR DAVIDS",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "DAVIDS",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_132",
+    "title": "VAR CHECK: CELEBRATION REVIEW",
+    "scrambled": "VALORISM SOLKE",
+    "hint": "Checking the landing on his front-flip celebration after goal number 16 at the World Cup...",
+    "validAnswers": [
+      {
+        "name": "MIROSLAV KLOSE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "KLOSE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_133",
+    "title": "VAR CHECK: OFFSIDE REVIEW",
+    "scrambled": "SHOMAT RULLEM",
+    "hint": "Trying to calculate how Bayern's 'Raumdeuter' found five yards of empty space in the box...",
+    "validAnswers": [
+      {
+        "name": "THOMAS MULLER",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "MULLER",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_134",
+    "title": "VAR CHECK: DISCIPLINARY RECORD",
+    "scrambled": "HIPPLIP HALM",
+    "hint": "Searching the archives... zero red cards across his entire professional career?!...",
+    "validAnswers": [
+      {
+        "name": "PHILIPP LAHM",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "LAHM",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_135",
+    "title": "VAR CHECK: BLOOD SUB",
+    "scrambled": "SABATIN WITCHSEEINGERS",
+    "hint": "Checking the cut under his eye after he battled through extra time in the 2014 World Cup Final...",
+    "validAnswers": [
+      {
+        "name": "BASTIAN SCHWEINSTEIGER",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "SCHWEINSTEIGER",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_136",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "VIDAD LAVIL",
+    "hint": "Checking Spain's all-time leading men's goalscorer curling one in at the 2011 UCL Final...",
+    "validAnswers": [
+      {
+        "name": "DAVID VILLA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "VILLA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_137",
+    "title": "VAR CHECK: GOAL RECORD",
+    "scrambled": "ADORNNEF ORHIRE",
+    "hint": "Verifying over 120 career goals scored by a Real Madrid center-back...",
+    "validAnswers": [
+      {
+        "name": "FERNANDO HIERRO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "HIERRO",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_138",
+    "title": "VAR CHECK: OVERHEAD KICK",
+    "scrambled": "VALORID",
+    "hint": "Reviewing a 90th-minute bicycle kick from outside the box to complete a Barcelona hat-trick...",
+    "validAnswers": [
+      {
+        "name": "RIVALDO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_139",
+    "title": "VAR CHECK: GOAL AUDIT",
+    "scrambled": "MOORAIR",
+    "hint": "Auditing his claim of scoring 1,000 career goals after winning the 1994 World Cup...",
+    "validAnswers": [
+      {
+        "name": "ROMARIO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_140",
+    "title": "VAR CHECK: BALL TRAJECTORY",
+    "scrambled": "GEODI FALRON",
+    "hint": "Analyzing how he made the unpredictable 2010 Jabulani ball swerve like a knuckleball...",
+    "validAnswers": [
+      {
+        "name": "DIEGO FORLAN",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "FORLAN",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_141",
+    "title": "VAR CHECK: SKILL MOVE",
+    "scrambled": "NICKYNA SOILABE",
+    "hint": "Slow-motion replay of the 360-degree flick that sent Christian Eriksen to the shops...",
+    "validAnswers": [
+      {
+        "name": "YANNICK BOLASIE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "BOLASIE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_142",
+    "title": "VAR CHECK: EQUIPMENT",
+    "scrambled": "LANAL SATIN MINIMAX",
+    "hint": "Checking Premier League uniform regulations on designer Gucci headbands...",
+    "validAnswers": [
+      {
+        "name": "ALLAN SAINT MAXIMIN",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "SAINT MAXIMIN",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_143",
+    "title": "VAR CHECK: POSSESSION RETENTION",
+    "scrambled": "AMUSO MEBLEDE",
+    "hint": "Reviewing 90 minutes of Tottenham midfield play where nobody managed to take the ball off him...",
+    "validAnswers": [
+      {
+        "name": "MOUSA DEMBELE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "DEMBELE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_144",
+    "title": "VAR CHECK: FOUL COUNT",
+    "scrambled": "WILDFIRE HAZA",
+    "hint": "Counting how many fouls Crystal Palace's talisman drew inside 90 minutes...",
+    "validAnswers": [
+      {
+        "name": "WILFRIED ZAHA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "ZAHA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_145",
+    "title": "VAR CHECK: THROW-IN LEGALITY",
+    "scrambled": "YROR PEDAL",
+    "hint": "Checking if a throw-in launched like a javelin can legally count as a corner kick...",
+    "validAnswers": [
+      {
+        "name": "RORY DELAP",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "DELAP",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_146",
+    "title": "VAR CHECK: CELEBRATION REVIEW",
+    "scrambled": "REPET CHOCUR",
+    "hint": "Inspecting his robot celebration and a record 53 headed Premier League goals...",
+    "validAnswers": [
+      {
+        "name": "PETER CROUCH",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "CROUCH",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_147",
+    "title": "VAR CHECK: PRESS CONFERENCE",
+    "scrambled": "BOHORIN",
+    "hint": "Checking his press conference transcript... did he think he was signing for Chelsea instead of Man City?...",
+    "validAnswers": [
+      {
+        "name": "ROBINHO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_148",
+    "title": "VAR CHECK: CELEBRATION REVIEW",
+    "scrambled": "SHIMPEM PAYED",
+    "hint": "Reviewing a fingers-in-ears celebration from the Netherlands' modern scoring icon...",
+    "validAnswers": [
+      {
+        "name": "MEMPHIS DEPAY",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "DEPAY",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_149",
+    "title": "VAR CHECK: OFFSIDE REVIEW",
+    "scrambled": "INNA",
+    "hint": "Checking if he was onside before heading Cristiano Ronaldo's wonder-chip against Spain...",
+    "validAnswers": [
+      {
+        "name": "NANI",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_150",
+    "title": "VAR CHECK: ASSIST REVIEW",
+    "scrambled": "RELAXANDE SAKI",
+    "hint": "Replaying that silky dribble through the entire Everton defense at Goodison Park...",
+    "validAnswers": [
+      {
+        "name": "ALEXANDER ISAK",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "ISAK",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_151",
+    "title": "VAR CHECK: CELEBRATION REVIEW",
+    "scrambled": "LURA ZOLAZGEN",
+    "hint": "Checking why Real Madrid's legendary number 7 is kissing his wedding ring after scoring...",
+    "validAnswers": [
+      {
+        "name": "RAUL GONZALEZ",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "RAUL",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_152",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "FRANCIAGON LAZO",
+    "hint": "Replaying an outrageous back-heel flick volley for Chelsea against Norwich in 2002...",
+    "validAnswers": [
+      {
+        "name": "GIANFRANCO ZOLA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "ZOLA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_153",
+    "title": "VAR CHECK: CROWD INCIDENT",
+    "scrambled": "RICE NATONAC",
+    "hint": "Inspecting his popped collar after a notorious kung-fu kick at Selhurst Park in 1995...",
+    "validAnswers": [
+      {
+        "name": "ERIC CANTONA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "CANTONA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_154",
+    "title": "VAR CHECK: FLAIR AUDIT",
+    "scrambled": "DIVAD LAGONI",
+    "hint": "Reviewing the 1999 PFA Player of the Year dazzling fans at Newcastle and Tottenham...",
+    "validAnswers": [
+      {
+        "name": "DAVID GINOLA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "GINOLA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_155",
+    "title": "VAR CHECK: GOAL RECORD",
+    "scrambled": "LANA REASHER",
+    "hint": "Verifying 260 Premier League goals and a trademark one-arm-raised celebration...",
+    "validAnswers": [
+      {
+        "name": "ALAN SHEARER",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "SHEARER",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_156",
+    "title": "VAR CHECK: SPEED CAMERA",
+    "scrambled": "CHAMELI WENO",
+    "hint": "Tracking an 18-year-old England striker blazing past Argentina at the 1998 World Cup...",
+    "validAnswers": [
+      {
+        "name": "MICHAEL OWEN",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "OWEN",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_157",
+    "title": "VAR CHECK: DISCIPLINARY RECORD",
+    "scrambled": "YRAG KERLINE",
+    "hint": "Checking his disciplinary file... zero yellow or red cards across his entire career?!...",
+    "validAnswers": [
+      {
+        "name": "GARY LINEKER",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "LINEKER",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_158",
+    "title": "VAR CHECK: CELEBRATION REVIEW",
+    "scrambled": "LUPA CIGONEGAS",
+    "hint": "Reviewing a Euro 96 flick over Colin Hendry followed by the 'Dentist's Chair' celebration...",
+    "validAnswers": [
+      {
+        "name": "PAUL GASCOIGNE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "GASCOIGNE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      },
+      {
+        "name": "GAZZA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_159",
+    "title": "VAR CHECK: SHOT POWER",
+    "scrambled": "YOBBB LATCHORN",
+    "hint": "Measuring a thunderous strike from England's 1966 World Cup and Ballon d'Or winner...",
+    "validAnswers": [
+      {
+        "name": "BOBBY CHARLTON",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "CHARLTON",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_160",
+    "title": "VAR CHECK: DRIBBLE TRACKER",
+    "scrambled": "REGGOE BETS",
+    "hint": "Reviewing 'El Beatle' rounding the Benfica goalkeeper in the 1968 European Cup Final...",
+    "validAnswers": [
+      {
+        "name": "GEORGE BEST",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "BEST",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_161",
+    "title": "VAR CHECK: SOLO RUN",
+    "scrambled": "NARY SIGGG",
+    "hint": "Replaying a mazy 1999 FA Cup semi-final extra-time winner against Arsenal...",
+    "validAnswers": [
+      {
+        "name": "RYAN GIGGS",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "GIGGS",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_162",
+    "title": "VAR CHECK: TROPHY COUNT",
+    "scrambled": "YARG VILLENE",
+    "hint": "Counting eight Premier League titles won by Manchester United's Class of '92 right-back...",
+    "validAnswers": [
+      {
+        "name": "GARY NEVILLE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "NEVILLE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_163",
+    "title": "VAR CHECK: TIMEKEEPING",
+    "scrambled": "LEO RANGUN JOKERSLAS",
+    "hint": "Checking the stoppage-time clock at Camp Nou in 1999... he poked it in!...",
+    "validAnswers": [
+      {
+        "name": "OLE GUNNAR SOLSKJAER",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "SOLSKJAER",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_164",
+    "title": "VAR CHECK: STAMINA CHECK",
+    "scrambled": "KARP IJ SNUG",
+    "hint": "Medical check to see if 'Three-Lung Park' actually has a third lung after man-marking Pirlo...",
+    "validAnswers": [
+      {
+        "name": "PARK JI SUNG",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "PARK",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_165",
+    "title": "VAR CHECK: AUDIO LOGS",
+    "scrambled": "CARPETI RAVE",
+    "hint": "Reviewing post-match audio from Man United's French left-back: 'I love this game!'...",
+    "validAnswers": [
+      {
+        "name": "PATRICE EVRA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "EVRA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_166",
+    "title": "VAR CHECK: PASS ACCURACY",
+    "scrambled": "ALCHEMI CRACKIR",
+    "hint": "Tracing another effortless line-breaking pass from Man United's calm number 16...",
+    "validAnswers": [
+      {
+        "name": "MICHAEL CARRICK",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "CARRICK",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_167",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "NAUJ TAMA",
+    "hint": "Replaying an outrageous scissor-kick volley at Anfield during 'Juanfield' in 2015...",
+    "validAnswers": [
+      {
+        "name": "JUAN MATA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "MATA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_168",
+    "title": "VAR CHECK: CONFRONTATION REVIEW",
+    "scrambled": "GEODI TACOS",
+    "hint": "Reviewing another heated battle with Premier League defenders for Chelsea's fiery number 19...",
+    "validAnswers": [
+      {
+        "name": "DIEGO COSTA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "COSTA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_169",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "CARSO",
+    "hint": "Checking his curling debut brace against Juventus and Brazil's lone goal in the 7-1...",
+    "validAnswers": [
+      {
+        "name": "OSCAR",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_170",
+    "title": "VAR CHECK: MEDICAL ROOM",
+    "scrambled": "LAWILIN",
+    "hint": "Checking the flight manifest... he did his Spurs medical and still signed for Chelsea...",
+    "validAnswers": [
+      {
+        "name": "WILLIAN",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_171",
+    "title": "VAR CHECK: BALL TRAJECTORY",
+    "scrambled": "DIVAD ZULI",
+    "hint": "Measuring the knuckleball dip on a 35-yard World Cup free kick against Colombia...",
+    "validAnswers": [
+      {
+        "name": "DAVID LUIZ",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "LUIZ",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_172",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "BRAINVALS VIVACONI",
+    "hint": "Reviewing a 93rd-minute looping header that won Chelsea the 2013 Europa League Final...",
+    "validAnswers": [
+      {
+        "name": "BRANISLAV IVANOVIC",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "IVANOVIC",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_173",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "MIRASER",
+    "hint": "Replaying an ice-cold chip over Victor Valdes at Camp Nou in the 2012 UCL semi-final...",
+    "validAnswers": [
+      {
+        "name": "RAMIRES",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_174",
+    "title": "VAR CHECK: SHOT SWERVE",
+    "scrambled": "CHAMELI SEINES",
+    "hint": "Tracking a physics-defying outside-of-the-boot equalizer against Arsenal in 2006...",
+    "validAnswers": [
+      {
+        "name": "MICHAEL ESSIEN",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "ESSIEN",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_175",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "EOJ LOCE",
+    "hint": "Replaying a chest control and 30-yard dipping volley against Sweden at the 2006 World Cup...",
+    "validAnswers": [
+      {
+        "name": "JOE COLE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "COLE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_176",
+    "title": "VAR CHECK: CLUB HISTORY",
+    "scrambled": "CASINOL KALENA",
+    "hint": "Verifying six different Premier League clubs on the resume of 'Le Sulk'...",
+    "validAnswers": [
+      {
+        "name": "NICOLAS ANELKA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "ANELKA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_177",
+    "title": "VAR CHECK: PENALTY ROUTINE",
+    "scrambled": "BORTER SPIRE",
+    "hint": "Reviewing a botched two-man penalty pass with Thierry Henry at Highbury...",
+    "validAnswers": [
+      {
+        "name": "ROBERT PIRES",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "PIRES",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_178",
+    "title": "VAR CHECK: APPEARANCE CHECK",
+    "scrambled": "DEFRIED JUNGLEBRG",
+    "hint": "Checking the red stripe in the hair of Arsenal's Invincibles midfielder...",
+    "validAnswers": [
+      {
+        "name": "FREDDIE LJUNGBERG",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "LJUNGBERG",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_179",
+    "title": "VAR CHECK: TRANSFER RECORDS",
+    "scrambled": "LOS BELLCAMP",
+    "hint": "Verifying the free transfer across North London from Spurs to Arsenal in 2001...",
+    "validAnswers": [
+      {
+        "name": "SOL CAMPBELL",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "CAMPBELL",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_180",
+    "title": "VAR CHECK: GOAL RECORD",
+    "scrambled": "NAI GRITWH",
+    "hint": "Checking the 185 goals scored by Arsenal's all-time top scorer prior to Thierry Henry...",
+    "validAnswers": [
+      {
+        "name": "IAN WRIGHT",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "WRIGHT",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_181",
+    "title": "VAR CHECK: CUP FINAL DECIDER",
+    "scrambled": "ARONA MASREY",
+    "hint": "Reviewing two FA Cup Final winning goals for Arsenal in 2014 and 2017...",
+    "validAnswers": [
+      {
+        "name": "AARON RAMSEY",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "RAMSEY",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_182",
+    "title": "VAR CHECK: TEAM GOAL REVIEW",
+    "scrambled": "KACJ SHERWILE",
+    "hint": "Replaying one-touch pinball against Norwich City voted Premier League Goal of the Season...",
+    "validAnswers": [
+      {
+        "name": "JACK WILSHERE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "WILSHERE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_183",
+    "title": "VAR CHECK: UNBEATEN RUN",
+    "scrambled": "RATING KAXHA",
+    "hint": "Verifying an unbeaten Bundesliga double with Bayer Leverkusen after leaving Arsenal...",
+    "validAnswers": [
+      {
+        "name": "GRANIT XHAKA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "XHAKA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_184",
+    "title": "VAR CHECK: CAPTAIN'S ARMBAND",
+    "scrambled": "TARMIN DAREDAGO",
+    "hint": "Checking the armband of Arsenal's Norwegian playmaker signed by Real Madrid at age 16...",
+    "validAnswers": [
+      {
+        "name": "MARTIN ODEGAARD",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "ODEGAARD",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_185",
+    "title": "VAR CHECK: CELEBRATION REVIEW",
+    "scrambled": "LIBERAG SUJES",
+    "hint": "Checking the telephone celebration of Arsenal's Brazilian number 9...",
+    "validAnswers": [
+      {
+        "name": "GABRIEL JESUS",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "JESUS",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_186",
+    "title": "VAR CHECK: SHOT TRAJECTORY",
+    "scrambled": "HIPPIPEL TOUCHION",
+    "hint": "Tracing another trademark cut-inside curler from Liverpool's former 'Little Magician'...",
+    "validAnswers": [
+      {
+        "name": "PHILIPPE COUTINHO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "COUTINHO",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_187",
+    "title": "VAR CHECK: CELEBRATION REVIEW",
+    "scrambled": "NAILED RUDGERTIS",
+    "hint": "Reviewing the wavy-arms dance celebration of Liverpool's 2013-14 'SAS' striker...",
+    "validAnswers": [
+      {
+        "name": "DANIEL STURRIDGE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "STURRIDGE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_188",
+    "title": "VAR CHECK: RUNNING STYLE",
+    "scrambled": "HAREME GLISTERN",
+    "hint": "Reviewing the distinctive T-Rex arms sprint of a four-time Premier League winner...",
+    "validAnswers": [
+      {
+        "name": "RAHEEM STERLING",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "STERLING",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_189",
+    "title": "VAR CHECK: TROPHY LIFT",
+    "scrambled": "JARDON SHONDEREN",
+    "hint": "Checking the tippy-tap foot shuffle before lifting Liverpool's 2019 Champions League trophy...",
+    "validAnswers": [
+      {
+        "name": "JORDAN HENDERSON",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "HENDERSON",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_190",
+    "title": "VAR CHECK: FITNESS TEST",
+    "scrambled": "MAJES MERLIN",
+    "hint": "Checking the pre-season lactate test results... he outran the entire squad again...",
+    "validAnswers": [
+      {
+        "name": "JAMES MILNER",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "MILNER",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_191",
+    "title": "VAR CHECK: ASSIST REVIEW",
+    "scrambled": "DANY BORESTRON",
+    "hint": "Counting over 55 Premier League assists from Scotland's £8 million bargain left-back...",
+    "validAnswers": [
+      {
+        "name": "ANDY ROBERTSON",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "ROBERTSON",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_192",
+    "title": "VAR CHECK: DRIBBLE TRACKER",
+    "scrambled": "SILU ZADI",
+    "hint": "Tracking Liverpool's Colombian winger signed from FC Porto in January 2022...",
+    "validAnswers": [
+      {
+        "name": "LUIS DIAZ",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "DIAZ",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_193",
+    "title": "VAR CHECK: POST HIT COUNT",
+    "scrambled": "INWARD ZUNEN",
+    "hint": "Counting how many times Liverpool's Uruguayan number 9 hit the woodwork in one match...",
+    "validAnswers": [
+      {
+        "name": "DARWIN NUNEZ",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "NUNEZ",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_194",
+    "title": "VAR CHECK: INTERCEPTION COUNT",
+    "scrambled": "BOHAFIN",
+    "hint": "Reviewing 'The Lighthouse' anchoring Liverpool's 2019 Champions League-winning midfield...",
+    "validAnswers": [
+      {
+        "name": "FABINHO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_195",
+    "title": "VAR CHECK: SHOT DISTANCE",
+    "scrambled": "BIXA SALONO",
+    "hint": "Measuring two goals scored from inside his own half for Liverpool against Luton and Newcastle...",
+    "validAnswers": [
+      {
+        "name": "XABI ALONSO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "ALONSO",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_196",
+    "title": "VAR CHECK: APPEARANCE CHECK",
+    "scrambled": "MAJIE CHARGERRA",
+    "hint": "Verifying 737 appearances for Liverpool by their legendary one-club center-back...",
+    "validAnswers": [
+      {
+        "name": "JAMIE CARRAGHER",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "CARRAGHER",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_197",
+    "title": "VAR CHECK: HAT-TRICK DISTANCE",
+    "scrambled": "KRID TYUK",
+    "hint": "Measuring his 2011 hat-trick against Man United... all three goals from a combined six yards?!...",
+    "validAnswers": [
+      {
+        "name": "DIRK KUYT",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "KUYT",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_198",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "BOLPA BAZALATE",
+    "hint": "Reviewing the opening goal in Man City's dramatic 3-2 title-clinching win over QPR...",
+    "validAnswers": [
+      {
+        "name": "PABLO ZABALETA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "ZABALETA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_199",
+    "title": "VAR CHECK: GOLDEN GLOVE AUDIT",
+    "scrambled": "EOJ TARH",
+    "hint": "Verifying four Premier League Golden Gloves won by England's former number 1 at Man City...",
+    "validAnswers": [
+      {
+        "name": "JOE HART",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "HART",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_200",
+    "title": "VAR CHECK: SPEED CAMERA",
+    "scrambled": "YOREL NASE",
+    "hint": "Clocking the top speed of the 2017-18 PFA Young Player of the Year during Man City's 100-point season...",
+    "validAnswers": [
+      {
+        "name": "LEROY SANE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "SANE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_201",
+    "title": "VAR CHECK: TIMEKEEPING",
+    "scrambled": "KALIY GONGDUNA",
+    "hint": "Checking the stopwatch on his 12-second volley in the 2023 FA Cup Final—fastest ever!...",
+    "validAnswers": [
+      {
+        "name": "ILKAY GUNDOGAN",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "GUNDOGAN",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_202",
+    "title": "VAR CHECK: BLOCK COUNTER",
+    "scrambled": "BURNE SAID",
+    "hint": "Reviewing the 2020-21 Premier League Player of the Season throwing himself in front of shots...",
+    "validAnswers": [
+      {
+        "name": "RUBEN DIAS",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "DIAS",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_203",
+    "title": "VAR CHECK: POSITION AUDIT",
+    "scrambled": "HONJ ONSETS",
+    "hint": "Tracking the 'Barnsley Beckenbauer' stepping from center-back into midfield in the 2023 UCL Final...",
+    "validAnswers": [
+      {
+        "name": "JOHN STONES",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "STONES",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_204",
+    "title": "VAR CHECK: POSITION VIOLATION",
+    "scrambled": "LYKE LAWKER",
+    "hint": "Wait, why is Man City's rapid right-back wearing goalkeeper gloves against Atalanta in 2019?...",
+    "validAnswers": [
+      {
+        "name": "KYLE WALKER",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "WALKER",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_205",
+    "title": "VAR CHECK: EQUIPMENT",
+    "scrambled": "CAKJ SHAGRILE",
+    "hint": "Inspecting his rolled-down socks and tiny shin pads after a £100 million move from Aston Villa...",
+    "validAnswers": [
+      {
+        "name": "JACK GREALISH",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "GREALISH",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_206",
+    "title": "VAR CHECK: TROPHY CABINET",
+    "scrambled": "LUIJAN ZAVAREL",
+    "hint": "Verifying a World Cup, Champions League, and Copa Libertadores all won by age 23...",
+    "validAnswers": [
+      {
+        "name": "JULIAN ALVAREZ",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "ALVAREZ",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_207",
+    "title": "VAR CHECK: AERIAL DUEL",
+    "scrambled": "YARRH MIRAGUE",
+    "hint": "Measuring the vertical leap of England's towering center-back nicknamed 'Slabhead'...",
+    "validAnswers": [
+      {
+        "name": "HARRY MAGUIRE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "MAGUIRE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_208",
+    "title": "VAR CHECK: TIMEKEEPING",
+    "scrambled": "KULE WASH",
+    "hint": "Confirming the fastest goal in European Championship Final history—1 minute 57 seconds at Wembley...",
+    "validAnswers": [
+      {
+        "name": "LUKE SHAW",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "SHAW",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_209",
+    "title": "VAR CHECK: STAT SHEET",
+    "scrambled": "DONAJ NACHOS",
+    "hint": "Verifying a 20-goal and 20-assist Bundesliga season for Borussia Dortmund in 2019-20...",
+    "validAnswers": [
+      {
+        "name": "JADON SANCHO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "SANCHO",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_210",
+    "title": "VAR CHECK: SKILL MOVE",
+    "scrambled": "NOTANY",
+    "hint": "Checking the rotation angle on his trademark 720-degree double spin at Old Trafford...",
+    "validAnswers": [
+      {
+        "name": "ANTONY",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_211",
+    "title": "VAR CHECK: TACKLE REVIEW",
+    "scrambled": "CAROMISE",
+    "hint": "Reviewing a five-time Champions League winner anchoring Real Madrid and Man United...",
+    "validAnswers": [
+      {
+        "name": "CASEMIRO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_212",
+    "title": "VAR CHECK: TROPHY CABINET",
+    "scrambled": "HARPELA RAVENA",
+    "hint": "Confirming he won the UEFA Champions League and FIFA World Cup in the same year (2018)...",
+    "validAnswers": [
+      {
+        "name": "RAPHAEL VARANE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "VARANE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_213",
+    "title": "VAR CHECK: SAVE COUNTER",
+    "scrambled": "DIVAD ED AGE",
+    "hint": "Replaying 14 saves in a single match at the Emirates for Man United's Spanish shot-stopper...",
+    "validAnswers": [
+      {
+        "name": "DAVID DE GEA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "DE GEA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_214",
+    "title": "VAR CHECK: MEDICAL CLEARANCE",
+    "scrambled": "CHAIRTINS SINKERE",
+    "hint": "Confirming his remarkable return to the Premier League after collapsing at Euro 2020...",
+    "validAnswers": [
+      {
+        "name": "CHRISTIAN ERIKSEN",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "ERIKSEN",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_215",
+    "title": "VAR CHECK: CELEBRATION REVIEW",
+    "scrambled": "LEED LILA",
+    "hint": "Trying to replicate the viral hand-wave celebration from Tottenham's two-time PFA Young Player...",
+    "validAnswers": [
+      {
+        "name": "DELE ALLI",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "ALLI",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      },
+      {
+        "name": "DELE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_216",
+    "title": "VAR CHECK: CAPTAIN'S RECORD",
+    "scrambled": "GOUH ROLLIS",
+    "hint": "Verifying 145 caps and a 2018 World Cup trophy lifted by France's long-time captain...",
+    "validAnswers": [
+      {
+        "name": "HUGO LLORIS",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "LLORIS",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_217",
+    "title": "VAR CHECK: TIMEKEEPING",
+    "scrambled": "CLAUS AMOUR",
+    "hint": "Checking the 96th-minute clock in Amsterdam as his hat-trick sends Tottenham to the 2019 UCL Final...",
+    "validAnswers": [
+      {
+        "name": "LUCAS MOURA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "MOURA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_218",
+    "title": "VAR CHECK: CELEBRATION REVIEW",
+    "scrambled": "CHARISORLIN",
+    "hint": "Reviewing a 2022 World Cup scissor-kick volley against Serbia followed by the pigeon dance...",
+    "validAnswers": [
+      {
+        "name": "RICHARLISON",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_219",
+    "title": "VAR CHECK: OFFSIDE REVIEW",
+    "scrambled": "LELIO TWINKAS",
+    "hint": "Drawing lines on Aston Villa's striker firing England into the Euro 2024 Final in the 90th minute...",
+    "validAnswers": [
+      {
+        "name": "OLLIE WATKINS",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "WATKINS",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_220",
+    "title": "VAR CHECK: EYE-TRACKING",
+    "scrambled": "VAIN YENTO",
+    "hint": "Checking if Brentford's penalty specialist even looked at the ball when taking that spot-kick...",
+    "validAnswers": [
+      {
+        "name": "IVAN TONEY",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "TONEY",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_221",
+    "title": "VAR CHECK: OFFSIDE REVIEW",
+    "scrambled": "JORDAR WOBEN",
+    "hint": "Checking the line as West Ham's winger scores a 90th-minute winner in the 2023 Conference League Final...",
+    "validAnswers": [
+      {
+        "name": "JARROD BOWEN",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "BOWEN",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_222",
+    "title": "VAR CHECK: ACADEMIC RECORD",
+    "scrambled": "KOURA TAMIMO",
+    "hint": "Reviewing Brighton's Japanese winger who literally wrote a university thesis on dribbling...",
+    "validAnswers": [
+      {
+        "name": "KAORU MITOMA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "MITOMA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_223",
+    "title": "VAR CHECK: DRIBBLE TRACKER",
+    "scrambled": "BEREICHE ZEE",
+    "hint": "Watching Crystal Palace's silky number 10 glide past defenders in effortless slow motion...",
+    "validAnswers": [
+      {
+        "name": "EBERECHI EZE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "EZE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_224",
+    "title": "VAR CHECK: CELEBRATION REVIEW",
+    "scrambled": "CHAMELI SOILE",
+    "hint": "Checking his facial expression after scoring a 90th-minute free kick... zero emotion...",
+    "validAnswers": [
+      {
+        "name": "MICHAEL OLISE",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "OLISE",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_225",
+    "title": "VAR CHECK: TRANSFER FEE",
+    "scrambled": "ZONE ZANDERFEN",
+    "hint": "Verifying the 2022 World Cup Best Young Player award and £106.8m move to Stamford Bridge...",
+    "validAnswers": [
+      {
+        "name": "ENZO FERNANDEZ",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "FERNANDEZ",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_226",
+    "title": "VAR CHECK: SHOT DISTANCE",
+    "scrambled": "MOSSIE CODECIA",
+    "hint": "Measuring a 50-yard halfway-line strike on the final day of the season for Chelsea...",
+    "validAnswers": [
+      {
+        "name": "MOISES CAICEDO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "CAICEDO",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_227",
+    "title": "VAR CHECK: STRENGTH AUDIT",
+    "scrambled": "CREEE MAJES",
+    "hint": "Checking the nickname 'Stamford Fridge' as Chelsea's captain shrugs off another winger...",
+    "validAnswers": [
+      {
+        "name": "REECE JAMES",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "JAMES",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_228",
+    "title": "VAR CHECK: OFFSIDE REVIEW",
+    "scrambled": "KIA HARVETZ",
+    "hint": "Checking the line as he rounds Ederson to score Chelsea's 2021 Champions League Final winner...",
+    "validAnswers": [
+      {
+        "name": "KAI HAVERTZ",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "HAVERTZ",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_229",
+    "title": "VAR CHECK: OFFSIDE TRAP",
+    "scrambled": "OMIT RENERW",
+    "hint": "Drawing lines again for 'Turbo Timo' during his Champions League-winning spell at Chelsea...",
+    "validAnswers": [
+      {
+        "name": "TIMO WERNER",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "WERNER",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_230",
+    "title": "VAR CHECK: RUNNING STYLE",
+    "scrambled": "NOTIONA DUGIRER",
+    "hint": "Reviewing his viral high-knee sprint against Japan at the 2022 FIFA World Cup...",
+    "validAnswers": [
+      {
+        "name": "ANTONIO RUDIGER",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "RUDIGER",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_231",
+    "title": "VAR CHECK: SAVE COUNTER",
+    "scrambled": "BATHTUI SUITORCO",
+    "hint": "Counting a record nine saves in the 2022 Champions League Final for Real Madrid...",
+    "validAnswers": [
+      {
+        "name": "THIBAUT COURTOIS",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "COURTOIS",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_232",
+    "title": "VAR CHECK: TIMEKEEPING",
+    "scrambled": "GRODORY",
+    "hint": "Checking the 90th and 91st minute timestamps as he stuns Man City in the 2022 UCL semi-final...",
+    "validAnswers": [
+      {
+        "name": "RODRYGO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_233",
+    "title": "VAR CHECK: VERSATILITY AUDIT",
+    "scrambled": "DAREDUO MAGICVANA",
+    "hint": "Checking his heatmap... he played defensive midfield, left-back, and center-back in one week...",
+    "validAnswers": [
+      {
+        "name": "EDUARDO CAMAVINGA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "CAMAVINGA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_234",
+    "title": "VAR CHECK: SHOT POWER",
+    "scrambled": "LINEAURE CHINAMOUTE",
+    "hint": "Measuring a 25-yard bullet past Jordan Pickford in the 2022 World Cup quarter-final...",
+    "validAnswers": [
+      {
+        "name": "AURELIEN TCHOUAMENI",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "TCHOUAMENI",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_235",
+    "title": "VAR CHECK: TROPHY COUNT",
+    "scrambled": "DINA JAVACARL",
+    "hint": "Verifying six European Cups and the opening header in the 2024 Champions League Final...",
+    "validAnswers": [
+      {
+        "name": "DANI CARVAJAL",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "CARVAJAL",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_236",
+    "title": "VAR CHECK: TROPHY CABINET",
+    "scrambled": "LOKERY SAVAN",
+    "hint": "Checking three consecutive Champions League medals won by Costa Rica's legendary keeper...",
+    "validAnswers": [
+      {
+        "name": "KEYLOR NAVAS",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "NAVAS",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_237",
+    "title": "VAR CHECK: EQUIPMENT",
+    "scrambled": "VIGA",
+    "hint": "Warning Barcelona's 2022 Golden Boy winner that his shoelaces are untied again...",
+    "validAnswers": [
+      {
+        "name": "GAVI",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_238",
+    "title": "VAR CHECK: BODY FEINT",
+    "scrambled": "KNIFERE ED GNOJ",
+    "hint": "Replaying the signature shoulder drop from Barcelona's Dutch midfield metronome...",
+    "validAnswers": [
+      {
+        "name": "FRENKIE DE JONG",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "DE JONG",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_239",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "PHARANHI",
+    "hint": "Reviewing Barcelona's Brazilian winger who starred at Leeds United before moving to Spain...",
+    "validAnswers": [
+      {
+        "name": "RAPHINHA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      }
+    ]
+  },
+  {
+    "id": "var_240",
+    "title": "VAR CHECK: CLEAN SHEET AUDIT",
+    "scrambled": "CRAM ARDEN RET GENETS",
+    "hint": "Verifying 26 La Liga clean sheets in 2022-23 by Barcelona's German goalkeeper...",
+    "validAnswers": [
+      {
+        "name": "MARC ANDRE TER STEGEN",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "TER STEGEN",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_241",
+    "title": "VAR CHECK: TROPHY AUDIT",
+    "scrambled": "NAJ BOLKA",
+    "hint": "Confirming five Zamora Trophies won by Atletico Madrid's Slovenian wall...",
+    "validAnswers": [
+      {
+        "name": "JAN OBLAK",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "OBLAK",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_242",
+    "title": "VAR CHECK: TITLE DECIDER",
+    "scrambled": "GEODI DINGO",
+    "hint": "Reviewing a towering header at Camp Nou that won Atletico Madrid the 2013-14 La Liga title...",
+    "validAnswers": [
+      {
+        "name": "DIEGO GODIN",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "GODIN",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_243",
+    "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
+    "scrambled": "COIN MILLSAWI",
+    "hint": "Reviewing the opening goal for Spain in the Euro 2024 Final against England...",
+    "validAnswers": [
+      {
+        "name": "NICO WILLIAMS",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "WILLIAMS",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_244",
+    "title": "VAR CHECK: GOAL LINE CLEARANCE",
+    "scrambled": "DINA MOOL",
+    "hint": "Checking his 90th-minute goal-line header clearance that saved Spain in the Euro 2024 Final...",
+    "validAnswers": [
+      {
+        "name": "DANI OLMO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "OLMO",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_245",
+    "title": "VAR CHECK: OFFSIDE REVIEW",
+    "scrambled": "VALORA TARAMO",
+    "hint": "Drawing lines again for Spain's Euro 2024-winning captain...",
+    "validAnswers": [
+      {
+        "name": "ALVARO MORATA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "MORATA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_246",
+    "title": "VAR CHECK: CELEBRATION REVIEW",
+    "scrambled": "FLAREA ALOE",
+    "hint": "Checking the surfing celebration of AC Milan's 2021-22 Serie A MVP...",
+    "validAnswers": [
+      {
+        "name": "RAFAEL LEAO",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "LEAO",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_247",
+    "title": "VAR CHECK: HIGH BOOT CHECK",
+    "scrambled": "HOTE ZANDERHEN",
+    "hint": "Checking the boot height on his acrobatic opener in the 2022 World Cup semi-final...",
+    "validAnswers": [
+      {
+        "name": "THEO HERNANDEZ",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "HERNANDEZ",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_248",
+    "title": "VAR CHECK: CELEBRATION REVIEW",
+    "scrambled": "LOUAP BALADY",
+    "hint": "Inspecting the signature 'Mask' celebration of Argentina's left-footed forward...",
+    "validAnswers": [
+      {
+        "name": "PAULO DYBALA",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "DYBALA",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_249",
+    "title": "VAR CHECK: AUDIO LOGS",
+    "scrambled": "ORLANDOE CUBICON",
+    "hint": "Reviewing camera audio at Wembley after his Euro 2020 Final equalizer: 'It's coming to Rome!'...",
+    "validAnswers": [
+      {
+        "name": "LEONARDO BONUCCI",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "BONUCCI",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  },
+  {
+    "id": "var_250",
+    "title": "VAR CHECK: LEAGUE APPEARANCES",
+    "scrambled": "MACRO RIVETRAT",
+    "hint": "Searching Serie A records... zero top-flight appearances in Italy despite winning 9 Ligue 1 titles?!...",
+    "validAnswers": [
+      {
+        "name": "MARCO VERRATTI",
+        "meters": 25,
+        "tierName": "CHECK COMPLETE: GOAL",
+        "tierKey": "topBins",
+        "tierColor": "#10b981"
+      },
+      {
+        "name": "VERRATTI",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      }
+    ]
+  }
+]

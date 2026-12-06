@@ -2378,5 +2378,978 @@
         ]
       }
     ]
+  }, 
+  {
+    "day": 21,
+    "fixtures": [
+      {
+        "id": "day21_fix1",
+        "title": "THE EUROPEAN TREBLE CLUB",
+        "prompt": "Name one of the 8 clubs to win the European Treble (Domestic League, Domestic Cup, and European Cup/UCL) between 1967 and 2024.",
+        "validAnswers": [
+          { "id": "psv_eindhoven", "name": "PSV Eindhoven", "meters": 94, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "celtic", "name": "Celtic", "meters": 90, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "ajax", "name": "Ajax", "meters": 80, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "inter_milan", "name": "Inter Milan", "meters": 62, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "bayern_munich", "name": "Bayern Munich", "meters": 42, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "manchester_united", "name": "Manchester United", "meters": 34, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "barcelona", "name": "Barcelona", "meters": 20, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "manchester_city", "name": "Manchester City", "meters": 14, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day21_fix2_mc",
+        "title": "THE ISTANBUL HERO",
+        "prompt": "Which Liverpool goalkeeper saved two penalties in the 2005 UEFA Champions League Final shootout?",
+        "options": ["PEPE REINA", "JERZY DUDEK", "SIMON MIGNOLET", "DAVID JAMES"],
+        "validAnswers": [
+          { "id": "dudek_jerzy", "name": "JERZY DUDEK", "meters": 100, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" }
+        ]
+      },
+      {
+        "id": "day21_fix3",
+        "title": "PREMIER LEAGUE CHAMPIONS",
+        "prompt": "Name one of the 7 clubs to win the English Premier League title between 1992/93 and 2023/24.",
+        "validAnswers": [
+          { "id": "blackburn_rovers", "name": "Blackburn Rovers", "meters": 92, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "leicester_city", "name": "Leicester City", "meters": 78, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "arsenal", "name": "Arsenal", "meters": 56, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "liverpool", "name": "Liverpool", "meters": 38, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "chelsea", "name": "Chelsea", "meters": 30, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "manchester_city", "name": "Manchester City", "meters": 16, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "manchester_united", "name": "Manchester United", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day21_fix4",
+        "title": "ROME 2009 CHAMPIONS",
+        "prompt": "Name a player from Barcelona's starting XI in the 2009 UEFA Champions League Final against Manchester United.",
+        "validAnswers": [
+          { "id": "sylvinho", "name": "Sylvinho", "meters": 94, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "toure_yaya", "name": "Yaya Toure", "meters": 78, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "valdes_victor", "name": "Victor Valdes", "meters": 62, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "pique_gerard", "name": "Gerard Pique", "meters": 48, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "puyol_carles", "name": "Carles Puyol", "meters": 42, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "busquets_sergio", "name": "Sergio Busquets", "meters": 36, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "henry_thierry", "name": "Thierry Henry", "meters": 30, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "etoo_samuel", "name": "Samuel Eto'o", "meters": 26, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "iniesta_andres", "name": "Andres Iniesta", "meters": 20, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "xavi", "name": "Xavi", "meters": 16, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "messi_lionel", "name": "Lionel Messi", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day21_fix5",
+        "title": "FIVE-GOAL PREMIER LEAGUE HAULS",
+        "prompt": "Name one of the 5 players to score 5 goals in a single Premier League match (1992–2024).",
+        "validAnswers": [
+          { "id": "defoe_jermain", "name": "Jermain Defoe", "meters": 92, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "cole_andy", "name": "Andy Cole", "meters": 82, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "berbatov_dimitar", "name": "Dimitar Berbatov", "meters": 66, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "shearer_alan", "name": "Alan Shearer", "meters": 38, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "aguero_sergio", "name": "Sergio Aguero", "meters": 16, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day21_fix6_mc",
+        "title": "LISBON 92:48",
+        "prompt": "Who headed the 93rd-minute equalizer for Real Madrid in the 2014 UEFA Champions League Final?",
+        "options": ["GARETH BALE", "CRISTIANO RONALDO", "SERGIO RAMOS", "KARIM BENZEMA"],
+        "validAnswers": [
+          { "id": "ramos_sergio", "name": "SERGIO RAMOS", "meters": 100, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" }
+        ]
+      },
+      {
+        "id": "day21_fix7",
+        "title": "REPEAT FINAL SCORERS",
+        "prompt": "Name one of the 5 players in history to score in two different Men's FIFA World Cup Finals.",
+        "validAnswers": [
+          { "id": "vava", "name": "Vava", "meters": 94, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "breitner_paul", "name": "Paul Breitner", "meters": 86, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "zidane_zinedine", "name": "Zinedine Zidane", "meters": 56, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "mbappe_kylian", "name": "Kylian Mbappe", "meters": 24, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "pele", "name": "Pele", "meters": 14, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 22,
+    "fixtures": [
+      {
+        "id": "day22_fix1",
+        "title": "SIX EUROPEAN CUPS",
+        "prompt": "Name one of the 5 players in history to win 6 European Cup or UEFA Champions League titles.",
+        "validAnswers": [
+          { "id": "gento_paco", "name": "Paco Gento", "meters": 92, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "nacho", "name": "Nacho", "meters": 82, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "carvajal_dani", "name": "Dani Carvajal", "meters": 62, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "kroos_toni", "name": "Toni Kroos", "meters": 36, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "modric_luka", "name": "Luka Modric", "meters": 18, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day22_fix2_mc",
+        "title": "CAMP NOU 1999 WINNER",
+        "prompt": "Who scored the 93rd-minute winning goal for Manchester United in the 1999 UEFA Champions League Final?",
+        "options": ["TEDDY SHERINGHAM", "OLE GUNNAR SOLSKJAER", "DWIGHT YORKE", "DAVID BECKHAM"],
+        "validAnswers": [
+          { "id": "solskjaer_ole", "name": "OLE GUNNAR SOLSKJAER", "meters": 100, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" }
+        ]
+      },
+      {
+        "id": "day22_fix3",
+        "title": "EURO 2024 CHAMPIONS",
+        "prompt": "Name a player from Spain's starting XI in the Euro 2024 Final against England.",
+        "validAnswers": [
+          { "id": "le_normand_robin", "name": "Robin Le Normand", "meters": 92, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "ruiz_fabian", "name": "Fabian Ruiz", "meters": 84, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "simon_unai", "name": "Unai Simon", "meters": 76, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "laporte_aymeric", "name": "Aymeric Laporte", "meters": 66, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "cucurella_marc", "name": "Marc Cucurella", "meters": 54, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "carvajal_dani", "name": "Dani Carvajal", "meters": 44, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "olmo_dani", "name": "Dani Olmo", "meters": 36, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "morata_alvaro", "name": "Alvaro Morata", "meters": 30, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "rodri", "name": "Rodri", "meters": 22, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "williams_nico", "name": "Nico Williams", "meters": 18, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "yamal_lamine", "name": "Lamine Yamal", "meters": 12, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day22_fix4",
+        "title": "WORLD CUP GOLDEN BALL",
+        "prompt": "Name one of the 8 players who won the Men's FIFA World Cup Golden Ball between 1990 and 2022.",
+        "validAnswers": [
+          { "id": "schillaci_salvatore", "name": "Salvatore Schillaci", "meters": 94, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "forlan_diego", "name": "Diego Forlan", "meters": 82, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "kahn_oliver", "name": "Oliver Kahn", "meters": 74, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "romario", "name": "Romario", "meters": 62, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "modric_luka", "name": "Luka Modric", "meters": 42, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "zidane_zinedine", "name": "Zinedine Zidane", "meters": 32, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "ronaldo_nazario", "name": "Ronaldo", "meters": 20, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "messi_lionel", "name": "Lionel Messi", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day22_fix5",
+        "title": "PREMIER LEAGUE DYNASTY BOSSES",
+        "prompt": "Name one of the 4 managers to win 3 or more Premier League titles between 1992/93 and 2023/24.",
+        "validAnswers": [
+          { "id": "wenger_arsene", "name": "Arsene Wenger", "meters": 74, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "mourinho_jose", "name": "Jose Mourinho", "meters": 54, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "guardiola_pep", "name": "Pep Guardiola", "meters": 18, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "ferguson_alex", "name": "Sir Alex Ferguson", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day22_fix6_mc",
+        "title": "BERLIN 2015 DECIDER",
+        "prompt": "Which Barcelona player scored the 68th-minute winning goal in the 2015 UEFA Champions League Final against Juventus?",
+        "options": ["NEYMAR", "LUIS SUAREZ", "IVAN RAKITIC", "LIONEL MESSI"],
+        "validAnswers": [
+          { "id": "suarez_luis", "name": "LUIS SUAREZ", "meters": 100, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" }
+        ]
+      },
+      {
+        "id": "day22_fix7",
+        "title": "SERIAL GOLDEN GLOVES",
+        "prompt": "Name one of the 6 goalkeepers to win the Premier League Golden Glove multiple times (2004/05–2023/24).",
+        "validAnswers": [
+          { "id": "reina_pepe", "name": "Pepe Reina", "meters": 86, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "hart_joe", "name": "Joe Hart", "meters": 74, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "cech_petr", "name": "Petr Cech", "meters": 54, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "de_gea_david", "name": "David de Gea", "meters": 38, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "ederson", "name": "Ederson", "meters": 22, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "alisson", "name": "Alisson", "meters": 16, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 23,
+    "fixtures": [
+      {
+        "id": "day23_fix1",
+        "title": "LA DECIMOQUINTA",
+        "prompt": "Name a player from Real Madrid's starting XI in the 2024 UEFA Champions League Final against Borussia Dortmund.",
+        "validAnswers": [
+          { "id": "mendy_ferland", "name": "Ferland Mendy", "meters": 92, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "nacho", "name": "Nacho", "meters": 86, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "camavinga_eduardo", "name": "Eduardo Camavinga", "meters": 74, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "rudiger_antonio", "name": "Antonio Rudiger", "meters": 62, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "valverde_fede", "name": "Federico Valverde", "meters": 56, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "carvajal_dani", "name": "Dani Carvajal", "meters": 50, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "rodrygo", "name": "Rodrygo", "meters": 42, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "courtois_thibaut", "name": "Thibaut Courtois", "meters": 34, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "kroos_toni", "name": "Toni Kroos", "meters": 24, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "bellingham_jude", "name": "Jude Bellingham", "meters": 14, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "vinicius_junior", "name": "Vinicius Junior", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day23_fix2_mc",
+        "title": "HAMPDEN VOLLEY",
+        "prompt": "Who scored the iconic left-footed volley for Real Madrid in the 2002 UEFA Champions League Final?",
+        "options": ["RAUL", "LUIS FIGO", "ZINEDINE ZIDANE", "ROBERTO CARLOS"],
+        "validAnswers": [
+          { "id": "zidane_zinedine", "name": "ZINEDINE ZIDANE", "meters": 100, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" }
+        ]
+      },
+      {
+        "id": "day23_fix3",
+        "title": "WORLD CUP ROYALTY",
+        "prompt": "Name one of the 8 countries that have won the Men's FIFA World Cup (1930–2022).",
+        "validAnswers": [
+          { "id": "uruguay", "name": "Uruguay", "meters": 86, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "england", "name": "England", "meters": 74, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "spain", "name": "Spain", "meters": 58, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "italy", "name": "Italy", "meters": 40, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "france", "name": "France", "meters": 30, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "argentina", "name": "Argentina", "meters": 18, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "germany", "name": "Germany", "meters": 14, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "brazil", "name": "Brazil", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day23_fix4",
+        "title": "SERIAL GOLDEN BOOTS",
+        "prompt": "Name one of the 9 players to win the Premier League Golden Boot multiple times (1992/93–2023/24).",
+        "validAnswers": [
+          { "id": "hasselbaink_jimmy", "name": "Jimmy Floyd Hasselbaink", "meters": 92, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "owen_michael", "name": "Michael Owen", "meters": 78, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "drogba_didier", "name": "Didier Drogba", "meters": 62, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "van_persie_robin", "name": "Robin van Persie", "meters": 52, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "haaland_erling", "name": "Erling Haaland", "meters": 36, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "shearer_alan", "name": "Alan Shearer", "meters": 30, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "kane_harry", "name": "Harry Kane", "meters": 22, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "salah_mohamed", "name": "Mohamed Salah", "meters": 16, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "henry_thierry", "name": "Thierry Henry", "meters": 12, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day23_fix5",
+        "title": "BERNABEU BALLONS D'OR",
+        "prompt": "Name one of the 8 players to win the Ballon d'Or while playing for Real Madrid (1956–2024).",
+        "validAnswers": [
+          { "id": "kopa_raymond", "name": "Raymond Kopa", "meters": 94, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "di_stefano_alfredo", "name": "Alfredo Di Stefano", "meters": 80, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "cannavaro_fabio", "name": "Fabio Cannavaro", "meters": 66, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "figo_luis", "name": "Luis Figo", "meters": 58, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "ronaldo_nazario", "name": "Ronaldo", "meters": 42, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "benzema_karim", "name": "Karim Benzema", "meters": 30, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "modric_luka", "name": "Luka Modric", "meters": 20, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "ronaldo_cristiano", "name": "Cristiano Ronaldo", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day23_fix6_mc",
+        "title": "WEMBLEY 2021 SHOOTOUT HERO",
+        "prompt": "Which Italy goalkeeper saved two penalties in the Euro 2020 Final shootout against England?",
+        "options": ["GIANLUIGI BUFFON", "SALVATORE SIRIGU", "GIANLUIGI DONNARUMMA", "ALEX MERET"],
+        "validAnswers": [
+          { "id": "donnarumma_gianluigi", "name": "GIANLUIGI DONNARUMMA", "meters": 100, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" }
+        ]
+      },
+      {
+        "id": "day23_fix7",
+        "title": "THREE LIONS IN BERLIN",
+        "prompt": "Name a player from England's starting XI in the Euro 2024 Final against Spain.",
+        "validAnswers": [
+          { "id": "guehi_marc", "name": "Marc Guehi", "meters": 88, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "mainoo_kobbie", "name": "Kobbie Mainoo", "meters": 78, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "shaw_luke", "name": "Luke Shaw", "meters": 72, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "stones_john", "name": "John Stones", "meters": 58, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "walker_kyle", "name": "Kyle Walker", "meters": 52, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "pickford_jordan", "name": "Jordan Pickford", "meters": 38, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "rice_declan", "name": "Declan Rice", "meters": 34, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "foden_phil", "name": "Phil Foden", "meters": 28, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "saka_bukayo", "name": "Bukayo Saka", "meters": 22, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "bellingham_jude", "name": "Jude Bellingham", "meters": 14, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "kane_harry", "name": "Harry Kane", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 24,
+    "fixtures": [
+      {
+        "id": "day24_fix1",
+        "title": "DOUBLE PFA POTY CLUB",
+        "prompt": "Name one of the 7 players to win the PFA Players' Player of the Year award multiple times (1974–2024).",
+        "validAnswers": [
+          { "id": "hughes_mark", "name": "Mark Hughes", "meters": 92, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "shearer_alan", "name": "Alan Shearer", "meters": 76, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "bale_gareth", "name": "Gareth Bale", "meters": 62, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "henry_thierry", "name": "Thierry Henry", "meters": 46, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "ronaldo_cristiano", "name": "Cristiano Ronaldo", "meters": 32, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "de_bruyne_kevin", "name": "Kevin De Bruyne", "meters": 20, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "salah_mohamed", "name": "Mohamed Salah", "meters": 14, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day24_fix2_mc",
+        "title": "PORTO 2021 WINNER",
+        "prompt": "Who scored the winning goal for Chelsea against Manchester City in the 2021 UEFA Champions League Final?",
+        "options": ["MASON MOUNT", "TIMO WERNER", "KAI HAVERTZ", "CHRISTIAN PULISIC"],
+        "validAnswers": [
+          { "id": "havertz_kai", "name": "KAI HAVERTZ", "meters": 100, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" }
+        ]
+      },
+      {
+        "id": "day24_fix3",
+        "title": "THE GOLDEN DOUBLE YEAR",
+        "prompt": "Name one of the 7 players in history to win the FIFA World Cup and the Ballon d'Or in the exact same calendar year.",
+        "validAnswers": [
+          { "id": "charlton_bobby", "name": "Bobby Charlton", "meters": 92, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "rossi_paolo", "name": "Paolo Rossi", "meters": 88, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "matthaus_lothar", "name": "Lothar Matthaus", "meters": 78, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "cannavaro_fabio", "name": "Fabio Cannavaro", "meters": 60, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "ronaldo_nazario", "name": "Ronaldo", "meters": 38, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "zidane_zinedine", "name": "Zinedine Zidane", "meters": 30, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "messi_lionel", "name": "Lionel Messi", "meters": 12, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day24_fix4",
+        "title": "SEXTUPLE BAVARIANS",
+        "prompt": "Name a player from Bayern Munich's starting XI in the 2020 UEFA Champions League Final against PSG.",
+        "validAnswers": [
+          { "id": "coman_kingsley", "name": "Kingsley Coman", "meters": 86, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "goretzka_leon", "name": "Leon Goretzka", "meters": 78, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "gnabry_serge", "name": "Serge Gnabry", "meters": 72, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "boateng_jerome", "name": "Jerome Boateng", "meters": 66, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "thiago_alcantara", "name": "Thiago Alcantara", "meters": 60, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "alaba_david", "name": "David Alaba", "meters": 52, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "davies_alphonso", "name": "Alphonso Davies", "meters": 44, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "kimmich_joshua", "name": "Joshua Kimmich", "meters": 34, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "neuer_manuel", "name": "Manuel Neuer", "meters": 22, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "muller_thomas", "name": "Thomas Muller", "meters": 18, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "lewandowski_robert", "name": "Robert Lewandowski", "meters": 12, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day24_fix5",
+        "title": "KINGS OF EUROPE",
+        "prompt": "Name one of the 10 nations to have won the UEFA European Championship (1960–2024).",
+        "validAnswers": [
+          { "id": "czechoslovakia", "name": "Czechoslovakia", "meters": 94, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "soviet_union", "name": "Soviet Union", "meters": 90, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "denmark", "name": "Denmark", "meters": 78, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "greece", "name": "Greece", "meters": 72, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "netherlands", "name": "Netherlands", "meters": 60, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "portugal", "name": "Portugal", "meters": 48, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "italy", "name": "Italy", "meters": 34, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "france", "name": "France", "meters": 28, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "germany", "name": "Germany", "meters": 18, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "spain", "name": "Spain", "meters": 12, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day24_fix6_mc",
+        "title": "KYIV 2018 OVERHEAD KICK",
+        "prompt": "Who scored two goals off the bench—including a bicycle kick—for Real Madrid in the 2018 Champions League Final?",
+        "options": ["MARCO ASENSIO", "ISCO", "GARETH BALE", "LUCAS VAZQUEZ"],
+        "validAnswers": [
+          { "id": "bale_gareth", "name": "GARETH BALE", "meters": 100, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" }
+        ]
+      },
+      {
+        "id": "day24_fix7",
+        "title": "TWO-CLUB UCL MANAGERS",
+        "prompt": "Name one of the 6 managers in history to win the European Cup or UEFA Champions League with two different clubs.",
+        "validAnswers": [
+          { "id": "happel_ernst", "name": "Ernst Happel", "meters": 95, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "hitzfeld_ottmar", "name": "Ottmar Hitzfeld", "meters": 86, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "heynckes_jupp", "name": "Jupp Heynckes", "meters": 74, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "mourinho_jose", "name": "Jose Mourinho", "meters": 46, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "guardiola_pep", "name": "Pep Guardiola", "meters": 24, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "ancelotti_carlo", "name": "Carlo Ancelotti", "meters": 14, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 25,
+    "fixtures": [
+      {
+        "id": "day25_fix1",
+        "title": "CAMP NOU BALLONS D'OR",
+        "prompt": "Name one of the 6 players to win the Ballon d'Or while playing for FC Barcelona (1956–2024).",
+        "validAnswers": [
+          { "id": "suarez_luis_spanish", "name": "Luis Suarez", "meters": 94, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "stoichkov_hristo", "name": "Hristo Stoichkov", "meters": 82, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "cruyff_johan", "name": "Johan Cruyff", "meters": 62, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "rivaldo", "name": "Rivaldo", "meters": 44, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "ronaldinho", "name": "Ronaldinho", "meters": 24, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "messi_lionel", "name": "Lionel Messi", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day25_fix2_mc",
+        "title": "LISBON 2020 WINNER",
+        "prompt": "Which winger headed the winning goal for Bayern Munich against PSG in the 2020 UEFA Champions League Final?",
+        "options": ["SERGE GNABRY", "LEROY SANE", "KINGSLEY COMAN", "IVAN PERISIC"],
+        "validAnswers": [
+          { "id": "coman_kingsley", "name": "KINGSLEY COMAN", "meters": 100, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" }
+        ]
+      },
+      {
+        "id": "day25_fix3",
+        "title": "COPA AMERICA CHAMPIONS",
+        "prompt": "Name one of the 8 nations that have won the Copa America (1916–2024).",
+        "validAnswers": [
+          { "id": "bolivia", "name": "Bolivia", "meters": 92, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "peru", "name": "Peru", "meters": 78, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "paraguay", "name": "Paraguay", "meters": 68, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "colombia", "name": "Colombia", "meters": 60, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "chile", "name": "Chile", "meters": 44, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "brazil", "name": "Brazil", "meters": 26, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "uruguay", "name": "Uruguay", "meters": 18, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "argentina", "name": "Argentina", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day25_fix4",
+        "title": "PARISIANS IN LISBON",
+        "prompt": "Name a player from Paris Saint-Germain's starting XI in the 2020 UEFA Champions League Final against Bayern Munich.",
+        "validAnswers": [
+          { "id": "kehrer_thilo", "name": "Thilo Kehrer", "meters": 94, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "bernat_juan", "name": "Juan Bernat", "meters": 88, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "herrera_ander", "name": "Ander Herrera", "meters": 78, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "kimpembe_presnel", "name": "Presnel Kimpembe", "meters": 72, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "paredes_leandro", "name": "Leandro Paredes", "meters": 64, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "navas_keylor", "name": "Keylor Navas", "meters": 56, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "marquinhos", "name": "Marquinhos", "meters": 44, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "silva_thiago", "name": "Thiago Silva", "meters": 34, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "di_maria_angel", "name": "Angel Di Maria", "meters": 26, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "mbappe_kylian", "name": "Kylian Mbappe", "meters": 12, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "neymar", "name": "Neymar", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day25_fix5",
+        "title": "THE ULTIMATE TRIPLE CROWN",
+        "prompt": "Name one of the 5 players in history to win the FIFA World Cup, UEFA Champions League, and Copa Libertadores.",
+        "validAnswers": [
+          { "id": "roque_junior", "name": "Roque Junior", "meters": 94, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "dida", "name": "Dida", "meters": 78, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "cafu", "name": "Cafu", "meters": 58, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "ronaldinho", "name": "Ronaldinho", "meters": 32, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "alvarez_julian", "name": "Julian Alvarez", "meters": 18, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day25_fix6_mc",
+        "title": "CARDIFF 2017 OVERHEAD",
+        "prompt": "Which Juventus striker scored an acrobatic overhead kick in the 2017 UEFA Champions League Final against Real Madrid?",
+        "options": ["GONZALO HIGUAIN", "PAULO DYBALA", "MARIO MANDZUKIC", "ALVARO MORATA"],
+        "validAnswers": [
+          { "id": "mandzukic_mario", "name": "MARIO MANDZUKIC", "meters": 100, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" }
+        ]
+      },
+      {
+        "id": "day25_fix7",
+        "title": "ONE-TIME EUROPEAN KINGS",
+        "prompt": "Name one of the 10 clubs to have won the European Cup or UEFA Champions League exactly ONCE (1956–2024).",
+        "validAnswers": [
+          { "id": "steaua_bucuresti", "name": "Steaua Bucuresti", "meters": 94, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "red_star_belgrade", "name": "Red Star Belgrade", "meters": 90, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "hamburg", "name": "Hamburg", "meters": 82, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "feyenoord", "name": "Feyenoord", "meters": 76, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "psv_eindhoven", "name": "PSV Eindhoven", "meters": 66, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "aston_villa", "name": "Aston Villa", "meters": 58, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "celtic", "name": "Celtic", "meters": 46, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "marseille", "name": "Marseille", "meters": 38, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "borussia_dortmund", "name": "Borussia Dortmund", "meters": 24, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "manchester_city", "name": "Manchester City", "meters": 14, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 26,
+    "fixtures": [
+      {
+        "id": "day26_fix1",
+        "title": "TURIN BALLONS D'OR",
+        "prompt": "Name one of the 6 players to win the Ballon d'Or while playing for Juventus (1956–2024).",
+        "validAnswers": [
+          { "id": "sivori_omar", "name": "Omar Sivori", "meters": 94, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "rossi_paolo", "name": "Paolo Rossi", "meters": 82, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "nedved_pavel", "name": "Pavel Nedved", "meters": 64, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "baggio_roberto", "name": "Roberto Baggio", "meters": 46, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "platini_michel", "name": "Michel Platini", "meters": 34, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "zidane_zinedine", "name": "Zinedine Zidane", "meters": 18, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day26_fix2_mc",
+        "title": "WEMBLEY 2013 WINNER",
+        "prompt": "Who scored the 89th-minute winning goal for Bayern Munich in the 2013 UEFA Champions League Final?",
+        "options": ["FRANCK RIBERY", "THOMAS MULLER", "ARJEN ROBBEN", "MARIO MANDZUKIC"],
+        "validAnswers": [
+          { "id": "robben_arjen", "name": "ARJEN ROBBEN", "meters": 100, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" }
+        ]
+      },
+      {
+        "id": "day26_fix3",
+        "title": "ROSSONERI BALLONS D'OR",
+        "prompt": "Name one of the 6 players to win the Ballon d'Or while playing for AC Milan (1956–2024).",
+        "validAnswers": [
+          { "id": "rivera_gianni", "name": "Gianni Rivera", "meters": 92, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "gullit_ruud", "name": "Ruud Gullit", "meters": 78, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "weah_george", "name": "George Weah", "meters": 60, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "shevchenko_andriy", "name": "Andriy Shevchenko", "meters": 44, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "van_basten_marco", "name": "Marco van Basten", "meters": 30, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "kaka", "name": "Kaka", "meters": 14, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day26_fix4",
+        "title": "OLD LADY IN BERLIN",
+        "prompt": "Name a player from Juventus's starting XI in the 2015 UEFA Champions League Final against Barcelona.",
+        "validAnswers": [
+          { "id": "lichtsteiner_stephan", "name": "Stephan Lichtsteiner", "meters": 88, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "barzagli_andrea", "name": "Andrea Barzagli", "meters": 82, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "marchisio_claudio", "name": "Claudio Marchisio", "meters": 66, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "bonucci_leonardo", "name": "Leonardo Bonucci", "meters": 58, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "evra_patrice", "name": "Patrice Evra", "meters": 50, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "vidal_arturo", "name": "Arturo Vidal", "meters": 42, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "morata_alvaro", "name": "Alvaro Morata", "meters": 36, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "tevez_carlos", "name": "Carlos Tevez", "meters": 30, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "pirlo_andrea", "name": "Andrea Pirlo", "meters": 22, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "buffon_gianluigi", "name": "Gianluigi Buffon", "meters": 18, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "pogba_paul", "name": "Paul Pogba", "meters": 14, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day26_fix5",
+        "title": "REPEAT WORLD CUP HOSTS",
+        "prompt": "Name one of the 5 countries that hosted the Men's FIFA World Cup more than once between 1930 and 2022.",
+        "validAnswers": [
+          { "id": "mexico", "name": "Mexico", "meters": 84, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "italy", "name": "Italy", "meters": 68, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "france", "name": "France", "meters": 48, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "germany", "name": "Germany", "meters": 34, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "brazil", "name": "Brazil", "meters": 18, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day26_fix6_mc",
+        "title": "BARCELONA 1992 WINNER",
+        "prompt": "Which Dutch defender scored the extra-time free-kick winner for Barcelona in the 1992 European Cup Final?",
+        "options": ["FRANK RIJKAARD", "RONALD KOEMAN", "JOHAN NEESKENS", "FRANK DE BOER"],
+        "validAnswers": [
+          { "id": "koeman_ronald", "name": "RONALD KOEMAN", "meters": 100, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" }
+        ]
+      },
+      {
+        "id": "day26_fix7",
+        "title": "CHAMPS WHO WENT DOWN",
+        "prompt": "Name one of the 2 clubs to have won the Premier League title and also been relegated from it (1992–2024).",
+        "validAnswers": [
+          { "id": "blackburn_rovers", "name": "Blackburn Rovers", "meters": 78, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "leicester_city", "name": "Leicester City", "meters": 24, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 27,
+    "fixtures": [
+      {
+        "id": "day27_fix1",
+        "title": "EUROPEAN GOLDEN SHOE CLUB",
+        "prompt": "Name one of the 7 players who won the European Golden Shoe between 2009/10 and 2023/24.",
+        "validAnswers": [
+          { "id": "immobile_ciro", "name": "Ciro Immobile", "meters": 86, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "kane_harry", "name": "Harry Kane", "meters": 68, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "haaland_erling", "name": "Erling Haaland", "meters": 52, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "lewandowski_robert", "name": "Robert Lewandowski", "meters": 40, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "suarez_luis", "name": "Luis Suarez", "meters": 30, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "ronaldo_cristiano", "name": "Cristiano Ronaldo", "meters": 16, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "messi_lionel", "name": "Lionel Messi", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day27_fix2_mc",
+        "title": "PARIS 2006 DECIDER",
+        "prompt": "Which Brazilian full-back scored the late winning goal for Barcelona against Arsenal in the 2006 Champions League Final?",
+        "options": ["DANI ALVES", "SYLVINHO", "JULIANO BELLETTI", "MAXWELL"],
+        "validAnswers": [
+          { "id": "belletti_juliano", "name": "JULIANO BELLETTI", "meters": 100, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" }
+        ]
+      },
+      {
+        "id": "day27_fix3",
+        "title": "WORLD CUP WINNING MANAGERS",
+        "prompt": "Name one of the 9 managers who won the Men's FIFA World Cup between 1990 and 2022.",
+        "validAnswers": [
+          { "id": "parreira_carlos", "name": "Carlos Alberto Parreira", "meters": 92, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "jacquet_aime", "name": "Aime Jacquet", "meters": 86, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "scolari_luiz", "name": "Luiz Felipe Scolari", "meters": 74, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "lippi_marcello", "name": "Marcello Lippi", "meters": 66, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "beckenbauer_franz", "name": "Franz Beckenbauer", "meters": 58, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "del_bosque_vicente", "name": "Vicente del Bosque", "meters": 44, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "low_joachim", "name": "Joachim Low", "meters": 36, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "deschamps_didier", "name": "Didier Deschamps", "meters": 22, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "scaloni_lionel", "name": "Lionel Scaloni", "meters": 14, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day27_fix4",
+        "title": "MARACANA 2021 WINNERS",
+        "prompt": "Name a player from Argentina's starting XI in the 2021 Copa America Final against Brazil.",
+        "validAnswers": [
+          { "id": "montiel_gonzalo", "name": "Gonzalo Montiel", "meters": 86, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "lo_celso_giovani", "name": "Giovani Lo Celso", "meters": 82, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "acuna_marcos", "name": "Marcos Acuna", "meters": 76, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "paredes_leandro", "name": "Leandro Paredes", "meters": 70, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "romero_cristian", "name": "Cristian Romero", "meters": 62, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "otamendi_nicolas", "name": "Nicolas Otamendi", "meters": 52, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "de_paul_rodrigo", "name": "Rodrigo De Paul", "meters": 38, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "martinez_lautaro", "name": "Lautaro Martinez", "meters": 32, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "martinez_emiliano", "name": "Emiliano Martinez", "meters": 24, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "di_maria_angel", "name": "Angel Di Maria", "meters": 18, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "messi_lionel", "name": "Lionel Messi", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day27_fix5",
+        "title": "UEFA MEN'S PLAYER OF THE YEAR",
+        "prompt": "Name one of the 10 players who won the UEFA Men's Player of the Year award (2010/11–2022/23).",
+        "validAnswers": [
+          { "id": "jorginho", "name": "Jorginho", "meters": 86, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "ribery_franck", "name": "Franck Ribery", "meters": 78, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "iniesta_andres", "name": "Andres Iniesta", "meters": 62, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "van_dijk_virgil", "name": "Virgil van Dijk", "meters": 54, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "modric_luka", "name": "Luka Modric", "meters": 42, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "lewandowski_robert", "name": "Robert Lewandowski", "meters": 36, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "benzema_karim", "name": "Karim Benzema", "meters": 30, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "haaland_erling", "name": "Erling Haaland", "meters": 24, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "messi_lionel", "name": "Lionel Messi", "meters": 12, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "ronaldo_cristiano", "name": "Cristiano Ronaldo", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day27_fix6_mc",
+        "title": "EURO 2016 EXTRA-TIME HERO",
+        "prompt": "Which substitute scored the 109th-minute winning goal for Portugal in the Euro 2016 Final?",
+        "options": ["RICARDO QUARESMA", "NANI", "EDER", "RENATO SANCHES"],
+        "validAnswers": [
+          { "id": "eder", "name": "EDER", "meters": 100, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" }
+        ]
+      },
+      {
+        "id": "day27_fix7",
+        "title": "THREE-CLUB PL HAT-TRICKS",
+        "prompt": "Name one of the 5 players to score a Premier League hat-trick for 3 different clubs (1992–2024).",
+        "validAnswers": [
+          { "id": "campbell_kevin", "name": "Kevin Campbell", "meters": 94, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "yakubu", "name": "Yakubu", "meters": 84, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "ferdinand_les", "name": "Les Ferdinand", "meters": 74, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "sheringham_teddy", "name": "Teddy Sheringham", "meters": 62, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "anelka_nicolas", "name": "Nicolas Anelka", "meters": 42, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 28,
+    "fixtures": [
+      {
+        "id": "day28_fix1",
+        "title": "CLUB WORLD CUP CHAMPIONS",
+        "prompt": "Name one of the 12 clubs to have won the FIFA Club World Cup between 2000 and 2023.",
+        "validAnswers": [
+          { "id": "internacional", "name": "Internacional", "meters": 94, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "sao_paulo", "name": "Sao Paulo", "meters": 88, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "corinthians", "name": "Corinthians", "meters": 80, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "ac_milan", "name": "AC Milan", "meters": 66, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "inter_milan", "name": "Inter Milan", "meters": 60, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "manchester_united", "name": "Manchester United", "meters": 48, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "chelsea", "name": "Chelsea", "meters": 42, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "liverpool", "name": "Liverpool", "meters": 36, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "bayern_munich", "name": "Bayern Munich", "meters": 28, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "barcelona", "name": "Barcelona", "meters": 20, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "manchester_city", "name": "Manchester City", "meters": 16, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "real_madrid", "name": "Real Madrid", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day28_fix2_mc",
+        "title": "WEMBLEY 2011 OPENER",
+        "prompt": "Who opened the scoring for Barcelona in the 2011 UEFA Champions League Final against Manchester United?",
+        "options": ["DAVID VILLA", "PEDRO", "LIONEL MESSI", "ANDRES INIESTA"],
+        "validAnswers": [
+          { "id": "pedro", "name": "PEDRO", "meters": 100, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" }
+        ]
+      },
+      {
+        "id": "day28_fix3",
+        "title": "OLYMPIC GOLD MEDALISTS",
+        "prompt": "Name one of the 6 nations that won the Men's Olympic Football Gold Medal between 1992 and 2024.",
+        "validAnswers": [
+          { "id": "nigeria", "name": "Nigeria", "meters": 76, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "cameroon", "name": "Cameroon", "meters": 72, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "mexico", "name": "Mexico", "meters": 60, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "argentina", "name": "Argentina", "meters": 32, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "brazil", "name": "Brazil", "meters": 22, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "spain", "name": "Spain", "meters": 18, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day28_fix4",
+        "title": "CARDIFF 2017 CHAMPIONS",
+        "prompt": "Name a player from Real Madrid's starting XI in the 2017 UEFA Champions League Final against Juventus.",
+        "validAnswers": [
+          { "id": "isco", "name": "Isco", "meters": 76, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "navas_keylor", "name": "Keylor Navas", "meters": 68, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "varane_raphael", "name": "Raphael Varane", "meters": 58, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "carvajal_dani", "name": "Dani Carvajal", "meters": 52, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "casemiro", "name": "Casemiro", "meters": 44, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "marcelo", "name": "Marcelo", "meters": 34, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "kroos_toni", "name": "Toni Kroos", "meters": 28, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "ramos_sergio", "name": "Sergio Ramos", "meters": 24, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "modric_luka", "name": "Luka Modric", "meters": 20, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "benzema_karim", "name": "Karim Benzema", "meters": 16, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "ronaldo_cristiano", "name": "Cristiano Ronaldo", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day28_fix5",
+        "title": "FOUR-GOAL UCL EXPLOSIONS",
+        "prompt": "Name a player who scored 4 or more goals in a single modern UEFA Champions League match (1992–2024).",
+        "validAnswers": [
+          { "id": "prso_dado", "name": "Dado Prso", "meters": 95, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "inzaghi_simone", "name": "Simone Inzaghi", "meters": 92, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "adriano_luiz", "name": "Luiz Adriano", "meters": 88, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "gomis_bafetimbi", "name": "Bafetimbi Gomis", "meters": 84, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "ilicic_josip", "name": "Josip Ilicic", "meters": 80, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "van_basten_marco", "name": "Marco van Basten", "meters": 74, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "gomez_mario", "name": "Mario Gomez", "meters": 68, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "haller_sebastien", "name": "Sebastien Haller", "meters": 62, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "shevchenko_andriy", "name": "Andriy Shevchenko", "meters": 56, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "gnabry_serge", "name": "Serge Gnabry", "meters": 50, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "van_nistelrooy_ruud", "name": "Ruud van Nistelrooy", "meters": 44, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "giroud_olivier", "name": "Olivier Giroud", "meters": 38, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "ibrahimovic_zlatan", "name": "Zlatan Ibrahimovic", "meters": 32, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "kane_harry", "name": "Harry Kane", "meters": 28, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "lewandowski_robert", "name": "Robert Lewandowski", "meters": 22, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "haaland_erling", "name": "Erling Haaland", "meters": 18, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "ronaldo_cristiano", "name": "Cristiano Ronaldo", "meters": 14, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "messi_lionel", "name": "Lionel Messi", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day28_fix6_mc",
+        "title": "LISBON 2014 EXTRA-TIME HEADER",
+        "prompt": "Who scored the 110th-minute goal that put Real Madrid 2-1 ahead in the 2014 UEFA Champions League Final?",
+        "options": ["MARCELO", "GARETH BALE", "CRISTIANO RONALDO", "ANGEL DI MARIA"],
+        "validAnswers": [
+          { "id": "bale_gareth", "name": "GARETH BALE", "meters": 100, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" }
+        ]
+      },
+      {
+        "id": "day28_fix7",
+        "title": "SELECAO CENTURIONS",
+        "prompt": "Name one of the 8 players with 100 or more official caps for the Brazil Men's National Team (1914–2024).",
+        "validAnswers": [
+          { "id": "taffarel_claudio", "name": "Claudio Taffarel", "meters": 92, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "lucio", "name": "Lucio", "meters": 84, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "robinho", "name": "Robinho", "meters": 74, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "silva_thiago", "name": "Thiago Silva", "meters": 52, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "alves_dani", "name": "Dani Alves", "meters": 44, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "roberto_carlos", "name": "Roberto Carlos", "meters": 34, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "cafu", "name": "Cafu", "meters": 24, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "neymar", "name": "Neymar", "meters": 12, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 29,
+    "fixtures": [
+      {
+        "id": "day29_fix1",
+        "title": "SCUDETTO MASTERMINDS",
+        "prompt": "Name one of the 11 managers who won the Serie A title between 2000/01 and 2023/24.",
+        "validAnswers": [
+          { "id": "sarri_maurizio", "name": "Maurizio Sarri", "meters": 86, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "lippi_marcello", "name": "Marcello Lippi", "meters": 82, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "capello_fabio", "name": "Fabio Capello", "meters": 74, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "mancini_roberto", "name": "Roberto Mancini", "meters": 66, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "pioli_stefano", "name": "Stefano Pioli", "meters": 60, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "spalletti_luciano", "name": "Luciano Spalletti", "meters": 52, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "inzaghi_simone", "name": "Simone Inzaghi", "meters": 46, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "ancelotti_carlo", "name": "Carlo Ancelotti", "meters": 40, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "allegri_massimiliano", "name": "Massimiliano Allegri", "meters": 34, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "mourinho_jose", "name": "Jose Mourinho", "meters": 26, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "conte_antonio", "name": "Antonio Conte", "meters": 20, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day29_fix2_mc",
+        "title": "BERLIN 2006 EQUALIZER",
+        "prompt": "Which Italy defender scored their 19th-minute equalizer in the 2006 FIFA World Cup Final?",
+        "options": ["FABIO CANNAVARO", "MARCO MATERAZZI", "ALESSANDRO NESTA", "FABIO GROSSO"],
+        "validAnswers": [
+          { "id": "materazzi_marco", "name": "MARCO MATERAZZI", "meters": 100, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" }
+        ]
+      },
+      {
+        "id": "day29_fix3",
+        "title": "LES BLEUS IN BERLIN",
+        "prompt": "Name a player from France's starting XI in the 2006 FIFA World Cup Final against Italy.",
+        "validAnswers": [
+          { "id": "sagnol_willy", "name": "Willy Sagnol", "meters": 88, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "malouda_florent", "name": "Florent Malouda", "meters": 82, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "abidal_eric", "name": "Eric Abidal", "meters": 76, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "gallas_william", "name": "William Gallas", "meters": 66, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "barthez_fabien", "name": "Fabien Barthez", "meters": 58, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "thuram_lilian", "name": "Lilian Thuram", "meters": 48, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "makelele_claude", "name": "Claude Makelele", "meters": 40, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "vieira_patrick", "name": "Patrick Vieira", "meters": 34, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "ribery_franck", "name": "Franck Ribery", "meters": 28, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "henry_thierry", "name": "Thierry Henry", "meters": 16, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "zidane_zinedine", "name": "Zinedine Zidane", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day29_fix4",
+        "title": "UCL FINAL HEARTBREAK",
+        "prompt": "Name one of the 9 clubs that have lost 3 or more European Cup / UEFA Champions League Finals (1956–2024).",
+        "validAnswers": [
+          { "id": "benfica", "name": "Benfica", "meters": 88, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "atletico_madrid", "name": "Atletico Madrid", "meters": 74, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "inter_milan", "name": "Inter Milan", "meters": 62, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "juventus", "name": "Juventus", "meters": 46, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "ac_milan", "name": "AC Milan", "meters": 38, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "bayern_munich", "name": "Bayern Munich", "meters": 30, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "liverpool", "name": "Liverpool", "meters": 22, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "barcelona", "name": "Barcelona", "meters": 16, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "real_madrid", "name": "Real Madrid", "meters": 12, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day29_fix5",
+        "title": "YASHIN TROPHY WINNERS",
+        "prompt": "Name one of the 4 goalkeepers who won the Yashin Trophy at the Ballon d'Or ceremony (2019–2024).",
+        "validAnswers": [
+          { "id": "donnarumma_gianluigi", "name": "Gianluigi Donnarumma", "meters": 62, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "alisson", "name": "Alisson", "meters": 44, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "courtois_thibaut", "name": "Thibaut Courtois", "meters": 34, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "martinez_emiliano", "name": "Emiliano Martinez", "meters": 16, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day29_fix6_mc",
+        "title": "THE 10.12-SECOND RECORD",
+        "prompt": "Who scored the fastest goal in UEFA Champions League history (10.12 seconds) for Bayern Munich in 2007?",
+        "options": ["CLAUDIO PIZARRO", "ROY MAKAAY", "LUKAS PODOLSKI", "MIROSLAV KLOSE"],
+        "validAnswers": [
+          { "id": "makaay_roy", "name": "ROY MAKAAY", "meters": 100, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" }
+        ]
+      },
+      {
+        "id": "day29_fix7",
+        "title": "THE 200+ PL GOALS CLUB",
+        "prompt": "Name one of the 3 players to score 200 or more Premier League goals (1992–2024).",
+        "validAnswers": [
+          { "id": "rooney_wayne", "name": "Wayne Rooney", "meters": 24, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "kane_harry", "name": "Harry Kane", "meters": 18, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "shearer_alan", "name": "Alan Shearer", "meters": 12, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 30,
+    "fixtures": [
+      {
+        "id": "day30_fix1",
+        "title": "LIONS OF TERANGA",
+        "prompt": "Name a player from Senegal's starting XI in the 2021 Africa Cup of Nations Final against Egypt.",
+        "validAnswers": [
+          { "id": "ciss_saliou", "name": "Saliou Ciss", "meters": 94, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "mendy_nampalys", "name": "Nampalys Mendy", "meters": 88, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "sarr_bouna", "name": "Bouna Sarr", "meters": 82, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "diedhiou_famara", "name": "Famara Diedhiou", "meters": 76, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "diallo_abdou", "name": "Abdou Diallo", "meters": 70, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "kouyate_cheikhou", "name": "Cheikhou Kouyate", "meters": 60, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "gueye_idrissa", "name": "Idrissa Gueye", "meters": 46, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "sarr_ismaila", "name": "Ismaila Sarr", "meters": 38, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "koulibaly_kalidou", "name": "Kalidou Koulibaly", "meters": 28, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "mendy_edouard", "name": "Edouard Mendy", "meters": 22, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "mane_sadio", "name": "Sadio Mane", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day30_fix2_mc",
+        "title": "JOHANNESBURG 2010 ASSIST",
+        "prompt": "Who provided the extra-time assist for Andres Iniesta's winning goal in the 2010 FIFA World Cup Final?",
+        "options": ["XAVI", "DAVID VILLA", "CESC FABREGAS", "FERNANDO TORRES"],
+        "validAnswers": [
+          { "id": "fabregas_cesc", "name": "CESC FABREGAS", "meters": 100, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" }
+        ]
+      },
+      {
+        "id": "day30_fix3",
+        "title": "NERAZZURRI BALLONS D'OR",
+        "prompt": "Name one of the 2 players to win the Ballon d'Or while playing for Inter Milan (1956–2024).",
+        "validAnswers": [
+          { "id": "matthaus_lothar", "name": "Lothar Matthaus", "meters": 66, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "ronaldo_nazario", "name": "Ronaldo", "meters": 20, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day30_fix4",
+        "title": "PARIS 2006 CHAMPIONS",
+        "prompt": "Name a player from Barcelona's starting XI in the 2006 UEFA Champions League Final against Arsenal.",
+        "validAnswers": [
+          { "id": "oleguer", "name": "Oleguer", "meters": 95, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" },
+          { "id": "edmilson", "name": "Edmilson", "meters": 82, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "giuly_ludovic", "name": "Ludovic Giuly", "meters": 76, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "van_bronckhorst_gio", "name": "Giovanni van Bronckhorst", "meters": 70, "tierKey": "worldie", "tierName": "WORLDIE!", "tierColor": "#3b82f6" },
+          { "id": "van_bommel_mark", "name": "Mark van Bommel", "meters": 64, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "marquez_rafael", "name": "Rafael Marquez", "meters": 58, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "valdes_victor", "name": "Victor Valdes", "meters": 38, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "deco", "name": "Deco", "meters": 32, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "puyol_carles", "name": "Carles Puyol", "meters": 24, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "etoo_samuel", "name": "Samuel Eto'o", "meters": 18, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "ronaldinho", "name": "Ronaldinho", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day30_fix5",
+        "title": "EVER-PRESENTS OF SPAIN",
+        "prompt": "Name one of the 3 clubs that have never been relegated from Spain's La Liga since its founding in 1929.",
+        "validAnswers": [
+          { "id": "athletic_bilbao", "name": "Athletic Bilbao", "meters": 62, "tierKey": "hollywoodBall", "tierName": "HOLLYWOOD BALL", "tierColor": "#a855f7" },
+          { "id": "barcelona", "name": "Barcelona", "meters": 14, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "real_madrid", "name": "Real Madrid", "meters": 10, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      },
+      {
+        "id": "day30_fix6_mc",
+        "title": "AMSTERDAM 96TH MINUTE",
+        "prompt": "Who scored the 96th-minute hat-trick winner that sent Tottenham to the 2019 UEFA Champions League Final?",
+        "options": ["SON HEUNG-MIN", "FERNANDO LLORENTE", "LUCAS MOURA", "DELE ALLI"],
+        "validAnswers": [
+          { "id": "moura_lucas", "name": "LUCAS MOURA", "meters": 100, "tierKey": "topBins", "tierName": "TOP BINS!", "tierColor": "#22c55e" }
+        ]
+      },
+      {
+        "id": "day30_fix7",
+        "title": "MULTIPLE FIFA THE BEST WINNERS",
+        "prompt": "Name one of the 3 players to win The Best FIFA Men's Player award multiple times (2016–2024).",
+        "validAnswers": [
+          { "id": "lewandowski_robert", "name": "Robert Lewandowski", "meters": 44, "tierKey": "throughBall", "tierName": "THROUGH BALL", "tierColor": "#eab308" },
+          { "id": "ronaldo_cristiano", "name": "Cristiano Ronaldo", "meters": 18, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" },
+          { "id": "messi_lionel", "name": "Lionel Messi", "meters": 12, "tierKey": "tapIn", "tierName": "TAP-IN", "tierColor": "#94a3b8" }
+        ]
+      }
+    ]
   }
 ]

@@ -1534,5 +1534,176 @@
     "validAnswers": [
       { "id": "richarlison", "name": "RICHARLISON", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
     ]
+  }, 
+  {
+    "id": "press_181",
+    "title": "CHAMPIONS LEAGUE HISTORY",
+    "prompt": "Which club defeated Juventus 3-1 in the 1997 UEFA Champions League Final?",
+    "options": ["Ajax", "Borussia Dortmund", "Real Madrid", "AC Milan"],
+    "validAnswers": [
+      { "id": "dortmund", "name": "BORUSSIA DORTMUND", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
+    ]
+  },
+  {
+    "id": "press_182",
+    "title": "PREMIER LEAGUE IRONMAN [TYPING]",
+    "prompt": "Which goalkeeper holds the Premier League record for most consecutive appearances (310 straight games)? [Type Surname]",
+    "validAnswers": [
+      { "id": "friedel", "name": "BRAD FRIEDEL", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
+    ]
+  },
+  {
+    "id": "press_183",
+    "title": "WORLD CUP ORIGINS",
+    "prompt": "Which nation hosted and won the very first FIFA World Cup tournament in 1930?",
+    "options": ["Brazil", "Argentina", "Uruguay", "Italy"],
+    "validAnswers": [
+      { "id": "uruguay", "name": "URUGUAY", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
+    ]
+  },
+  {
+    "id": "press_184",
+    "title": "BALLON D'OR HISTORY [TYPING]",
+    "prompt": "Which German captain won the Ballon d'Or in 1990 after lifting the FIFA World Cup in Italy? [Type Surname]",
+    "validAnswers": [
+      { "id": "matthaus", "name": "LOTHAR MATTHAUS", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
+    ]
+  },
+  {
+    "id": "press_185",
+    "title": "END OF AN ERA",
+    "prompt": "Which club ended Arsenal's legendary 49-game unbeaten Premier League run in October 2004?",
+    "options": ["Chelsea", "Liverpool", "Manchester United", "Bolton Wanderers"],
+    "validAnswers": [
+      { "id": "manutd", "name": "MANCHESTER UNITED", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
+    ]
+  },
+  {
+    "id": "press_186",
+    "title": "WORLD CUP INFAMY [TYPING]",
+    "prompt": "Who scored both the 'Hand of God' and 'Goal of the Century' in the same 1986 World Cup match against England? [Type Surname]",
+    "validAnswers": [
+      { "id": "maradona", "name": "DIEGO MARADONA", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
+    ]
+  },
+  {
+    "id": "press_187",
+    "title": "AFRICAN CHAMPIONS",
+    "prompt": "Which Cameroonian utility player won two Champions League titles with Real Madrid alongside Olympic Gold in 2000?",
+    "options": ["Alex Song", "Geremi", "Rigobert Song", "Patrick Mboma"],
+    "validAnswers": [
+      { "id": "geremi", "name": "GEREMI", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
+    ]
+  },
+  {
+    "id": "press_188",
+    "title": "SERIE A ICONS [TYPING]",
+    "prompt": "Which Argentine striker became a Fiorentina legend in the 1990s under the nickname 'Batigol'? [Type Surname]",
+    "validAnswers": [
+      { "id": "batistuta", "name": "GABRIEL BATISTUTA", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
+    ]
+  },
+  {
+    "id": "press_189",
+    "title": "LA REMONTADA",
+    "prompt": "Against which club did Barcelona overturn a 4-0 first-leg deficit to win 6-1 in the 2017 Champions League Round of 16?",
+    "options": ["AC Milan", "Arsenal", "Paris Saint-Germain", "Chelsea"],
+    "validAnswers": [
+      { "id": "psg", "name": "PARIS SAINT-GERMAIN", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
+    ]
+  },
+  {
+    "id": "press_190",
+    "title": "PREMIER LEAGUE STRIKERS [TYPING]",
+    "prompt": "Which Dutch forward won consecutive Premier League Golden Boots with Arsenal and Manchester United in 2012 and 2013? [Type Surname]",
+    "validAnswers": [
+      { "id": "vanpersie", "name": "ROBIN VAN PERSIE", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
+    ]
+  },
+  {
+    "id": "press_191",
+    "title": "COPA AMERICA DYNASTY",
+    "prompt": "Which nation won back-to-back Copa America titles in 2015 and 2016, defeating Argentina on penalties both times?",
+    "options": ["Uruguay", "Brazil", "Chile", "Colombia"],
+    "validAnswers": [
+      { "id": "chile", "name": "CHILE", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
+    ]
+  },
+  {
+    "id": "press_192",
+    "title": "EUROS FINALS [TYPING]",
+    "prompt": "Which Spanish striker scored the winning goal for Spain in the Euro 2008 Final against Germany? [Type Surname]",
+    "validAnswers": [
+      { "id": "torres", "name": "FERNANDO TORRES", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
+    ]
+  },
+  {
+    "id": "press_193",
+    "title": "GERMAN INVINCIBLES",
+    "prompt": "Which club completed the entire 2023-24 Bundesliga season unbeaten under manager Xabi Alonso?",
+    "options": ["Bayern Munich", "Borussia Dortmund", "RB Leipzig", "Bayer Leverkusen"],
+    "validAnswers": [
+      { "id": "leverkusen", "name": "BAYER LEVERKUSEN", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
+    ]
+  },
+  {
+    "id": "press_194",
+    "title": "WORLD CUP PHENOMENA [TYPING]",
+    "prompt": "Which Brazilian striker won the Golden Boot with 8 goals at the 2002 FIFA World Cup? [Type Name]",
+    "validAnswers": [
+      { "id": "ronaldo", "name": "RONALDO", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
+    ]
+  },
+  {
+    "id": "press_195",
+    "title": "PORTUGUESE PIPELINE",
+    "prompt": "From which Portuguese club did Manchester United sign both Cristiano Ronaldo and Bruno Fernandes?",
+    "options": ["Benfica", "FC Porto", "Sporting CP", "SC Braga"],
+    "validAnswers": [
+      { "id": "sporting", "name": "SPORTING CP", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
+    ]
+  },
+  {
+    "id": "press_196",
+    "title": "PREMIER LEAGUE CAPTAINS [TYPING]",
+    "prompt": "Which Belgian center-back captained Manchester City to four Premier League titles before retiring in 2020? [Type Surname]",
+    "validAnswers": [
+      { "id": "kompany", "name": "VINCENT KOMPANY", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
+    ]
+  },
+  {
+    "id": "press_197",
+    "title": "EURO 2024 CHAMPIONS",
+    "prompt": "Which nation won UEFA Euro 2024 in Germany by defeating England 2-1 in the final?",
+    "options": ["France", "Germany", "Spain", "Netherlands"],
+    "validAnswers": [
+      { "id": "spain", "name": "SPAIN", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
+    ]
+  },
+  {
+    "id": "press_198",
+    "title": "ISTANBUL COMEBACK [TYPING]",
+    "prompt": "Which Liverpool captain scored the 54th-minute header that sparked their 2005 Champions League Final comeback? [Type Surname]",
+    "validAnswers": [
+      { "id": "gerrard", "name": "STEVEN GERRARD", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
+    ]
+  },
+  {
+    "id": "press_199",
+    "title": "WORLD CUP HOSTS",
+    "prompt": "Which nation became the first host country in FIFA World Cup history to be eliminated in the group stage (in 2010)?",
+    "options": ["Japan", "South Africa", "Qatar", "Russia"],
+    "validAnswers": [
+      { "id": "southafrica", "name": "SOUTH AFRICA", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
+    ]
+  },
+  {
+    "id": "press_200",
+    "title": "SIX-TIME EUROPEAN KING [TYPING]",
+    "prompt": "Which Croatian midfielder won a record-tying 6th European Cup / Champions League title with Real Madrid in 2024? [Type Surname]",
+    "validAnswers": [
+      { "id": "modric", "name": "LUKA MODRIC", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
+    ]
   }
 ]
+

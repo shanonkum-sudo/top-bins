@@ -23,7 +23,7 @@ export function PercentileBar({ percent }) {
 
   // Dynamic Football Title Logic
   const getRankTitle = () => {
-    if (safe === 0) return '📉 RELEGATION...YIKES (BOTTOM OF THE LEAGUE)';
+    if (safe === 0) return '📉 YOU ARE GETTING RELEGATED!';
     if (safe < 30) return '🪵 LOWER TABLE SHUFFLER';
     if (safe < 60) return '⚽ MID-TABLE CLUB';
     if (safe < 90) return '🇪🇺 EUROPEAN CHALLENGER';

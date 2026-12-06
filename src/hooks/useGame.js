@@ -2,19 +2,20 @@ import { useState, useEffect, useMemo, useCallback, useRef } from 'react';
 import questionsData from '../data/questions.json';
 import pressQuestionsData from '../data/pressQuestions.json';
 import cardQuestionsData from '../data/cardQuestions.json';
+import varQuestionsData from '../data/varQuestions.json';
+import scoutQuestionsData from '../data/scoutQuestions.json';
 import { findFuzzyPlayer } from '../utils/fuzzyMatch';
 import { BANTER_LINES } from '../data/banter';
 import { sound } from '../utils/audio';
-
-// IMPORTANT: IMPORT YOUR SUPABASE CLIENT HERE.
-import { supabase } from '../utils/supabase'; 
+import { supabase } from '../utils/supabase';
 
 const BASE_SHOT_CLOCK = 20;
 const READING_SECONDS = 3;
 const TOTAL_FIXTURES = 7;
-const HARDCORE_THRESHOLD = 150; 
+const VAR_TOTAL_FIXTURES = 5;
+const HARDCORE_THRESHOLD = 150;
 
-const LAUNCH_DATE = new Date("2026-10-31T00:00:00+02:00"); 
+const LAUNCH_DATE = new Date("2026-12-07T00:00:00+02:00");
 
 function getDayNumber() {
   const now = new Date();
@@ -22,12 +23,31 @@ function getDayNumber() {
   return Math.max(0, Math.floor(diffInMs / (1000 * 60 * 60 * 24)));
 }
 
+function getTotalTimeForRound(mode, idx, hardcore) {
+  if (mode === 'endless' || mode === 'cards') {
+    const base = Math.max(8, BASE_SHOT_CLOCK - Math.floor(idx / 3) * 3);
+    return hardcore ? Math.max(6, base - 4) : base;
+  }
+  return BASE_SHOT_CLOCK;
+}
+
 function getTodaysFixtures(allGames) {
   if (!Array.isArray(allGames) || allGames.length === 0) return [];
   if (!allGames[0].fixtures) return allGames;
   const dayNum = getDayNumber();
-  const safeIndex = dayNum % allGames.length; 
+  const safeIndex = dayNum % allGames.length;
   return allGames[safeIndex]?.fixtures || [];
+}
+
+function getTodaysVarFixtures(allVarGames) {
+  if (!Array.isArray(allVarGames) || allVarGames.length === 0) return [];
+  const dayNum = getDayNumber();
+  const startIndex = (dayNum * VAR_TOTAL_FIXTURES) % allVarGames.length;
+  const fixtures = [];
+  for (let i = 0; i < VAR_TOTAL_FIXTURES; i++) {
+    fixtures.push(allVarGames[(startIndex + i) % allVarGames.length]);
+  }
+  return fixtures;
 }
 
 function getAllFixtures(allGames) {
@@ -45,44 +65,69 @@ function shuffleArray(array) {
   return arr;
 }
 
-const loadSaveData = () => {
-  const saved = localStorage.getItem('topBinsSave');
-  if (saved) return JSON.parse(saved);
-  return {
-    stats: { played: 0, currentStreak: 0, maxStreak: 0, totalDist: 0 },
-    lastPlayedDay: -1,
-    todayHistory: [],
-    todayDistance: 0
-  };
-};
+const DEFAULT_SAVE = () => ({
+  stats: { played: 0, currentStreak: 0, maxStreak: 0, totalDist: 0 },
+  lastPlayedDay: -1,
+  todayHistory: [],
+  todayDistance: 0,
+  inProgressRun: null
+});
 
-const logContestedAnswer = (questionPrompt, answerText, source = 'VAR') => {
+const loadSaveData = (key = 'topBinsSave', currentDayNum) => {
   try {
-    const existing = JSON.parse(localStorage.getItem('topBinsContestedAnswers') || '[]');
-    existing.push({
-      question: questionPrompt,
-      contestedAnswer: answerText,
-      source,
-      timestamp: new Date().toISOString()
-    });
-    localStorage.setItem('topBinsContestedAnswers', JSON.stringify(existing));
+    const saved = localStorage.getItem(key);
+    if (!saved) return DEFAULT_SAVE();
+    const parsed = JSON.parse(saved);
+    const base = DEFAULT_SAVE();
+
+    let loadedSave = {
+      ...base,
+      ...parsed,
+      stats: { ...base.stats, ...(parsed && parsed.stats) },
+      todayHistory: Array.isArray(parsed && parsed.todayHistory) ? parsed.todayHistory : [],
+    };
+
+    if (loadedSave.lastPlayedDay !== -1 && loadedSave.lastPlayedDay < currentDayNum - 1) {
+      loadedSave.stats.currentStreak = 0;
+    }
+
+    if (loadedSave.inProgressRun && loadedSave.inProgressRun.dayNum !== currentDayNum) {
+      loadedSave.inProgressRun = null;
+    }
+
+    return loadedSave;
   } catch (e) {
-    console.warn('Could not log contested answer', e);
+    console.warn('Could not read save data, starting fresh', e);
+    return DEFAULT_SAVE();
   }
 };
 
-// ==========================================
-// BACKGROUND GUESS LOGGER
-// ==========================================
-const logPlayerGuess = async (rawGuess, mode, currentQ) => {
+const logContestedAnswer = (questionPrompt, answerText, source = 'POST_MATCH_REPORT') => {
   try {
-    supabase.from('guess_logs').insert([
-      {
-        guess: rawGuess,
-        game_mode: mode,
-        question: currentQ?.prompt || 'No question prompt'
-      }
-    ]).then(({ error }) => {
+    const existing = JSON.parse(localStorage.getItem('topBinsContestedAnswers') || '[]');
+    existing.push({ question: questionPrompt, contestedAnswer: answerText, source, timestamp: new Date().toISOString() });
+    localStorage.setItem('topBinsContestedAnswers', JSON.stringify(existing));
+  } catch (e) {
+    console.warn('Could not log contested answer locally', e);
+  }
+
+  supabase.from('contested_answers').insert([{
+    question: String(questionPrompt || 'Unknown fixture').slice(0, 500),
+    contested_answer: String(answerText || 'POST_MATCH_FLAG').slice(0, 150),
+    source,
+  }]).then(({ error }) => {
+    if (error) console.error('Failed to log contested answer to Supabase:', error);
+  });
+};
+
+const logPlayerGuess = async (rawGuess, mode, currentQ, matched) => {
+  try {
+    supabase.from('guess_logs').insert([{
+      guess: rawGuess,
+      game_mode: mode,
+      question: currentQ?.prompt || currentQ?.hint || 'No question prompt',
+      matched: matched
+    }]).then(({ error }) => {
       if (error) console.error("Guess log failed:", error);
     });
   } catch (err) {
@@ -91,20 +136,23 @@ const logPlayerGuess = async (rawGuess, mode, currentQ) => {
 };
 
 export function useGame() {
-  const [gameState, setGameState] = useState('menu'); 
-  const [gameMode, setGameMode] = useState('daily'); 
+  const currentDayNum = getDayNumber();
+
+  const [saveData, setSaveData] = useState(() => loadSaveData('topBinsSave', currentDayNum));
+  const [varSaveData, setVarSaveData] = useState(() => loadSaveData('topBinsVarSave', currentDayNum));
+  const [scoutSaveData, setScoutSaveData] = useState(() => loadSaveData('topBinsScoutSave', currentDayNum));
+
+  const [gameState, setGameState] = useState('menu');
+  const [gameMode, setGameMode] = useState('daily');
   const [fixtureIndex, setFixtureIndex] = useState(0);
-  
+
   const [isHardcoreActive, setIsHardcoreActive] = useState(false);
   const [hardcoreTransitionEvent, setHardcoreTransitionEvent] = useState(null);
 
-  const totalTime = useMemo(() => {
-    if (gameMode === 'endless' || gameMode === 'cards') {
-      const base = Math.max(8, BASE_SHOT_CLOCK - Math.floor(fixtureIndex / 3) * 3);
-      return isHardcoreActive ? Math.max(6, base - 4) : base;
-    }
-    return BASE_SHOT_CLOCK;
-  }, [gameMode, fixtureIndex, isHardcoreActive]);
+  const totalTime = useMemo(
+    () => getTotalTimeForRound(gameMode, fixtureIndex, isHardcoreActive),
+    [gameMode, fixtureIndex, isHardcoreActive]
+  );
 
   const [timeLeft, setTimeLeft] = useState(BASE_SHOT_CLOCK);
   const [readCountdown, setReadCountdown] = useState(READING_SECONDS);
@@ -113,35 +161,64 @@ export function useGame() {
   const [currentKickResult, setCurrentKickResult] = useState(null);
   const [invalidAttempt, setInvalidAttempt] = useState(null);
 
+  const [isProcessingVar, setIsProcessingVar] = useState(false);
+
   const [shuffledPressQuestions, setShuffledPressQuestions] = useState(pressQuestionsData);
   const [shuffledCardQuestions, setShuffledCardQuestions] = useState(cardQuestionsData);
-  const [pendingAutocorrect, setPendingAutocorrect] = useState(null); 
+  const [pendingAutocorrect, setPendingAutocorrect] = useState(null);
 
-  const [strikes, setStrikes] = useState(0); 
+  const [strikes, setStrikes] = useState(0);
   const [varAvailable, setVarAvailable] = useState(true);
-  const [cardEvent, setCardEvent] = useState(null); 
-  
+  const [cardEvent, setCardEvent] = useState(null);
+
   const cardTimerRef = useRef(null);
   const secondStepTimerRef = useRef(null);
   const hardcoreTimerRef = useRef(null);
+  const pendingActionTimerRef = useRef(null);
+  const rejectedGuessesMapRef = useRef({});
 
-  const [saveData, setSaveData] = useState(loadSaveData());
-  const currentDayNum = getDayNumber();
   const hasPlayedToday = saveData.lastPlayedDay === currentDayNum;
+  const hasPlayedVarToday = varSaveData.lastPlayedDay === currentDayNum || loadSaveData('topBinsVarSave', currentDayNum).lastPlayedDay === currentDayNum;
+
+  const ENABLE_SCOUT_LOCKOUT = true;
+  const hasPlayedScoutToday = ENABLE_SCOUT_LOCKOUT
+    ? (scoutSaveData.lastPlayedDay === currentDayNum || loadSaveData('topBinsScoutSave', currentDayNum).lastPlayedDay === currentDayNum)
+    : false;
 
   const todaysFixtures = useMemo(() => getTodaysFixtures(questionsData), []);
+  const todaysVarFixtures = useMemo(() => getTodaysVarFixtures(varQuestionsData), []);
+  const todaysScoutMission = useMemo(() => scoutQuestionsData[currentDayNum % scoutQuestionsData.length] || scoutQuestionsData[0], [currentDayNum]);
   const allFixturesPool = useMemo(() => getAllFixtures(questionsData), []);
 
   const activeFixtures = useMemo(() => {
     if (gameMode === 'daily') return todaysFixtures;
     if (gameMode === 'cards') return shuffledCardQuestions;
     if (gameMode === 'endless') return shuffledPressQuestions;
+    if (gameMode === 'var') return todaysVarFixtures;
     return allFixturesPool;
-  }, [gameMode, todaysFixtures, allFixturesPool, shuffledPressQuestions, shuffledCardQuestions]);
+  }, [gameMode, todaysFixtures, allFixturesPool, shuffledPressQuestions, shuffledCardQuestions, todaysVarFixtures]);
 
-  const banterIndices = useRef({
-    topBins: 0, worldie: 0, hollywoodBall: 0, throughBall: 0, tapIn: 0, timeout: 0, groan: 0
-  });
+  const allPlayersList = useMemo(() => {
+    const names = new Set();
+    const list = [];
+    const addPlayers = (questions) => {
+      questions.forEach((q) => {
+        if (q.fixtures) addPlayers(q.fixtures);
+        if (q.validAnswers) {
+          q.validAnswers.forEach((ans) => {
+            if (!names.has(ans.name)) { names.add(ans.name); list.push(ans); }
+          });
+        }
+      });
+    };
+    addPlayers(questionsData); addPlayers(pressQuestionsData); addPlayers(cardQuestionsData); addPlayers(varQuestionsData);
+    scoutQuestionsData.forEach((q) => {
+      if (!names.has(q.targetPlayer)) { names.add(q.targetPlayer); list.push({ name: q.targetPlayer }); }
+    });
+    return list;
+  }, []);
+
+  const banterIndices = useRef({ topBins: 0, worldie: 0, hollywoodBall: 0, throughBall: 0, tapIn: 0, timeout: 0, groan: 0 });
 
   const getNextBanter = (categoryKey) => {
     const pool = BANTER_LINES[categoryKey] || BANTER_LINES.tapIn;
@@ -157,43 +234,67 @@ export function useGame() {
   }, [fixtureIndex, activeFixtures]);
 
   const totalDistance = useMemo(() => {
-    if (gameMode === 'daily' && gameState === 'finished' && hasPlayedToday && history.length === 0) {
-      return saveData.todayDistance;
-    }
+    if (gameMode === 'daily' && gameState === 'finished' && hasPlayedToday && history.length === 0) return saveData.todayDistance;
+    if (gameMode === 'var' && gameState === 'finished' && hasPlayedVarToday && history.length === 0) return varSaveData.todayDistance;
     return history.reduce((sum, item) => sum + (item.meters || 0), 0);
-  }, [history, gameState, gameMode, hasPlayedToday, saveData]);
+  }, [history, gameState, gameMode, hasPlayedToday, saveData, hasPlayedVarToday, varSaveData]);
+
+  // Mid-run autosave: always store the NEXT unanswered index (history.length) to prevent reload stacking
+  useEffect(() => {
+    if (gameState === 'playing' && (gameMode === 'daily' || gameMode === 'var')) {
+      const isVar = gameMode === 'var';
+      const saveKey = isVar ? 'topBinsVarSave' : 'topBinsSave';
+      const activeSave = loadSaveData(saveKey, currentDayNum);
+
+      const updatedSave = {
+        ...activeSave,
+        inProgressRun: {
+          dayNum: currentDayNum,
+          fixtureIndex: Math.max(fixtureIndex, history.length),
+          history,
+          strikes,
+          varAvailable,
+          rejectedGuessesMap: rejectedGuessesMapRef.current
+        }
+      };
+
+      try {
+        localStorage.setItem(saveKey, JSON.stringify(updatedSave));
+      } catch (e) {
+        console.warn('Could not save mid-run progress', e);
+      }
+    }
+  }, [history, fixtureIndex, strikes, varAvailable, gameState, gameMode, currentDayNum]);
 
   const clearCardTimers = () => {
     if (cardTimerRef.current) clearTimeout(cardTimerRef.current);
     if (secondStepTimerRef.current) clearTimeout(secondStepTimerRef.current);
     if (hardcoreTimerRef.current) clearTimeout(hardcoreTimerRef.current);
+    if (pendingActionTimerRef.current) clearTimeout(pendingActionTimerRef.current);
   };
 
-  useEffect(() => {
-    return () => clearCardTimers();
-  }, []);
+  useEffect(() => { return () => clearCardTimers(); }, []);
 
+  // Only trigger Hardcore in 2-Card Sudden Death while actively playing, after previous kick clears
   useEffect(() => {
-    if ((gameMode === 'endless' || gameMode === 'cards') && !isHardcoreActive && totalDistance >= HARDCORE_THRESHOLD) {
+    if (gameState === 'playing' && gameMode === 'cards' && !isHardcoreActive && !currentKickResult && totalDistance >= HARDCORE_THRESHOLD) {
       setIsHardcoreActive(true);
       setIsTimerRunning(false);
       sound.playDoubleWhistle();
-
       setHardcoreTransitionEvent({
         title: "🚨 BALL KNOWLEDGE OVERLOAD!",
         subtitle: "SUDDEN DEATH PROTOCOL ENGAGED",
         description: "Training wheels are off. The clock is faster, and 1 wrong guess = 1 referee card!"
       });
-
       hardcoreTimerRef.current = setTimeout(() => {
         setHardcoreTransitionEvent(null);
-        setIsTimerRunning(true);
+        setTimeLeft(getTotalTimeForRound(gameMode, fixtureIndex, true));
       }, 3500);
     }
-  }, [totalDistance, gameMode, isHardcoreActive]);
+  }, [gameState, totalDistance, gameMode, fixtureIndex, isHardcoreActive, currentKickResult]);
 
   useEffect(() => {
-    if (gameState !== 'playing' || currentKickResult || cardEvent || pendingAutocorrect || hardcoreTransitionEvent) return;
+    if (gameState !== 'playing' || currentKickResult || cardEvent || pendingAutocorrect || hardcoreTransitionEvent || isProcessingVar) return;
     if (readCountdown > 0) {
       setIsTimerRunning(false);
       const timer = setTimeout(() => setReadCountdown((prev) => prev - 1), 1000);
@@ -201,52 +302,52 @@ export function useGame() {
     } else {
       setIsTimerRunning(true);
     }
-  }, [readCountdown, gameState, currentKickResult, cardEvent, pendingAutocorrect, hardcoreTransitionEvent]);
+  }, [readCountdown, gameState, currentKickResult, cardEvent, pendingAutocorrect, hardcoreTransitionEvent, isProcessingVar]);
+
+  useEffect(() => {
+    if (!isTimerRunning || gameState !== 'playing' || currentKickResult || readCountdown > 0 || cardEvent || pendingAutocorrect || hardcoreTransitionEvent || isProcessingVar) return;
+    const timer = setInterval(() => {
+      setTimeLeft((prev) => {
+        if (prev <= 1) { clearInterval(timer); return 0; }
+        return prev - 1;
+      });
+    }, 1000);
+    return () => clearInterval(timer);
+  }, [isTimerRunning, gameState, currentKickResult, readCountdown, cardEvent, pendingAutocorrect, hardcoreTransitionEvent, isProcessingVar]);
 
   const finishGame = useCallback((currentHistory, overrideDist = null) => {
     clearCardTimers();
-    const finalDist = overrideDist !== null 
-      ? overrideDist 
-      : currentHistory.reduce((sum, item) => sum + (item.meters || 0), 0);
-    
-    if (gameMode === 'daily') {
-      let newStreak = saveData.stats.currentStreak;
-      if (saveData.lastPlayedDay === currentDayNum - 1) {
-        newStreak += 1;
-      } else if (saveData.lastPlayedDay !== currentDayNum) {
-        newStreak = 1;
-      }
+    const finalDist = overrideDist !== null ? overrideDist : currentHistory.reduce((sum, item) => sum + (item.meters || 0), 0);
+
+    if (gameMode === 'daily' || gameMode === 'var') {
+      const isVar = gameMode === 'var';
+      const saveKey = isVar ? 'topBinsVarSave' : 'topBinsSave';
+      const currentSave = loadSaveData(saveKey, currentDayNum);
+
+      let newStreak = currentSave.stats.currentStreak;
+      if (currentSave.lastPlayedDay === currentDayNum - 1) newStreak += 1;
+      else if (currentSave.lastPlayedDay !== currentDayNum) newStreak = 1;
 
       const newStats = {
-        played: saveData.stats.played + 1,
+        played: currentSave.stats.played + 1,
         currentStreak: newStreak,
-        maxStreak: Math.max(saveData.stats.maxStreak, newStreak),
-        totalDist: saveData.stats.totalDist + finalDist
+        maxStreak: Math.max(currentSave.stats.maxStreak, newStreak),
+        totalDist: currentSave.stats.totalDist + finalDist
       };
 
       const newSave = {
         stats: newStats,
         lastPlayedDay: currentDayNum,
         todayHistory: currentHistory,
-        todayDistance: finalDist
+        todayDistance: finalDist,
+        inProgressRun: null
       };
 
-      localStorage.setItem('topBinsSave', JSON.stringify(newSave));
-      setSaveData(newSave);
+      try { localStorage.setItem(saveKey, JSON.stringify(newSave)); } catch (e) { console.warn('Could not save progress', e); }
+      if (isVar) setVarSaveData(newSave); else setSaveData(newSave);
 
-      // --- GUARANTEED SUPABASE INSERT ---
-      console.log("Submitting daily score to Supabase:", finalDist);
-      supabase.from('leaderboard').insert([
-        { 
-          mode: 'daily', 
-          score: finalDist 
-        }
-      ]).then(({ data, error }) => {
-        if (error) {
-          console.error("Failed to log daily run to leaderboard:", error);
-        } else {
-          console.log("Successfully logged daily run!", data);
-        }
+      supabase.from('leaderboard').insert([{ mode: gameMode, score: finalDist }]).then(({ error }) => {
+        if (error) console.error(`Failed to log ${gameMode} run:`, error);
       });
     }
 
@@ -254,11 +355,42 @@ export function useGame() {
     setHardcoreTransitionEvent(null);
     setGameState('finished');
     setIsTimerRunning(false);
+    setIsProcessingVar(false);
     setCurrentKickResult(null);
-  }, [gameMode, saveData, currentDayNum]);
+  }, [gameMode, currentDayNum]);
+
+  const finishScoutMission = useCallback((finalScore, resultStatus, finalHintIndex, finalGuessesLeft, finalGuessHistory) => {
+    const newStats = {
+      played: scoutSaveData.stats.played + 1,
+      currentStreak: resultStatus === 'won' ? (scoutSaveData.lastPlayedDay === currentDayNum - 1 ? scoutSaveData.stats.currentStreak + 1 : 1) : 0,
+      maxStreak: Math.max(scoutSaveData.stats.maxStreak, resultStatus === 'won' ? (scoutSaveData.lastPlayedDay === currentDayNum - 1 ? scoutSaveData.stats.currentStreak + 1 : 1) : 0),
+      totalDist: scoutSaveData.stats.totalDist + finalScore
+    };
+
+    const newSave = {
+      stats: newStats,
+      lastPlayedDay: currentDayNum,
+      todayScore: finalScore,
+      todayResult: resultStatus,
+      todayHintIndex: finalHintIndex,
+      todayGuessesLeft: finalGuessesLeft,
+      todayGuessHistory: finalGuessHistory
+    };
+
+    try {
+      localStorage.setItem('topBinsScoutSave', JSON.stringify(newSave));
+      localStorage.removeItem('topBinsScoutInProgress');
+      setScoutSaveData(newSave);
+    } catch (e) { console.warn('Could not save scout progress', e); }
+
+    supabase.from('leaderboard').insert([{ mode: 'scout', score: finalScore }]).then(({ error }) => {
+      if (error) console.error('Failed to log scout run:', error);
+    });
+    setGameState('finished');
+  }, [scoutSaveData, currentDayNum]);
 
   const triggerCardStrike = useCallback((contestedInput, reasonText) => {
-    if (cardEvent) return; 
+    if (cardEvent) return;
     clearCardTimers();
     setIsTimerRunning(false);
     setInvalidAttempt(null);
@@ -266,134 +398,80 @@ export function useGame() {
 
     const nextStrikes = strikes + 1;
     setStrikes(nextStrikes);
-
-    const canUseVar = varAvailable && Boolean(contestedInput);
+    const canUseVar = varAvailable;
     const windowMs = canUseVar ? 4500 : 3500;
 
     const strikeKickData = {
-      type: 'strike',
-      meters: 0,
+      type: 'strike', meters: 0,
       tierName: nextStrikes === 1 ? 'WARNING ⚠️' : nextStrikes === 2 ? 'YELLOW CARD 🟨' : 'RED CARD 🟥',
-      tierKey: 'groan',
-      tierColor: nextStrikes === 1 ? '#fb923c' : nextStrikes === 2 ? '#facc15' : '#ef4444',
-      banter: reasonText,
-      question: currentQuestion,
-      player: contestedInput ? { name: contestedInput } : null,
+      tierKey: 'groan', tierColor: nextStrikes === 1 ? '#fb923c' : nextStrikes === 2 ? '#facc15' : '#ef4444',
+      banter: reasonText, question: currentQuestion, player: contestedInput ? { name: contestedInput } : null,
       allAnswers: currentQuestion.validAnswers || [],
     };
 
-    setHistory((prev) => {
-      const updatedHistory = [...prev, strikeKickData];
+    const updatedHistory = [...history, strikeKickData];
+    setHistory(updatedHistory);
 
-      if (nextStrikes === 1) {
+    if (nextStrikes === 1) {
+      sound.playWhistle();
+      setCardEvent({ phase: 'warning', contestedInput, reason: reasonText, subCommentary: "Strict warning from the official. Calm down or get booked!", canUseVar, windowMs });
+      cardTimerRef.current = setTimeout(() => {
+        const nextIdx = fixtureIndex + 1;
+        setCardEvent(null);
+        setFixtureIndex(nextIdx);
+        setTimeLeft(getTotalTimeForRound(gameMode, nextIdx, isHardcoreActive));
+        setReadCountdown(READING_SECONDS);
+      }, windowMs);
+    } else if (nextStrikes === 2) {
+      sound.playDoubleWhistle();
+      setCardEvent({ phase: 'yellow', contestedInput, reason: reasonText, subCommentary: "A clear caution! Watch your step, you're on a tightrope now.", canUseVar, windowMs });
+      cardTimerRef.current = setTimeout(() => {
+        const nextIdx = fixtureIndex + 1;
+        setCardEvent(null);
+        setFixtureIndex(nextIdx);
+        setTimeLeft(getTotalTimeForRound(gameMode, nextIdx, isHardcoreActive));
+        setReadCountdown(READING_SECONDS);
+      }, windowMs);
+    } else {
+      sound.playDoubleWhistle();
+      setCardEvent({ phase: 'secondYellow', contestedInput, reason: '2ND YELLOW CARD...', subCommentary: "The referee reaches into the pocket once more...", canUseVar, windowMs: canUseVar ? 4800 : 3800 });
+      secondStepTimerRef.current = setTimeout(() => {
         sound.playWhistle();
-        setCardEvent({
-          phase: 'warning',
-          contestedInput,
-          reason: reasonText,
-          subCommentary: "Strict warning from the official. Calm down or get booked!",
-          canUseVar,
-          windowMs
-        });
-
-        cardTimerRef.current = setTimeout(() => {
-          setCardEvent(null);
-          setFixtureIndex((idx) => idx + 1);
-          setTimeLeft(totalTime);
-          setReadCountdown(READING_SECONDS);
-        }, windowMs);
-      } else if (nextStrikes === 2) {
-        sound.playDoubleWhistle();
-        setCardEvent({
-          phase: 'yellow',
-          contestedInput,
-          reason: reasonText,
-          subCommentary: "A clear caution! Watch your step, you're on a tightrope now.",
-          canUseVar,
-          windowMs
-        });
-
-        cardTimerRef.current = setTimeout(() => {
-          setCardEvent(null);
-          setFixtureIndex((idx) => idx + 1);
-          setTimeLeft(totalTime);
-          setReadCountdown(READING_SECONDS);
-        }, windowMs);
-      } else {
-        sound.playDoubleWhistle();
-        setCardEvent({
-          phase: 'secondYellow',
-          contestedInput,
-          reason: '2ND YELLOW CARD...',
-          subCommentary: "The referee reaches into the pocket once more...",
-          canUseVar,
-          windowMs: canUseVar ? 4800 : 3800
-        });
-
-        secondStepTimerRef.current = setTimeout(() => {
-          sound.playWhistle();
-          setCardEvent((prevEv) =>
-            prevEv && (prevEv.phase === 'secondYellow' || prevEv.phase === 'red')
-              ? { 
-                  ...prevEv, 
-                  phase: 'red', 
-                  reason: 'SENT OFF! RED CARD 🟥', 
-                  subCommentary: "Early bath! You've talked your way straight into an early shower." 
-                }
-              : prevEv
-          );
-        }, 1200);
-
-        cardTimerRef.current = setTimeout(() => {
-          finishGame(updatedHistory);
-        }, canUseVar ? 4800 : 3800);
-      }
-
-      return updatedHistory;
-    });
-  }, [cardEvent, strikes, varAvailable, currentQuestion, totalTime, finishGame]);
+        setCardEvent((prevEv) => prevEv && (prevEv.phase === 'secondYellow' || prevEv.phase === 'red') ? { ...prevEv, phase: 'red', reason: 'SENT OFF! RED CARD 🟥', subCommentary: "Early bath! You've talked your way straight into an early shower." } : prevEv);
+      }, 1200);
+      cardTimerRef.current = setTimeout(() => { finishGame(updatedHistory); }, canUseVar ? 4800 : 3800);
+    }
+  }, [cardEvent, strikes, varAvailable, currentQuestion, history, fixtureIndex, gameMode, isHardcoreActive, finishGame]);
 
   const triggerVarChallenge = () => {
     if (!cardEvent || !varAvailable || !cardEvent.canUseVar) return;
     clearCardTimers();
     sound.playBeep();
+    const isTimeoutAppeal = !cardEvent.contestedInput;
+    const contestedName = cardEvent.contestedInput || 'TIME VIOLATION APPEAL';
+    const awardedMeters = isTimeoutAppeal ? 0 : 15;
 
-    const contestedName = cardEvent.contestedInput || 'CONTESTED PLAYER';
     setVarAvailable(false);
-
-    setCardEvent({
-      phase: 'varEar',
-      contestedInput: contestedName,
-      reason: 'HOLD PLAY! CHECKING WITH VAR BOOTH...',
-      subCommentary: "The stadium holds its collective breath..."
-    });
+    setCardEvent({ phase: 'varEar', contestedInput: contestedName, reason: 'HOLD PLAY! CHECKING WITH VAR BOOTH...', subCommentary: "The stadium holds its collective breath..." });
 
     cardTimerRef.current = setTimeout(() => {
       sound.playVarBeep();
-      setCardEvent({
-        phase: 'varChecking',
-        contestedInput: contestedName,
-        reason: 'MEASURING PLAYER ELIGIBILITY...',
-        subCommentary: "Analyzing pixel frames and database logs..."
-      });
-
+      setCardEvent({ phase: 'varChecking', contestedInput: contestedName, reason: isTimeoutAppeal ? 'CHECKING SHOT CLOCK...' : 'MEASURING PLAYER ELIGIBILITY...', subCommentary: "Analyzing pixel frames and database logs..." });
       secondStepTimerRef.current = setTimeout(() => {
         sound.playDoubleWhistle();
         sound.playChime(false);
-
         setStrikes((prev) => Math.max(0, prev - 1));
-        logContestedAnswer(currentQuestion.prompt, contestedName, 'VAR_CHALLENGE');
 
         setHistory((prev) => {
           const copy = [...prev];
           if (copy.length > 0) {
             copy[copy.length - 1] = {
               type: 'hit',
-              meters: 15,
-              tierName: 'VAR OVERTURNED (+15m)',
+              meters: awardedMeters,
+              tierName: isTimeoutAppeal ? 'VAR RESCINDED (0m)' : 'VAR OVERTURNED (+15m)',
               tierKey: 'throughBall',
               tierColor: '#38bdf8',
-              banter: 'Card cancelled by VAR! Provisional 15m awarded.',
+              banter: isTimeoutAppeal ? 'Card rescinded by VAR! Play on.' : 'Card cancelled by VAR! Provisional 15m awarded.',
               question: currentQuestion,
               player: { name: `${contestedName} (VAR)` },
               allAnswers: currentQuestion.validAnswers || [],
@@ -401,18 +479,18 @@ export function useGame() {
           }
           return copy;
         });
-
         setCardEvent({
           phase: 'varCancelled',
           contestedInput: contestedName,
-          reason: 'CARD CANCELLED! +15m AWARDED',
+          meters: awardedMeters,
+          reason: isTimeoutAppeal ? 'CARD RESCINDED! PLAY ON' : 'CARD CANCELLED! +15m AWARDED',
           subCommentary: "Absolute scenes in the technical area!"
         });
-
         cardTimerRef.current = setTimeout(() => {
+          const nextIdx = fixtureIndex + 1;
           setCardEvent(null);
-          setFixtureIndex((idx) => idx + 1);
-          setTimeLeft(totalTime);
+          setFixtureIndex(nextIdx);
+          setTimeLeft(getTotalTimeForRound(gameMode, nextIdx, isHardcoreActive));
           setReadCountdown(READING_SECONDS);
         }, 2200);
       }, 2000);
@@ -422,205 +500,145 @@ export function useGame() {
   const handleTimeout = useCallback(() => {
     setIsTimerRunning(false);
     setPendingAutocorrect(null);
+    if (gameMode === 'cards' || isHardcoreActive) { triggerCardStrike('', 'SHOT CLOCK EXPIRED! DELAY OF GAME'); return; }
 
-    if (gameMode === 'cards' || isHardcoreActive) {
-      triggerCardStrike('', 'SHOT CLOCK EXPIRED! DELAY OF GAME');
-      return;
-    }
-
-    if (gameMode === 'endless') {
+    if (gameMode === 'endless' || gameMode === 'var') {
       const timeoutKick = {
-        type: 'timeout',
-        meters: 0,
-        tierName: 'SACKED IN THE MORNING',
-        tierKey: 'groan',
-        tierColor: '#ef4444',
-        banter: getNextBanter('timeout'),
-        question: currentQuestion,
-        player: null,
-        allAnswers: currentQuestion.validAnswers || [],
+        type: 'timeout', meters: 0,
+        tierName: gameMode === 'var' ? 'DECISION: NO GOAL' : 'SACKED IN THE MORNING',
+        tierKey: 'groan', tierColor: '#ef4444', banter: getNextBanter('timeout'),
+        question: currentQuestion, player: null, allAnswers: currentQuestion.validAnswers || [],
       };
-      
-      setCurrentKickResult(timeoutKick);
-      setHistory((prev) => [...prev, timeoutKick]);
 
-      setTimeout(() => {
-        finishGame([...history, timeoutKick]);
-      }, 2200);
+      if (gameMode === 'var') {
+        setIsProcessingVar(true);
+        pendingActionTimerRef.current = setTimeout(() => {
+          setIsProcessingVar(false);
+          sound.playInvalidBuzz();
+          setCurrentKickResult(timeoutKick);
+          setHistory((prev) => [...prev, timeoutKick]);
+        }, 2000);
+      } else {
+        setCurrentKickResult(timeoutKick);
+        setHistory((prev) => [...prev, timeoutKick]);
+        pendingActionTimerRef.current = setTimeout(() => { finishGame([...history, timeoutKick]); }, 2200);
+      }
       return;
     }
 
     const kickData = {
-      type: 'timeout',
-      meters: 0,
-      tierName: 'BLANKED!',
-      tierKey: 'groan',
-      tierColor: '#ef4444',
-      banter: getNextBanter('timeout'),
-      question: currentQuestion,
-      player: null,
-      allAnswers: currentQuestion.validAnswers || [],
+      type: 'timeout', meters: 0, tierName: 'BLANKED!', tierKey: 'groan', tierColor: '#ef4444',
+      banter: getNextBanter('timeout'), question: currentQuestion, player: null, allAnswers: currentQuestion.validAnswers || [],
     };
     setCurrentKickResult(kickData);
     setHistory((prev) => [...prev, kickData]);
   }, [currentQuestion, gameMode, isHardcoreActive, triggerCardStrike, finishGame, history]);
 
   useEffect(() => {
-    if (!isTimerRunning || gameState !== 'playing' || readCountdown > 0 || cardEvent || pendingAutocorrect || hardcoreTransitionEvent) return;
-    if (timeLeft <= 0) {
-      handleTimeout();
-      return;
-    }
-    const timer = setInterval(() => setTimeLeft((prev) => prev - 1), 1000);
-    return () => clearInterval(timer);
-  }, [timeLeft, isTimerRunning, gameState, readCountdown, cardEvent, pendingAutocorrect, hardcoreTransitionEvent, handleTimeout]);
-
-  const prepareDailyMatch = () => {
-    sound.playBeep();
-    setGameMode('daily');
-    setIsHardcoreActive(false);
-    setGameState('staging');
-  };
-
-  const prepareCardsMatch = () => {
-    sound.playBeep();
-    setGameMode('cards');
-    setIsHardcoreActive(false); 
-    setShuffledCardQuestions(shuffleArray(cardQuestionsData));
-    setGameState('staging');
-  };
-
-  const prepareEndlessMatch = () => {
-    sound.playBeep();
-    setGameMode('endless');
-    setIsHardcoreActive(false); 
-    setShuffledPressQuestions(shuffleArray(pressQuestionsData));
-    setGameState('staging');
-  };
-
-  const startDailyMatch = () => {
-    clearCardTimers();
-    sound.playBeep();
-    sound.stopLobbyMusic();
-    setGameState('playing');
-    setFixtureIndex(0);
-    setTimeLeft(BASE_SHOT_CLOCK);
-    setReadCountdown(READING_SECONDS);
-    setHistory([]);
-    setCurrentKickResult(null);
-    setInvalidAttempt(null);
-    setPendingAutocorrect(null);
-    setStrikes(0);
-    setVarAvailable(true);
-    setCardEvent(null);
-    setHardcoreTransitionEvent(null);
-    setIsTimerRunning(false);
-  };
-
-  const nextFixture = () => {
-    sound.playBeep();
-    setPendingAutocorrect(null);
-    
-    if (gameMode === 'daily' && fixtureIndex + 1 >= TOTAL_FIXTURES) {
-      const updatedHistory = currentKickResult ? [...history, currentKickResult] : history;
-      const currentTotalDist = updatedHistory.reduce((sum, item) => sum + (item.meters || 0), 0);
-      finishGame(updatedHistory, currentTotalDist);
-    } else {
-      setCurrentKickResult(null);
-      setInvalidAttempt(null);
-      setFixtureIndex((prev) => prev + 1);
-      setTimeLeft(totalTime);
-      setReadCountdown(READING_SECONDS);
-      setIsTimerRunning(false);
-    }
-  };
-
-  const goToMenu = () => {
-    clearCardTimers();
-    sound.playBeep();
-    setCardEvent(null);
-    setHardcoreTransitionEvent(null);
-    setGameState('menu');
-    setCurrentKickResult(null);
-    setPendingAutocorrect(null);
-  };
-
-  const viewTodaysResults = () => {
-    sound.playBeep();
-    setGameMode('daily');
-    setHistory(saveData.todayHistory);
-    setGameState('finished');
-  };
+    if (timeLeft === 0 && isTimerRunning && !isProcessingVar && gameState === 'playing' && !currentKickResult) handleTimeout();
+  }, [timeLeft, isTimerRunning, isProcessingVar, gameState, currentKickResult, handleTimeout]);
 
   const commitMatchedAnswer = (matchedAnswer) => {
-    setIsTimerRunning(false);
-    setInvalidAttempt(null);
-    setPendingAutocorrect(null);
-
+    setIsTimerRunning(false); setInvalidAttempt(null); setPendingAutocorrect(null);
     const isFlatMode = gameMode === 'endless';
+    const finalTierName = isFlatMode ? 'SPOT ON (+15)' : matchedAnswer.tierName;
+
     const kickData = {
-      type: 'hit',
-      meters: isFlatMode ? 15 : matchedAnswer.meters,
-      tierName: isFlatMode ? 'SPOT ON (+15)' : matchedAnswer.tierName,
-      tierKey: matchedAnswer.tierKey,
-      tierColor: matchedAnswer.tierColor,
-      banter: getNextBanter(matchedAnswer.tierKey),
-      player: matchedAnswer,
-      question: currentQuestion,
-      allAnswers: currentQuestion.validAnswers || [],
+      type: 'hit', meters: isFlatMode ? 15 : matchedAnswer.meters, tierName: finalTierName, tierKey: matchedAnswer.tierKey,
+      tierColor: matchedAnswer.tierColor, banter: getNextBanter(matchedAnswer.tierKey),
+      player: matchedAnswer, question: currentQuestion, allAnswers: currentQuestion.validAnswers || [],
     };
 
-    setCurrentKickResult(kickData);
-    setHistory((prev) => [...prev, kickData]);
-
-    if (gameMode === 'endless') {
-      setTimeout(() => {
-        nextFixture();
-      }, 1600);
+    if (gameMode === 'var') {
+      setIsProcessingVar(true);
+      pendingActionTimerRef.current = setTimeout(() => {
+        setIsProcessingVar(false);
+        setCurrentKickResult(kickData);
+        setHistory((prev) => [...prev, kickData]);
+      }, 2000);
+    } else {
+      setCurrentKickResult(kickData);
+      setHistory((prev) => [...prev, kickData]);
+      if (gameMode === 'endless') {
+        pendingActionTimerRef.current = setTimeout(() => nextFixture(), 1600);
+      }
     }
   };
 
   const shoot = (inputName, forceConfirm = false) => {
-    if (gameState !== 'playing' || currentKickResult || readCountdown > 0 || cardEvent || hardcoreTransitionEvent) return;
-    
-    const rawGuess = inputName.trim();
-    if (rawGuess) {
-      logPlayerGuess(rawGuess, gameMode, currentQuestion);
-    }
+    if (gameState !== 'playing' || currentKickResult || readCountdown > 0 || cardEvent || hardcoreTransitionEvent || isProcessingVar) return;
 
     const validPool = currentQuestion.validAnswers || [];
-    const matchResult = findFuzzyPlayer(inputName, validPool);
+    const rawGuess = inputName.trim();
+    const cleanInput = rawGuess.toLowerCase();
+    const isMultipleChoice = Array.isArray(currentQuestion.options) && currentQuestion.options.length > 0;
+    const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toLowerCase();
+
+    // Strict exact match (accent-insensitive) for Multiple Choice; fuzzy match for free text
+    let matchResult = null;
+    if (isMultipleChoice) {
+      const exactPlayer = validPool.find((ans) => norm(ans.name) === norm(rawGuess));
+      if (exactPlayer) matchResult = { player: exactPlayer, isExact: true };
+    } else {
+      matchResult = findFuzzyPlayer(inputName, validPool);
+    }
+
+    if (rawGuess) { logPlayerGuess(rawGuess, gameMode, currentQuestion, Boolean(matchResult)); }
 
     if (!matchResult) {
-      setPendingAutocorrect(null);
+      const qKey = currentQuestion?.prompt || currentQuestion?.hint;
+      if (qKey && rawGuess) {
+        const prevMisses = rejectedGuessesMapRef.current[qKey] || [];
+        if (!prevMisses.some((g) => g.toLowerCase() === rawGuess.toLowerCase())) {
+          rejectedGuessesMapRef.current[qKey] = [...prevMisses, rawGuess];
+        }
+      }
 
-      if (isHardcoreActive) { 
-        triggerCardStrike(inputName.trim().toUpperCase(), `"${inputName.trim().toUpperCase()}" IS INCORRECT!`);
+      setPendingAutocorrect(null);
+      if (isHardcoreActive) { triggerCardStrike(rawGuess.toUpperCase(), `"${rawGuess.toUpperCase()}" IS INCORRECT!`); return; }
+
+      if (gameMode === 'endless' || gameMode === 'var') {
+        const wrongKick = {
+          type: 'miss', meters: 0, tierName: gameMode === 'var' ? 'DECISION: NO GOAL' : 'SACKED IN THE MORNING',
+          tierKey: 'groan', tierColor: '#ef4444', banter: `Incorrect guess "${inputName}".`,
+          question: currentQuestion, player: { name: inputName }, allAnswers: validPool,
+        };
+
+        if (gameMode === 'var') {
+          setIsTimerRunning(false); setIsProcessingVar(true);
+          pendingActionTimerRef.current = setTimeout(() => {
+            setIsProcessingVar(false);
+            sound.playInvalidBuzz();
+            setCurrentKickResult(wrongKick);
+            setHistory((prev) => [...prev, wrongKick]);
+          }, 2000);
+        } else {
+          sound.playInvalidBuzz();
+          const updatedHistory = [...history, wrongKick];
+          setCurrentKickResult(wrongKick);
+          setHistory(updatedHistory);
+          pendingActionTimerRef.current = setTimeout(() => finishGame(updatedHistory), 2200);
+        }
         return;
       }
 
-      if (gameMode === 'endless') {
+      // Prevent brute-forcing Daily / Cards multiple-choice buttons
+      if (isMultipleChoice) {
+        setIsTimerRunning(false);
         sound.playInvalidBuzz();
-        const wrongKick = {
-          type: 'miss',
+        const mcMiss = {
+          type: 'timeout',
           meters: 0,
-          tierName: 'SACKED IN THE MORNING',
+          tierName: 'WRONG OPTION! (0m)',
           tierKey: 'groan',
           tierColor: '#ef4444',
-          banter: `Incorrect guess "${inputName}". Sacked!`,
+          banter: `"${rawGuess}" was incorrect.`,
           question: currentQuestion,
-          player: { name: inputName },
+          player: { name: rawGuess },
           allAnswers: validPool,
         };
-
-        setCurrentKickResult(wrongKick);
-        setHistory((prev) => {
-          const updated = [...prev, wrongKick];
-          setTimeout(() => {
-            finishGame(updated);
-          }, 2200);
-          return updated;
-        });
+        setCurrentKickResult(mcMiss);
+        setHistory((prev) => [...prev, mcMiss]);
         return;
       }
 
@@ -630,66 +648,109 @@ export function useGame() {
       return;
     }
 
-    const cleanInput = inputName.trim().toLowerCase();
     const targetName = matchResult.player.name.toLowerCase();
     const isExactOrPart = matchResult.isExact || cleanInput === targetName || targetName.includes(cleanInput);
-    
-    const isMultipleChoice = Array.isArray(currentQuestion.options) && currentQuestion.options.length > 0;
 
-    if (isExactOrPart || forceConfirm || isMultipleChoice) {
-      commitMatchedAnswer(matchResult.player);
-    } else {
-      sound.playBeep();
-      setIsTimerRunning(false);
-      setPendingAutocorrect({
-        matchedAnswer: matchResult.player,
-        rawInput: inputName
-      });
-    }
+    if (isExactOrPart || forceConfirm || isMultipleChoice) commitMatchedAnswer(matchResult.player);
+    else { sound.playBeep(); setIsTimerRunning(false); setPendingAutocorrect({ matchedAnswer: matchResult.player, rawInput: inputName }); }
   };
 
-  const cancelAutocorrect = () => {
-    sound.playBeep();
-    setPendingAutocorrect(null);
-    setIsTimerRunning(true);
-  };
+  const cancelAutocorrect = () => { sound.playBeep(); setPendingAutocorrect(null); setIsTimerRunning(true); };
 
   const reportMissingPostMatch = (questionPrompt, playerInput) => {
     sound.playBeep();
-    logContestedAnswer(questionPrompt, playerInput || 'POST_MATCH_FLAG', 'POST_MATCH_REPORT');
+    const typedMisses = rejectedGuessesMapRef.current[questionPrompt];
+    const loggedAnswer = typedMisses?.length
+      ? typedMisses.join(', ')
+      : (playerInput || 'POST_MATCH_FLAG');
+    logContestedAnswer(questionPrompt, loggedAnswer, 'POST_MATCH_REPORT');
+  };
+
+  const startDailyMatch = () => {
+    clearCardTimers(); sound.playBeep(); sound.stopLobbyMusic(); setGameState('playing');
+
+    const saveKey = gameMode === 'var' ? 'topBinsVarSave' : 'topBinsSave';
+    const freshSave = loadSaveData(saveKey, currentDayNum);
+
+    if ((gameMode === 'daily' || gameMode === 'var') && freshSave.inProgressRun && freshSave.inProgressRun.dayNum === currentDayNum) {
+      const {
+        fixtureIndex: savedIdx,
+        history: savedHist,
+        strikes: savedStrikes,
+        varAvailable: savedVar,
+        rejectedGuessesMap: savedMisses
+      } = freshSave.inProgressRun;
+      const targetTotal = gameMode === 'var' ? VAR_TOTAL_FIXTURES : TOTAL_FIXTURES;
+      const resumeIdx = Math.max(savedIdx || 0, (savedHist || []).length);
+
+      rejectedGuessesMapRef.current = savedMisses || {};
+
+      if (resumeIdx >= targetTotal) {
+        setHistory(savedHist || []);
+        finishGame(savedHist || []);
+        return;
+      }
+
+      setFixtureIndex(resumeIdx);
+      setHistory(savedHist || []);
+      setStrikes(savedStrikes || 0);
+      setVarAvailable(savedVar ?? true);
+    } else {
+      rejectedGuessesMapRef.current = {};
+      setFixtureIndex(0); setHistory([]); setStrikes(0); setVarAvailable(true);
+    }
+
+    setTimeLeft(BASE_SHOT_CLOCK); setReadCountdown(READING_SECONDS);
+    setCurrentKickResult(null); setInvalidAttempt(null); setPendingAutocorrect(null);
+    setCardEvent(null); setHardcoreTransitionEvent(null); setIsProcessingVar(false); setIsTimerRunning(false);
+  };
+
+  const startScoutMatch = () => { sound.playBeep(); sound.stopLobbyMusic(); setGameState('playing'); };
+
+  const nextFixture = () => {
+    clearCardTimers();
+    sound.playBeep(); setPendingAutocorrect(null); setIsProcessingVar(false);
+    const isDailyFinished = gameMode === 'daily' && fixtureIndex + 1 >= TOTAL_FIXTURES;
+    const isVarFinished = gameMode === 'var' && fixtureIndex + 1 >= VAR_TOTAL_FIXTURES;
+
+    if (isDailyFinished || isVarFinished) {
+      const currentTotalDist = history.reduce((sum, item) => sum + (item.meters || 0), 0);
+      finishGame(history, currentTotalDist);
+    } else {
+      const nextIdx = fixtureIndex + 1;
+      setCurrentKickResult(null);
+      setInvalidAttempt(null);
+      setFixtureIndex(nextIdx);
+      setTimeLeft(getTotalTimeForRound(gameMode, nextIdx, isHardcoreActive));
+      setReadCountdown(READING_SECONDS);
+      setIsTimerRunning(false);
+    }
+  };
+
+  const goToMenu = () => {
+    clearCardTimers(); sound.playBeep();
+    rejectedGuessesMapRef.current = {};
+    setCardEvent(null); setHardcoreTransitionEvent(null); setIsProcessingVar(false);
+    setIsHardcoreActive(false); setHistory([]); setStrikes(0);
+    setGameState('menu'); setCurrentKickResult(null); setPendingAutocorrect(null);
   };
 
   return {
-    gameState,
-    gameMode,
-    fixtureIndex,
-    totalFixtures: TOTAL_FIXTURES,
-    currentQuestion,
-    timeLeft,
-    readCountdown,
-    totalTime,
-    totalDistance,
-    history,
-    currentKickResult,
-    invalidAttempt,
-    pendingAutocorrect,
-    strikes,
-    varAvailable,
-    cardEvent,
-    hardcoreTransitionEvent,
-    isHardcoreActive,
-    triggerVarChallenge,
-    reportMissingPostMatch,
-    stats: saveData.stats,
-    hasPlayedToday,
-    shoot,
-    cancelAutocorrect,
-    nextFixture,
-    prepareDailyMatch,
-    prepareCardsMatch,
-    prepareEndlessMatch,
-    startDailyMatch,
-    goToMenu,
-    viewTodaysResults
+    currentDayNum,
+    gameState, gameMode, fixtureIndex, totalFixtures: gameMode === 'var' ? VAR_TOTAL_FIXTURES : TOTAL_FIXTURES,
+    currentQuestion, timeLeft, readCountdown, totalTime, totalDistance, history, currentKickResult, invalidAttempt, pendingAutocorrect,
+    strikes, varAvailable, cardEvent, hardcoreTransitionEvent, isHardcoreActive, isProcessingVar,
+    triggerVarChallenge, reportMissingPostMatch, shoot, cancelAutocorrect, nextFixture, startDailyMatch, goToMenu,
+
+    allPlayersList, todaysScoutMission, hasPlayedScoutToday, finishScoutMission, startScoutMatch, scoutSaveData,
+    stats: saveData.stats, hasPlayedToday, viewTodaysResults: () => { sound.playBeep(); setGameMode('daily'); setHistory(saveData.todayHistory); setGameState('finished'); },
+    varStats: varSaveData.stats, hasPlayedVarToday, viewTodaysVarResults: () => { sound.playBeep(); setGameMode('var'); setHistory(varSaveData.todayHistory); setGameState('finished'); },
+    viewTodaysScoutResults: () => { sound.playBeep(); setGameMode('scout'); setGameState('finished'); },
+
+    prepareDailyMatch: () => { sound.playBeep(); setGameMode('daily'); setHistory([]); setIsHardcoreActive(false); setGameState('staging'); },
+    prepareCardsMatch: () => { sound.playBeep(); setGameMode('cards'); setHistory([]); setIsHardcoreActive(false); setShuffledCardQuestions(shuffleArray(cardQuestionsData)); setGameState('staging'); },
+    prepareEndlessMatch: () => { sound.playBeep(); setGameMode('endless'); setHistory([]); setIsHardcoreActive(false); setShuffledPressQuestions(shuffleArray(pressQuestionsData)); setGameState('staging'); },
+    prepareVarMatch: () => { sound.playBeep(); setGameMode('var'); setHistory([]); setIsHardcoreActive(false); setGameState('staging'); },
+    prepareScoutMatch: () => { sound.playBeep(); setGameMode('scout'); setHistory([]); setIsHardcoreActive(false); setGameState('staging'); }
   };
 }

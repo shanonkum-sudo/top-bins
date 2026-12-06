@@ -34,7 +34,7 @@ export default function ArcadePitch({
 
     const targetMeters = currentKickResult.meters || 0;
     let startTimestamp = null;
-    const duration = 2500; 
+    const duration = 2500;
 
     const step = (timestamp) => {
       if (!startTimestamp) startTimestamp = timestamp;
@@ -372,7 +372,7 @@ export default function ArcadePitch({
                   ✅ CARD CANCELLED!
                 </div>
                 <div className="text-sm font-mono font-black text-green-400 mt-1">
-                  +15m PROVISIONAL GOAL
+                  {cardEvent.meters === 0 ? 'CARD RESCINDED • 0m' : '+15m PROVISIONAL GOAL'}
                 </div>
                 {cardEvent.subCommentary && (
                   <div className="text-[7px] text-gray-300 mt-1 italic">
@@ -387,9 +387,11 @@ export default function ArcadePitch({
         {flightPhase === 'revealed' && currentKickResult?.type === 'timeout' && (
           <div className="absolute inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-xs p-3 pointer-events-auto">
             <div className="bg-gray-950 border-4 border-red-600 p-4 rounded text-center shadow-2xl max-w-xs relative z-50">
-              <div className="text-2xl mb-1">⏱️ 🛑</div>
+              <div className="text-2xl mb-1">
+                {currentKickResult.tierName?.includes('WRONG OPTION') ? '❌' : '⏱️ 🛑'}
+              </div>
               <div className="text-xs font-black text-red-500 uppercase tracking-widest">
-                BLANKED! OUT OF TIME
+                {currentKickResult.tierName?.includes('WRONG OPTION') ? 'WRONG OPTION!' : 'BLANKED! OUT OF TIME'}
               </div>
               <div className="text-[8px] text-gray-300 mt-2 italic leading-relaxed">
                 "{currentKickResult.banter}"

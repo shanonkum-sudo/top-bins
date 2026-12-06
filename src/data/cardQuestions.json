@@ -2065,5 +2065,180 @@
       { "id": "drogba", "name": "DIDIER DROGBA", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" },
       { "id": "mane", "name": "SADIO MANE", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" }
     ]
+  }, 
+  {
+    "id": "card_fixture_141",
+    "title": "GERMANY ALL-TIME TOP SCORERS (TOP 10)",
+    "prompt": "Name a player in the Top 10 for the most all-time goals scored for the Germany Men's National Team.",
+    "validAnswers": [
+      { "id": "bierhoff", "name": "OLIVER BIERHOFF", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" },
+      { "id": "seeler", "name": "UWE SEELER", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" },
+      { "id": "voller", "name": "RUDI VOLLER", "meters": 80, "tierName": "WORLDIE", "tierKey": "worldie", "tierColor": "#3b82f6" },
+      { "id": "klinsmann", "name": "JURGEN KLINSMANN", "meters": 80, "tierName": "WORLDIE", "tierKey": "worldie", "tierColor": "#3b82f6" },
+      { "id": "rummenigge", "name": "KARL-HEINZ RUMMENIGGE", "meters": 60, "tierName": "HOLLYWOOD", "tierKey": "hollywoodBall", "tierColor": "#a855f7" },
+      { "id": "ballack", "name": "MICHAEL BALLACK", "meters": 60, "tierName": "HOLLYWOOD", "tierKey": "hollywoodBall", "tierColor": "#a855f7" },
+      { "id": "podolski", "name": "LUKAS PODOLSKI", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "muller_g", "name": "GERD MULLER", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "muller_t", "name": "THOMAS MULLER", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" },
+      { "id": "klose", "name": "MIROSLAV KLOSE", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" }
+    ]
+  },
+  {
+    "id": "card_fixture_142",
+    "title": "PORTUGAL ALL-TIME TOP SCORERS (TOP 10)",
+    "prompt": "Name a player in the Top 10 for the most all-time goals scored for the Portugal Men's National Team.",
+    "validAnswers": [
+      { "id": "joao_pinto", "name": "JOAO PINTO", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" },
+      { "id": "postiga", "name": "HELDER POSTIGA", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" },
+      { "id": "nuno_gomes", "name": "NUNO GOMES", "meters": 80, "tierName": "WORLDIE", "tierKey": "worldie", "tierColor": "#3b82f6" },
+      { "id": "rui_costa", "name": "RUI COSTA", "meters": 80, "tierName": "WORLDIE", "tierKey": "worldie", "tierColor": "#3b82f6" },
+      { "id": "jota", "name": "DIOGO JOTA", "meters": 60, "tierName": "HOLLYWOOD", "tierKey": "hollywoodBall", "tierColor": "#a855f7" },
+      { "id": "bruno", "name": "BRUNO FERNANDES", "meters": 60, "tierName": "HOLLYWOOD", "tierKey": "hollywoodBall", "tierColor": "#a855f7" },
+      { "id": "pauleta", "name": "PAULETA", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "eusebio", "name": "EUSEBIO", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "figo", "name": "LUIS FIGO", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" },
+      { "id": "ronaldo", "name": "CRISTIANO RONALDO", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" }
+    ]
+  },
+  {
+    "id": "card_fixture_143",
+    "title": "LIVERPOOL 2022 UCL FINAL STARTING XI",
+    "prompt": "Name a starting player for Liverpool in the 2022 Champions League Final against Real Madrid.",
+    "validAnswers": [
+      { "id": "konate", "name": "IBRAHIMA KONATE", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" },
+      { "id": "thiago", "name": "THIAGO ALCANTARA", "meters": 80, "tierName": "WORLDIE", "tierKey": "worldie", "tierColor": "#3b82f6" },
+      { "id": "fabinho", "name": "FABINHO", "meters": 80, "tierName": "WORLDIE", "tierKey": "worldie", "tierColor": "#3b82f6" },
+      { "id": "henderson", "name": "JORDAN HENDERSON", "meters": 60, "tierName": "HOLLYWOOD", "tierKey": "hollywoodBall", "tierColor": "#a855f7" },
+      { "id": "diaz", "name": "LUIS DIAZ", "meters": 60, "tierName": "HOLLYWOOD", "tierKey": "hollywoodBall", "tierColor": "#a855f7" },
+      { "id": "robertson", "name": "ANDY ROBERTSON", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "trent", "name": "TRENT ALEXANDER-ARNOLD", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "alisson", "name": "ALISSON", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "vandijk", "name": "VIRGIL VAN DIJK", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" },
+      { "id": "mane", "name": "SADIO MANE", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" },
+      { "id": "salah", "name": "MOHAMED SALAH", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" }
+    ]
+  },
+  {
+    "id": "card_fixture_144",
+    "title": "REAL MADRID 2024 UCL FINAL STARTING XI",
+    "prompt": "Name a starting player for Real Madrid in the 2024 Champions League Final against Borussia Dortmund.",
+    "validAnswers": [
+      { "id": "mendy", "name": "FERLAND MENDY", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" },
+      { "id": "nacho", "name": "NACHO", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" },
+      { "id": "camavinga", "name": "EDUARDO CAMAVINGA", "meters": 80, "tierName": "WORLDIE", "tierKey": "worldie", "tierColor": "#3b82f6" },
+      { "id": "rudiger", "name": "ANTONIO RUDIGER", "meters": 80, "tierName": "WORLDIE", "tierKey": "worldie", "tierColor": "#3b82f6" },
+      { "id": "valverde", "name": "FEDERICO VALVERDE", "meters": 60, "tierName": "HOLLYWOOD", "tierKey": "hollywoodBall", "tierColor": "#a855f7" },
+      { "id": "carvajal", "name": "DANI CARVAJAL", "meters": 60, "tierName": "HOLLYWOOD", "tierKey": "hollywoodBall", "tierColor": "#a855f7" },
+      { "id": "rodrygo", "name": "RODRYGO", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "courtois", "name": "THIBAUT COURTOIS", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "kroos", "name": "TONI KROOS", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" },
+      { "id": "bellingham", "name": "JUDE BELLINGHAM", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" },
+      { "id": "vinicius", "name": "VINICIUS JUNIOR", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" }
+    ]
+  },
+  {
+    "id": "card_fixture_145",
+    "title": "SPAIN EURO 2024 FINAL STARTING XI",
+    "prompt": "Name a starting player for Spain in the Euro 2024 Final against England.",
+    "validAnswers": [
+      { "id": "le_normand", "name": "ROBIN LE NORMAND", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" },
+      { "id": "fabian", "name": "FABIAN RUIZ", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" },
+      { "id": "simon", "name": "UNAI SIMON", "meters": 80, "tierName": "WORLDIE", "tierKey": "worldie", "tierColor": "#3b82f6" },
+      { "id": "laporte", "name": "AYMERIC LAPORTE", "meters": 80, "tierName": "WORLDIE", "tierKey": "worldie", "tierColor": "#3b82f6" },
+      { "id": "cucurella", "name": "MARC CUCURELLA", "meters": 60, "tierName": "HOLLYWOOD", "tierKey": "hollywoodBall", "tierColor": "#a855f7" },
+      { "id": "olmo", "name": "DANI OLMO", "meters": 60, "tierName": "HOLLYWOOD", "tierKey": "hollywoodBall", "tierColor": "#a855f7" },
+      { "id": "morata", "name": "ALVARO MORATA", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "carvajal", "name": "DANI CARVAJAL", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "rodri", "name": "RODRI", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" },
+      { "id": "williams", "name": "NICO WILLIAMS", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" },
+      { "id": "yamal", "name": "LAMINE YAMAL", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" }
+    ]
+  },
+  {
+    "id": "card_fixture_146",
+    "title": "ENGLAND EURO 2024 FINAL STARTING XI",
+    "prompt": "Name a starting player for England in the Euro 2024 Final against Spain.",
+    "validAnswers": [
+      { "id": "guehi", "name": "MARC GUEHI", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" },
+      { "id": "mainoo", "name": "KOBBIE MAINOO", "meters": 80, "tierName": "WORLDIE", "tierKey": "worldie", "tierColor": "#3b82f6" },
+      { "id": "shaw", "name": "LUKE SHAW", "meters": 80, "tierName": "WORLDIE", "tierKey": "worldie", "tierColor": "#3b82f6" },
+      { "id": "walker", "name": "KYLE WALKER", "meters": 60, "tierName": "HOLLYWOOD", "tierKey": "hollywoodBall", "tierColor": "#a855f7" },
+      { "id": "stones", "name": "JOHN STONES", "meters": 60, "tierName": "HOLLYWOOD", "tierKey": "hollywoodBall", "tierColor": "#a855f7" },
+      { "id": "pickford", "name": "JORDAN PICKFORD", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "rice", "name": "DECLAN RICE", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "foden", "name": "PHIL FODEN", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "saka", "name": "BUKAYO SAKA", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" },
+      { "id": "bellingham", "name": "JUDE BELLINGHAM", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" },
+      { "id": "kane", "name": "HARRY KANE", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" }
+    ]
+  },
+  {
+    "id": "card_fixture_147",
+    "title": "MANCHESTER UNITED ALL-TIME TOP SCORERS (TOP 10)",
+    "prompt": "Name a player in the Top 10 for the most all-time goals scored for Manchester United.",
+    "validAnswers": [
+      { "id": "spence", "name": "JOE SPENCE", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" },
+      { "id": "viollet", "name": "DENNIS VIOLLET", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" },
+      { "id": "rowley", "name": "JACK ROWLEY", "meters": 80, "tierName": "WORLDIE", "tierKey": "worldie", "tierColor": "#3b82f6" },
+      { "id": "hughes", "name": "MARK HUGHES", "meters": 80, "tierName": "WORLDIE", "tierKey": "worldie", "tierColor": "#3b82f6" },
+      { "id": "law", "name": "DENIS LAW", "meters": 60, "tierName": "HOLLYWOOD", "tierKey": "hollywoodBall", "tierColor": "#a855f7" },
+      { "id": "scholes", "name": "PAUL SCHOLES", "meters": 60, "tierName": "HOLLYWOOD", "tierKey": "hollywoodBall", "tierColor": "#a855f7" },
+      { "id": "best", "name": "GEORGE BEST", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "giggs", "name": "RYAN GIGGS", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "charlton", "name": "BOBBY CHARLTON", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" },
+      { "id": "rooney", "name": "WAYNE ROONEY", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" }
+    ]
+  },
+  {
+    "id": "card_fixture_148",
+    "title": "ARSENAL ALL-TIME TOP SCORERS (TOP 10)",
+    "prompt": "Name a player in the Top 10 for the most all-time goals scored for Arsenal.",
+    "validAnswers": [
+      { "id": "jack", "name": "DAVID JACK", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" },
+      { "id": "hulme", "name": "JOE HULME", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" },
+      { "id": "lishman", "name": "DOUG LISHMAN", "meters": 80, "tierName": "WORLDIE", "tierKey": "worldie", "tierColor": "#3b82f6" },
+      { "id": "brain", "name": "JIMMY BRAIN", "meters": 80, "tierName": "WORLDIE", "tierKey": "worldie", "tierColor": "#3b82f6" },
+      { "id": "drake", "name": "TED DRAKE", "meters": 60, "tierName": "HOLLYWOOD", "tierKey": "hollywoodBall", "tierColor": "#a855f7" },
+      { "id": "radford", "name": "JOHN RADFORD", "meters": 60, "tierName": "HOLLYWOOD", "tierKey": "hollywoodBall", "tierColor": "#a855f7" },
+      { "id": "bastin", "name": "CLIFF BASTIN", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "vanpersie", "name": "ROBIN VAN PERSIE", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "wright", "name": "IAN WRIGHT", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" },
+      { "id": "henry", "name": "THIERRY HENRY", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" }
+    ]
+  },
+  {
+    "id": "card_fixture_149",
+    "title": "SPAIN ALL-TIME TOP SCORERS (TOP 10)",
+    "prompt": "Name a player in the Top 10 for the most all-time goals scored for the Spain Men's National Team.",
+    "validAnswers": [
+      { "id": "salinas", "name": "JULIO SALINAS", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" },
+      { "id": "butragueno", "name": "EMILIO BUTRAGUENO", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" },
+      { "id": "distefano", "name": "ALFREDO DI STEFANO", "meters": 80, "tierName": "WORLDIE", "tierKey": "worldie", "tierColor": "#3b82f6" },
+      { "id": "hierro", "name": "FERNANDO HIERRO", "meters": 80, "tierName": "WORLDIE", "tierKey": "worldie", "tierColor": "#3b82f6" },
+      { "id": "morientes", "name": "FERNANDO MORIENTES", "meters": 60, "tierName": "HOLLYWOOD", "tierKey": "hollywoodBall", "tierColor": "#a855f7" },
+      { "id": "silva", "name": "DAVID SILVA", "meters": 60, "tierName": "HOLLYWOOD", "tierKey": "hollywoodBall", "tierColor": "#a855f7" },
+      { "id": "morata", "name": "ALVARO MORATA", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "torres", "name": "FERNANDO TORRES", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "raul", "name": "RAUL", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" },
+      { "id": "villa", "name": "DAVID VILLA", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" }
+    ]
+  },
+  {
+    "id": "card_fixture_150",
+    "title": "NETHERLANDS ALL-TIME TOP SCORERS (TOP 10)",
+    "prompt": "Name a player in the Top 10 for the most all-time goals scored for the Netherlands Men's National Team.",
+    "validAnswers": [
+      { "id": "lenstra", "name": "ABE LENSTRA", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" },
+      { "id": "wilkes", "name": "FAAS WILKES", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" },
+      { "id": "cruyff", "name": "JOHAN CRUYFF", "meters": 80, "tierName": "WORLDIE", "tierKey": "worldie", "tierColor": "#3b82f6" },
+      { "id": "vannistelrooy", "name": "RUUD VAN NISTELROOY", "meters": 80, "tierName": "WORLDIE", "tierKey": "worldie", "tierColor": "#3b82f6" },
+      { "id": "kluivert", "name": "PATRICK KLUIVERT", "meters": 60, "tierName": "HOLLYWOOD", "tierKey": "hollywoodBall", "tierColor": "#a855f7" },
+      { "id": "bergkamp", "name": "DENNIS BERGKAMP", "meters": 60, "tierName": "HOLLYWOOD", "tierKey": "hollywoodBall", "tierColor": "#a855f7" },
+      { "id": "robben", "name": "ARJEN ROBBEN", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "huntelaar", "name": "KLAAS-JAN HUNTELAAR", "meters": 40, "tierName": "THROUGH BALL", "tierKey": "throughBall", "tierColor": "#38bdf8" },
+      { "id": "depay", "name": "MEMPHIS DEPAY", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" },
+      { "id": "vanpersie", "name": "ROBIN VAN PERSIE", "meters": 20, "tierName": "TAP-IN", "tierKey": "tapIn", "tierColor": "#94a3b8" }
+    ]
   }
 ]
+

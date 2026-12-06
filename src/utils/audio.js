@@ -1,9 +1,181 @@
+// ---- Lobby music tracks (all generated live with the Web Audio API) ----
+// 0 = rest. Each pattern is 32 steps (4 bars of 8). drums: 'arcade' | 'lofi' | 'stomp'
+const TRACKS = [
+  {
+    id: 'chiptune',
+    name: 'CHIPTUNE LOBBY',
+    stepMs: 145,
+    bassType: 'sawtooth', bassCut: 450, bassGain: 0.25, bassLen: 0.12,
+    leadType: 'square', leadGain: 0.12, leadLen: 0.11,
+    drums: 'arcade',
+    bass: [
+      130.81, 130.81, 130.81, 155.56, 130.81, 196.00, 130.81, 155.56,
+      103.83, 103.83, 103.83, 130.81, 103.83, 155.56, 103.83, 130.81,
+      116.54, 116.54, 116.54, 146.83, 116.54, 174.61, 116.54, 146.83,
+      98.00, 98.00, 98.00, 130.81, 146.83, 155.56, 174.61, 196.00,
+    ],
+    lead: [
+      523.25, 622.25, 783.99, 622.25, 1046.50, 783.99, 622.25, 783.99,
+      415.30, 523.25, 622.25, 523.25, 830.61, 622.25, 523.25, 622.25,
+      466.16, 587.33, 698.46, 587.33, 932.33, 698.46, 587.33, 698.46,
+      783.99, 698.46, 622.25, 587.33, 622.25, 587.33, 523.25, 466.16,
+    ],
+  },
+  {
+    id: 'lofi',
+    name: 'LO-FI BENCH',
+    stepMs: 210,
+    bassType: 'triangle', bassCut: 300, bassGain: 0.3, bassLen: 0.26,
+    leadType: 'triangle', leadGain: 0.1, leadLen: 0.22,
+    drums: 'lofi',
+    bass: [
+      110.00, 0, 0, 110.00, 0, 0, 164.81, 0,
+      87.31, 0, 0, 87.31, 0, 0, 130.81, 0,
+      130.81, 0, 0, 130.81, 0, 0, 196.00, 0,
+      98.00, 0, 0, 98.00, 0, 0, 146.83, 0,
+    ],
+    lead: [
+      440.00, 0, 523.25, 0, 659.25, 0, 523.25, 0,
+      349.23, 0, 440.00, 0, 523.25, 0, 440.00, 0,
+      392.00, 0, 523.25, 0, 659.25, 0, 783.99, 0,
+      392.00, 0, 493.88, 0, 587.33, 0, 493.88, 0,
+    ],
+  },
+  {
+    id: 'stomp',
+    name: 'STADIUM STOMP',
+    stepMs: 165,
+    bassType: 'square', bassCut: 380, bassGain: 0.2, bassLen: 0.13,
+    leadType: 'square', leadGain: 0.1, leadLen: 0.13,
+    drums: 'stomp',
+    bass: [
+      82.41, 82.41, 0, 82.41, 82.41, 0, 98.00, 0,
+      65.41, 65.41, 0, 65.41, 65.41, 0, 98.00, 0,
+      73.42, 73.42, 0, 73.42, 73.42, 0, 110.00, 0,
+      61.74, 61.74, 0, 61.74, 61.74, 0, 92.50, 0,
+    ],
+    lead: [
+      329.63, 0, 329.63, 0, 392.00, 0, 440.00, 493.88,
+      523.25, 0, 523.25, 0, 493.88, 0, 440.00, 392.00,
+      293.66, 0, 293.66, 0, 369.99, 0, 440.00, 369.99,
+      493.88, 0, 493.88, 587.33, 0, 493.88, 440.00, 0,
+    ],
+  },
+  {
+    id: 'hymn',
+    name: 'MATCHDAY HYMN',
+    stepMs: 250,
+    bassType: 'triangle', bassCut: 320, bassGain: 0.32, bassLen: 0.45,
+    leadType: 'sawtooth', leadGain: 0.07, leadLen: 0.42,
+    drums: 'hymn',
+    bass: [
+      146.83, 0, 0, 0, 146.83, 0, 0, 0,
+      116.54, 0, 0, 0, 116.54, 0, 0, 0,
+      174.61, 0, 0, 0, 174.61, 0, 0, 0,
+      110.00, 0, 0, 0, 110.00, 0, 0, 0,
+    ],
+    lead: [
+      587.33, 0, 698.46, 0, 880.00, 0, 783.99, 0,
+      698.46, 0, 783.99, 0, 698.46, 0, 587.33, 0,
+      523.25, 0, 698.46, 0, 880.00, 0, 1046.50, 0,
+      880.00, 0, 783.99, 0, 698.46, 0, 659.25, 0,
+    ],
+  },
+  {
+    id: 'bounce',
+    name: 'PENALTY PARTY',
+    stepMs: 175,
+    swing: 45, // shuffled, skipping feel (even steps long, odd steps short)
+    bassType: 'triangle', bassCut: 600, bassGain: 0.34, bassLen: 0.14,
+    leadType: 'triangle', leadGain: 0.2, leadLen: 0.2,
+    drums: 'bounce',
+    bass: [
+      130.81, 0, 196.00, 0, 130.81, 0, 196.00, 0,
+      174.61, 0, 261.63, 0, 174.61, 0, 261.63, 0,
+      196.00, 0, 293.66, 0, 196.00, 0, 293.66, 0,
+      130.81, 0, 196.00, 0, 130.81, 0, 0, 0,
+    ],
+    // sing-along terrace chant: long-short hook with gaps
+    lead: [
+      783.99, 0, 783.99, 0, 659.25, 0, 523.25, 0,
+      698.46, 0, 698.46, 0, 880.00, 0, 698.46, 0,
+      783.99, 0, 783.99, 0, 987.77, 0, 783.99, 587.33,
+      659.25, 0, 783.99, 0, 1046.50, 0, 0, 0,
+    ],
+  },
+  {
+    id: 'night',
+    name: 'NIGHT DRIVE',
+    stepMs: 230,
+    bassType: 'sine', bassCut: 400, bassGain: 0.42, bassLen: 0.8,
+    leadType: 'sine', leadGain: 0.13, leadLen: 0.6,
+    drums: 'trap',
+    bass: [
+      138.59, 0, 0, 0, 0, 0, 138.59, 0,
+      110.00, 0, 0, 0, 0, 0, 110.00, 0,
+      164.81, 0, 0, 0, 0, 0, 164.81, 0,
+      123.47, 0, 0, 0, 0, 0, 123.47, 0,
+    ],
+    lead: [
+      554.37, 0, 0, 0, 830.61, 0, 659.25, 0,
+      659.25, 0, 0, 0, 880.00, 0, 659.25, 0,
+      830.61, 0, 0, 0, 987.77, 0, 830.61, 0,
+      739.99, 0, 0, 0, 987.77, 0, 622.25, 0,
+    ],
+  },
+  {
+    id: 'plugg',
+    name: 'DREAMY PLUGG',
+    stepMs: 190,
+    bassType: 'sine', bassCut: 450, bassGain: 0.4, bassLen: 0.5,
+    leadType: 'square', leadGain: 0.07, leadLen: 0.13,
+    drums: 'plugg',
+    bass: [
+      155.56, 0, 0, 155.56, 0, 0, 155.56, 0,
+      130.81, 0, 0, 130.81, 0, 0, 130.81, 0,
+      103.83, 0, 0, 103.83, 0, 0, 103.83, 0,
+      116.54, 0, 0, 116.54, 0, 0, 116.54, 0,
+    ],
+    lead: [
+      622.25, 0, 783.99, 0, 932.33, 0, 1174.66, 932.33,
+      523.25, 0, 622.25, 0, 783.99, 0, 932.33, 783.99,
+      830.61, 0, 1046.50, 0, 1244.51, 0, 1046.50, 830.61,
+      698.46, 0, 932.33, 0, 1174.66, 0, 932.33, 698.46,
+    ],
+  },
+  {
+    id: 'more_than_ever',
+    name: 'Moderate',
+    stepMs: 210,
+    bassType: 'triangle', bassCut: 380, bassGain: 0.36, bassLen: 0.32,
+    leadType: 'square', leadGain: 0.10, leadLen: 0.16,
+    drums: 'trap',
+    bass: [
+      146.83, 0, 0, 146.83, 0, 146.83, 0, 0,
+      116.54, 0, 0, 116.54, 0, 116.54, 0, 0,
+      98.00, 0, 0, 98.00, 0, 98.00, 0, 0,
+      110.00, 0, 0, 110.00, 0, 110.00, 130.81, 138.59,
+    ],
+    lead: [
+      880.00, 0, 698.46, 587.33, 880.00, 0, 698.46, 659.25,
+      932.33, 0, 698.46, 587.33, 932.33, 0, 783.99, 698.46,
+      783.99, 0, 587.33, 466.16, 783.99, 0, 698.46, 659.25,
+      880.00, 0, 659.25, 554.37, 659.25, 783.99, 698.46, 659.25,
+    ],
+  },
+];
+
 class RetroAudio {
   constructor() {
     this.ctx = null;
     this.isMusicPlaying = false;
     this.musicTimer = null;
     this.buttonSoundIndex = 0;
+    this.trackIndex = 0;
+    try {
+      const saved = parseInt(localStorage.getItem('topBinsMusicTrack'), 10);
+      if (Number.isInteger(saved) && saved >= 0 && saved < TRACKS.length) this.trackIndex = saved;
+    } catch (e) { /* ignore */ }
   }
 
   init() {
@@ -21,13 +193,13 @@ class RetroAudio {
     return this.ctx;
   }
 
-  // Rotating retro arcade button clicks
+  // Rotating retro arcade button clicks (8 unique variations)
   playBeep() {
     const ctx = this.init();
     if (!ctx) return;
 
     try {
-      const type = this.buttonSoundIndex % 4;
+      const type = this.buttonSoundIndex % 8;
       this.buttonSoundIndex++;
 
       const now = ctx.currentTime;
@@ -35,6 +207,7 @@ class RetroAudio {
       const gain = ctx.createGain();
 
       if (type === 0) {
+        // Classic octave chirp
         osc.type = 'square';
         osc.frequency.setValueAtTime(880, now);
         osc.frequency.setValueAtTime(1760, now + 0.04);
@@ -43,6 +216,7 @@ class RetroAudio {
         osc.start(now);
         osc.stop(now + 0.08);
       } else if (type === 1) {
+        // Warm fifth jump
         osc.type = 'triangle';
         osc.frequency.setValueAtTime(523.25, now);
         osc.frequency.setValueAtTime(783.99, now + 0.05);
@@ -51,6 +225,7 @@ class RetroAudio {
         osc.start(now);
         osc.stop(now + 0.1);
       } else if (type === 2) {
+        // Snappy low blip
         osc.type = 'square';
         osc.frequency.setValueAtTime(350, now);
         osc.frequency.exponentialRampToValueAtTime(110, now + 0.06);
@@ -58,7 +233,8 @@ class RetroAudio {
         gain.gain.exponentialRampToValueAtTime(0.01, now + 0.06);
         osc.start(now);
         osc.stop(now + 0.06);
-      } else {
+      } else if (type === 3) {
+        // Rising sawtooth sweep
         osc.type = 'sawtooth';
         osc.frequency.setValueAtTime(440, now);
         osc.frequency.exponentialRampToValueAtTime(880, now + 0.08);
@@ -66,6 +242,43 @@ class RetroAudio {
         gain.gain.exponentialRampToValueAtTime(0.01, now + 0.08);
         osc.start(now);
         osc.stop(now + 0.08);
+      } else if (type === 4) {
+        // Retro coin collect (B5 -> E6)
+        osc.type = 'square';
+        osc.frequency.setValueAtTime(987.77, now);
+        osc.frequency.setValueAtTime(1318.51, now + 0.045);
+        gain.gain.setValueAtTime(0.16, now);
+        gain.gain.exponentialRampToValueAtTime(0.01, now + 0.12);
+        osc.start(now);
+        osc.stop(now + 0.12);
+      } else if (type === 5) {
+        // Crisp bubble pop
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(1250, now);
+        osc.frequency.exponentialRampToValueAtTime(320, now + 0.045);
+        gain.gain.setValueAtTime(0.24, now);
+        gain.gain.exponentialRampToValueAtTime(0.01, now + 0.045);
+        osc.start(now);
+        osc.stop(now + 0.045);
+      } else if (type === 6) {
+        // 3-note major triad chirp (D5 -> F#5 -> A5)
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(587.33, now);
+        osc.frequency.setValueAtTime(739.99, now + 0.03);
+        osc.frequency.setValueAtTime(880.00, now + 0.06);
+        gain.gain.setValueAtTime(0.22, now);
+        gain.gain.exponentialRampToValueAtTime(0.01, now + 0.1);
+        osc.start(now);
+        osc.stop(now + 0.1);
+      } else {
+        // Arcade laser pew
+        osc.type = 'square';
+        osc.frequency.setValueAtTime(1400, now);
+        osc.frequency.exponentialRampToValueAtTime(420, now + 0.07);
+        gain.gain.setValueAtTime(0.15, now);
+        gain.gain.exponentialRampToValueAtTime(0.01, now + 0.07);
+        osc.start(now);
+        osc.stop(now + 0.07);
       }
 
       osc.connect(gain);
@@ -75,106 +288,144 @@ class RetroAudio {
     }
   }
 
-  // High-Energy 32-Step Retro Tournament Theme (Bass + Synth Arp + 8-Bit Drums)
-  toggleLobbyMusic() {
-    const ctx = this.init();
-    if (!ctx) return false;
+  getTrack() { return TRACKS[this.trackIndex]; }
+  getTrackName() { return TRACKS[this.trackIndex].name; }
+  getTrackIndex() { return this.trackIndex; }
 
+  // Pick a track (wraps around). If music is playing it switches straight away.
+  // If music is off it only changes the selection, so nothing starts unexpectedly.
+  setTrack(index) {
+    const n = TRACKS.length;
+    this.trackIndex = ((index % n) + n) % n;
+    try { localStorage.setItem('topBinsMusicTrack', String(this.trackIndex)); } catch (e) { /* ignore */ }
+    if (this.isMusicPlaying) {
+      this.stopLobbyMusic();
+      this.startLobbyMusic();
+    }
+    return this.trackIndex;
+  }
+  nextTrack() { return this.setTrack(this.trackIndex + 1); }
+  prevTrack() { return this.setTrack(this.trackIndex - 1); }
+
+  toggleLobbyMusic() {
     if (this.isMusicPlaying) {
       this.stopLobbyMusic();
       return false;
     }
+    return this.startLobbyMusic();
+  }
 
+  startLobbyMusic() {
+    const ctx = this.init();
+    if (!ctx) return false;
+
+    // Always clear any old timer first so two tracks can never layer
+    if (this.musicTimer) { clearTimeout(this.musicTimer); this.musicTimer = null; }
     this.isMusicPlaying = true;
 
-    // 4-bar chord progression: Cm -> Ab -> Bb -> Gm
-    const bassline = [
-      // Bar 1: C Minor
-      130.81, 130.81, 130.81, 155.56, 130.81, 196.00, 130.81, 155.56,
-      // Bar 2: Ab Major
-      103.83, 103.83, 103.83, 130.81, 103.83, 155.56, 103.83, 130.81,
-      // Bar 3: Bb Major
-      116.54, 116.54, 116.54, 146.83, 116.54, 174.61, 116.54, 146.83,
-      // Bar 4: G Minor / Turnaround
-      98.00, 98.00, 98.00, 130.81, 146.83, 155.56, 174.61, 196.00,
-    ];
-
-    // High energy synth lead arpeggio melody
-    const melody = [
-      // Bar 1
-      523.25, 622.25, 783.99, 622.25, 1046.50, 783.99, 622.25, 783.99,
-      // Bar 2
-      415.30, 523.25, 622.25, 523.25, 830.61, 622.25, 523.25, 622.25,
-      // Bar 3
-      466.16, 587.33, 698.46, 587.33, 932.33, 698.46, 587.33, 698.46,
-      // Bar 4
-      783.99, 698.46, 622.25, 587.33, 622.25, 587.33, 523.25, 466.16,
-    ];
-
+    const track = TRACKS[this.trackIndex];
     let step = 0;
-    const stepDuration = 145; // ~103 BPM double-time arcade rhythm
 
     const playStep = () => {
-      if (!this.isMusicPlaying || !this.ctx) return;
+      if (!this.isMusicPlaying || !this.ctx || TRACKS[this.trackIndex] !== track) return;
 
       const now = this.ctx.currentTime;
-      const stepIdx = step % 32;
+      const idx = step % 32;
 
-      // 1. Driving Bassline
-      const bFreq = bassline[stepIdx];
-      const bOsc = this.ctx.createOscillator();
-      const bGain = this.ctx.createGain();
-      bOsc.type = 'sawtooth';
-      bOsc.frequency.setValueAtTime(bFreq, now);
-
-      // Lowpass filter to give bass warmth
-      const bFilter = this.ctx.createBiquadFilter();
-      bFilter.type = 'lowpass';
-      bFilter.frequency.setValueAtTime(450, now);
-
-      bGain.gain.setValueAtTime(0.25, now);
-      bGain.gain.exponentialRampToValueAtTime(0.01, now + 0.12);
-
-      bOsc.connect(bFilter);
-      bFilter.connect(bGain);
-      bGain.connect(this.ctx.destination);
-
-      bOsc.start(now);
-      bOsc.stop(now + 0.12);
-
-      // 2. Synth Arp Melody
-      const mFreq = melody[stepIdx];
-      const mOsc = this.ctx.createOscillator();
-      const mGain = this.ctx.createGain();
-      mOsc.type = 'square';
-      mOsc.frequency.setValueAtTime(mFreq, now);
-
-      mGain.gain.setValueAtTime(0.12, now);
-      mGain.gain.exponentialRampToValueAtTime(0.01, now + 0.11);
-
-      mOsc.connect(mGain);
-      mGain.connect(this.ctx.destination);
-
-      mOsc.start(now);
-      mOsc.stop(now + 0.11);
-
-      // 3. 8-Bit Percussion
-      if (stepIdx % 8 === 4) {
-        this.playSynthesizedSnare(now);
-      } else {
-        this.playSynthesizedHiHat(now, stepIdx % 2 === 0);
+      const bFreq = track.bass[idx];
+      if (bFreq) {
+        const bOsc = this.ctx.createOscillator();
+        const bGain = this.ctx.createGain();
+        const bFilter = this.ctx.createBiquadFilter();
+        bOsc.type = track.bassType;
+        bOsc.frequency.setValueAtTime(bFreq, now);
+        bFilter.type = 'lowpass';
+        bFilter.frequency.setValueAtTime(track.bassCut, now);
+        bGain.gain.setValueAtTime(track.bassGain, now);
+        bGain.gain.exponentialRampToValueAtTime(0.01, now + track.bassLen);
+        bOsc.connect(bFilter);
+        bFilter.connect(bGain);
+        bGain.connect(this.ctx.destination);
+        bOsc.start(now);
+        bOsc.stop(now + track.bassLen);
       }
 
+      const mFreq = track.lead[idx];
+      if (mFreq) {
+        const mOsc = this.ctx.createOscillator();
+        const mGain = this.ctx.createGain();
+        mOsc.type = track.leadType;
+        mOsc.frequency.setValueAtTime(mFreq, now);
+        mGain.gain.setValueAtTime(track.leadGain, now);
+        mGain.gain.exponentialRampToValueAtTime(0.01, now + track.leadLen);
+        mOsc.connect(mGain);
+        mGain.connect(this.ctx.destination);
+        mOsc.start(now);
+        mOsc.stop(now + track.leadLen);
+      }
+
+      this.playMusicDrums(track.drums, idx, now);
+
       step++;
-      this.musicTimer = setTimeout(playStep, stepDuration);
+      const swing = track.swing ? (idx % 2 === 0 ? track.swing : -track.swing) : 0;
+      this.musicTimer = setTimeout(playStep, track.stepMs + swing);
     };
 
     playStep();
     return true;
   }
 
+  playMusicDrums(style, idx, now) {
+    if (style === 'arcade') {
+      if (idx % 8 === 4) this.playSynthesizedSnare(now);
+      else this.playSynthesizedHiHat(now, idx % 2 === 0);
+    } else if (style === 'lofi') {
+      if (idx % 8 === 0) this.playMusicKick(now, 0.5);
+      else if (idx % 8 === 4) this.playSynthesizedSnare(now, 0.08);
+      if (idx % 2 === 1) this.playSynthesizedHiHat(now, false);
+    } else if (style === 'stomp') {
+      // stomp, stomp, clap
+      if (idx % 8 === 0 || idx % 8 === 2) this.playMusicKick(now, 0.9);
+      else if (idx % 8 === 4) this.playSynthesizedSnare(now, 0.22);
+      if (idx % 2 === 1) this.playSynthesizedHiHat(now, false);
+    } else if (style === 'hymn') {
+      // slow, heavy floor-tom pulse with a soft clap
+      if (idx % 8 === 0 || idx % 8 === 4) this.playMusicKick(now, 0.8);
+      if (idx % 8 === 6) this.playSynthesizedSnare(now, 0.1);
+    } else if (style === 'bounce') {
+      if (idx % 8 === 0 || idx % 8 === 4) this.playMusicKick(now, 0.6);
+      if (idx % 8 === 2 || idx % 8 === 6) this.playSynthesizedSnare(now, 0.1);
+      if (idx % 2 === 1) this.playSynthesizedHiHat(now, false);
+    } else if (style === 'trap') {
+      // sparse trap: syncopated sub kick, soft clap, constant quiet hats
+      if (idx % 8 === 0 || idx % 8 === 5) this.playMusicKick(now, 0.85);
+      if (idx % 8 === 4) this.playSynthesizedSnare(now, 0.1);
+      this.playSynthesizedHiHat(now, idx % 4 === 0);
+    } else if (style === 'plugg') {
+      if (idx % 8 === 0 || idx % 8 === 3 || idx % 8 === 6) this.playMusicKick(now, 0.7);
+      if (idx % 8 === 4) this.playSynthesizedSnare(now, 0.12);
+      if (idx % 2 === 1) this.playSynthesizedHiHat(now, false);
+    }
+  }
+
+  playMusicKick(time, vol = 0.8) {
+    try {
+      const osc = this.ctx.createOscillator();
+      const gain = this.ctx.createGain();
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(140, time);
+      osc.frequency.exponentialRampToValueAtTime(40, time + 0.14);
+      gain.gain.setValueAtTime(vol, time);
+      gain.gain.exponentialRampToValueAtTime(0.01, time + 0.14);
+      osc.connect(gain);
+      gain.connect(this.ctx.destination);
+      osc.start(time);
+      osc.stop(time + 0.14);
+    } catch (e) {}
+  }
+
   // 8-bit Snare hit (filtered noise burst)
-  playSynthesizedSnare(time) {
+  playSynthesizedSnare(time, vol = 0.18) {
     try {
       const bufferSize = Math.floor(this.ctx.sampleRate * 0.12);
       const buffer = this.ctx.createBuffer(1, bufferSize, this.ctx.sampleRate);
@@ -191,7 +442,7 @@ class RetroAudio {
       filter.frequency.setValueAtTime(1000, time);
 
       const gain = this.ctx.createGain();
-      gain.gain.setValueAtTime(0.18, time);
+      gain.gain.setValueAtTime(vol, time);
       gain.gain.exponentialRampToValueAtTime(0.01, time + 0.11);
 
       noise.connect(filter);
@@ -506,7 +757,7 @@ class RetroAudio {
       const noise = ctx.createBufferSource();
       noise.buffer = buffer;
 
-      const filter = ctx.createBiquadFilter();
+      const filter = this.ctx.createBiquadFilter();
       filter.type = 'bandpass';
       filter.frequency.setValueAtTime(3500, now);
 
@@ -516,7 +767,7 @@ class RetroAudio {
 
       noise.connect(filter);
       filter.connect(gain);
-      gain.connect(ctx.destination);
+      gain.connect(this.ctx.destination);
 
       noise.start(now);
       noise.stop(now + 0.04);
@@ -532,7 +783,7 @@ class RetroAudio {
       oscGain.gain.exponentialRampToValueAtTime(0.01, now + 0.09);
 
       osc.connect(oscGain);
-      oscGain.connect(ctx.destination);
+      oscGain.connect(this.ctx.destination);
       osc.start(now + 0.04);
       osc.stop(now + 0.09);
     } catch (e) {}
@@ -556,7 +807,7 @@ class RetroAudio {
       gain.gain.exponentialRampToValueAtTime(0.01, now + 0.06);
 
       osc.connect(gain);
-      gain.connect(ctx.destination);
+      gain.connect(this.ctx.destination);
       osc.start(now);
       osc.stop(now + 0.06);
     } catch (e) {}
@@ -580,7 +831,7 @@ class RetroAudio {
       gain.gain.exponentialRampToValueAtTime(0.01, now + 0.25);
 
       osc.connect(gain);
-      gain.connect(ctx.destination);
+      gain.connect(this.ctx.destination);
       osc.start(now);
       osc.stop(now + 0.25);
     } catch (e) {}

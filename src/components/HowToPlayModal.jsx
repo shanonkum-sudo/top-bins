@@ -8,6 +8,25 @@ export default function HowToPlayModal({ gameMode = 'daily', onClose }) {
   };
 
   const renderRules = () => {
+    if (gameMode === 'var') {
+      return (
+        <>
+          <div className="flex items-start gap-2.5">
+            <span className="flex-shrink-0 w-5 h-5 bg-yellow-900/50 border border-yellow-500 text-yellow-400 rounded-full flex items-center justify-center font-bold text-[10px]">1</span>
+            <p><strong className="text-white">The Review Booth:</strong> Unscramble the letters to find the correct player based on the referee's hint.</p>
+          </div>
+          <div className="flex items-start gap-2.5">
+            <span className="flex-shrink-0 w-5 h-5 bg-yellow-900/50 border border-yellow-500 text-yellow-400 rounded-full flex items-center justify-center font-bold text-[10px]">2</span>
+            <p><strong className="text-white">Daily 5:</strong> You have 5 specific VAR checks to complete each day. Everyone gets the same review queue.</p>
+          </div>
+          <div className="flex items-start gap-2.5">
+            <span className="flex-shrink-0 w-5 h-5 bg-yellow-900/50 border border-yellow-500 text-yellow-400 rounded-full flex items-center justify-center font-bold text-[10px]">3</span>
+            <p><strong className="text-white">Beat the Clock:</strong> Lock in your answer before the shot clock hits zero to secure an "Accuracy" score!</p>
+          </div>
+        </>
+      );
+    }
+
     if (gameMode === 'cards') {
       return (
         <>
@@ -64,9 +83,9 @@ export default function HowToPlayModal({ gameMode = 'daily', onClose }) {
     );
   };
 
-  const headerColor = gameMode === 'cards' ? 'text-red-400' : gameMode === 'endless' ? 'text-blue-400' : 'text-emerald-400';
-  const buttonColor = gameMode === 'cards' ? 'bg-red-600 hover:bg-red-500' : gameMode === 'endless' ? 'bg-blue-600 hover:bg-blue-500' : 'bg-emerald-600 hover:bg-emerald-500';
-  const borderColor = gameMode === 'cards' ? 'border-red-500/50' : gameMode === 'endless' ? 'border-blue-500/50' : 'border-emerald-500/50';
+  const headerColor = gameMode === 'cards' ? 'text-red-400' : gameMode === 'endless' ? 'text-blue-400' : gameMode === 'var' ? 'text-yellow-400' : 'text-emerald-400';
+  const buttonColor = gameMode === 'cards' ? 'bg-red-600 hover:bg-red-500 text-white' : gameMode === 'endless' ? 'bg-blue-600 hover:bg-blue-500 text-white' : gameMode === 'var' ? 'bg-yellow-500 hover:bg-yellow-400 text-black' : 'bg-emerald-600 hover:bg-emerald-500 text-white';
+  const borderColor = gameMode === 'cards' ? 'border-red-500/50' : gameMode === 'endless' ? 'border-blue-500/50' : gameMode === 'var' ? 'border-yellow-500/50' : 'border-emerald-500/50';
 
   return (
     <div className="fixed inset-0 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 z-50">
@@ -91,7 +110,7 @@ export default function HowToPlayModal({ gameMode = 'daily', onClose }) {
         <div className="mt-6 text-center">
           <button
             onClick={handleClose}
-            className={`w-full py-2.5 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition-all shadow-lg cursor-pointer ${buttonColor}`}
+            className={`w-full py-2.5 font-bold text-xs uppercase tracking-wider rounded-xl transition-all shadow-lg cursor-pointer ${buttonColor}`}
           >
             Got It, Let's Play!
           </button>
