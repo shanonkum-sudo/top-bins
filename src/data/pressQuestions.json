@@ -289,7 +289,7 @@
     "id": "press_34",
     "title": "THE SCORPION KICK",
     "prompt": "In what legendary stadium did René Higuita perform his iconic scorpion kick save against England in 1995?",
-    "options": ["Maracanã", "Wembley Stadium", "San Siro", "Estadio Azteca"],
+    "options": ["Maracanã", "Wembley", "San Siro", "Estadio Azteca"],
     "validAnswers": [
       { "id": "wembley", "name": "WEMBLEY", "meters": 100, "tierName": "TOP BINS", "tierKey": "topBins", "tierColor": "#22c55e" }
     ]

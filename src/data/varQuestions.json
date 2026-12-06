@@ -3550,11 +3550,12 @@
       }
     ]
   },
-  {
+  
+    {
     "id": "var_164",
     "title": "VAR CHECK: STAMINA CHECK",
     "scrambled": "KARP IJ SNUG",
-    "hint": "Medical check to see if 'Three-Lung Park' actually has a third lung after man-marking Pirlo...",
+    "hint": "Medical check to see if Man United's tireless South Korean engine actually has a third lung...",
     "validAnswers": [
       {
         "name": "PARK JI SUNG",
@@ -3572,6 +3573,14 @@
       }
     ]
   },
+      {
+        "name": "PARK",
+        "meters": 20,
+        "tierName": "DECISION STANDS",
+        "tierKey": "worldie",
+        "tierColor": "#3b82f6"
+      },
+    
   {
     "id": "var_165",
     "title": "VAR CHECK: AUDIO LOGS",
@@ -3620,7 +3629,7 @@
     "id": "var_167",
     "title": "VAR CHECK: GOAL LINE TECHNOLOGY",
     "scrambled": "NAUJ TAMA",
-    "hint": "Replaying an outrageous scissor-kick volley at Anfield during 'Juanfield' in 2015...",
+    "hint": "Replaying an outrageous scissor-kick volley at Anfield for Man United in 2015...",
     "validAnswers": [
       {
         "name": "JUAN MATA",
@@ -4942,7 +4951,7 @@
     "id": "var_229",
     "title": "VAR CHECK: OFFSIDE TRAP",
     "scrambled": "OMIT RENERW",
-    "hint": "Drawing lines again for 'Turbo Timo' during his Champions League-winning spell at Chelsea...",
+    "hint": "Drawing lines again on a lightning-fast German forward during his Champions League-winning spell at Chelsea...",
     "validAnswers": [
       {
         "name": "TIMO WERNER",
