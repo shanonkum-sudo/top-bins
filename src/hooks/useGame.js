@@ -65,6 +65,23 @@ function shuffleArray(array) {
   return arr;
 }
 
+// One-time migration: day numbering restarted on 2026-12-07 (old day 0 = 2026-10-31, 37 days earlier)
+(function migrateDayEpoch() {
+  try {
+    if (localStorage.getItem('topBinsDayEpoch') === '2') return;
+    ['topBinsSave', 'topBinsVarSave', 'topBinsScoutSave'].forEach((key) => {
+      const raw = localStorage.getItem(key);
+      if (!raw) return;
+      const s = JSON.parse(raw);
+      if (typeof s.lastPlayedDay === 'number' && s.lastPlayedDay !== -1) s.lastPlayedDay -= 37;
+      s.inProgressRun = null;
+      localStorage.setItem(key, JSON.stringify(s));
+    });
+    localStorage.removeItem('topBinsScoutInProgress');
+    localStorage.setItem('topBinsDayEpoch', '2');
+  } catch (e) { /* ignore */ }
+})();
+
 const DEFAULT_SAVE = () => ({
   stats: { played: 0, currentStreak: 0, maxStreak: 0, totalDist: 0 },
   lastPlayedDay: -1,
